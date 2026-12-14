@@ -1,0 +1,8 @@
+Tool: built-in image_gen (transparent_background=true)
+Source: frame_03.png
+Output: frame_03_arm_repair.png (1536 x 1024 RGBA)
+Integration: main.dart blends only the lower-right arm area into pose 3.
+The original source frame is retained unchanged.
+
+Final prompt:
+Edit this existing transparent PNG animation frame with a minimal localized anatomy repair ONLY. Preserve original 1536x1024 canvas, exact positions, exact scale, boy, faces, hair, clothes, colors and all pixels outside the girl's right-side arm repair as faithfully as possible. The girl on the right has an incorrectly detached raised forearm/hand floating on the far right next to her hair, while her sleeve and another lowered arm stump appear at the lower right of her torso. Repair only that girl's waving arm so it is ONE continuous natural anatomically connected bent arm: her white short sleeve at the right shoulder connects to an upper arm running outward behind the hair, bends at the existing raised forearm's elbow, then continues up through the existing wrist and open waving hand. Keep that existing hand, wrist and raised forearm in their current exact position. Remove the redundant lowered arm stub at the bottom right of her torso and replace it with the appropriate transparent background or matching shirt edge. It must look like a normal cheerful girl waving, with two arms total, no detached limbs, no extra fingers, no new limb pasted onto an old limb. Preserve the other arm between the children. No text. Do not crop, zoom, move characters, redraw faces or change the boy at all. The background must remain genuinely transparent.

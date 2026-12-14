@@ -1,0 +1,35 @@
+{
+    "name": "SubtraVenture",
+    "short_name": "SubtraVenture",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#397c32",
+    "theme_color": "#397c32",
+    "description": "Learn subtraction through a Philippine village adventure.",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}

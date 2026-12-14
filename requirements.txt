@@ -1,0 +1,8 @@
+# Development-only local teacher narration (64-bit Python 3.10-3.13).
+# The README installs CPU PyTorch first to avoid unnecessary GPU packages.
+kokoro==0.9.4
+misaki[en]==0.9.4
+torch>=2.2,<3
+transformers>=4.48,<5
+numpy>=1.26,<3
+lameenc>=1.8.1,<2

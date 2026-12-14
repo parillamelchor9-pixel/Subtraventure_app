@@ -1,0 +1,1770 @@
+{
+  "audio/session4/learn_intro.mp3": {
+    "text": "When subtracting two-digit numbers, line up the tens and ones.",
+    "spoken_text": "When subtracting two-digit numbers, line up the tens and ones.",
+    "sha256": "e068c51f55dc643a5d22301349908d8751bc469b536c98e0eedaa4a83c79e92d",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session4/learn_intro_02.mp3": {
+    "text": "Tens must be under tens, and ones must be under ones.",
+    "spoken_text": "Tens must be under tens, and ones must be under ones.",
+    "sha256": "5e18472a4d3457c380558b580cb6726d9d98a17682955fa61ba29853ee657041",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session4/learn_intro_03.mp3": {
+    "text": "Subtract the ones first.",
+    "spoken_text": "Subtract the ones first.",
+    "sha256": "70bfe91b71e702ed26f66be91b1cb59f0e8ba24e64f214f0a32794af4086ce9b",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session4/learn_example_52_27.mp3": {
+    "text": "Let us solve 52 minus 27.",
+    "spoken_text": "Let us solve 52 minus 27.",
+    "sha256": "75f66fa1ad18369a3c429f619d075708027860b41f307328cb8103bbb4baaec8",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session4/learn_example_52_27_02.mp3": {
+    "text": "Two ones cannot subtract seven ones, so we exchange one ten.",
+    "spoken_text": "Two ones cannot subtract seven ones, so we exchange one ten.",
+    "sha256": "a76d015c58b76deedc7855cf3f82f4c3772ea8b8b1f01cc06c3ceabfa5172763",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session4/learn_example_52_27_03.mp3": {
+    "text": "The number 52 becomes 4 tens and 12 ones.",
+    "spoken_text": "The number 52 becomes 4 tens and 12 ones.",
+    "sha256": "6a7cf1d5dded6d3257fc4c4cfb5c6caddb56877bdef3913115227b81c51e3648",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session4/learn_example_52_27_04.mp3": {
+    "text": "Now subtract the ones: 12 minus 7 equals 5.",
+    "spoken_text": "Now subtract the ones: 12 minus 7 equals 5.",
+    "sha256": "5da906fa70070d8546f9321d20c9d7b3bf2890e48f4531809100ec2ab41da323",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session4/learn_example_52_27_05.mp3": {
+    "text": "Then subtract the tens: 4 tens minus 2 tens equals 2 tens.",
+    "spoken_text": "Then subtract the tens: 4 tens minus 2 tens equals 2 tens.",
+    "sha256": "f5edb31219185dc1545e4ea251b5d6e3d7b5ea6e4a0b572abda446927edd27bc",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session4/learn_example_52_27_06.mp3": {
+    "text": "The answer is 25.",
+    "spoken_text": "The answer is 25.",
+    "sha256": "11967a577fd268c1986207a54421bfcaa6ff59e38f98a2399523f2950757bff3",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session4/learn_example_64_28.mp3": {
+    "text": "Try another example: 64 minus 28.",
+    "spoken_text": "Try another example: 64 minus 28.",
+    "sha256": "8d969e7e7e19a6c8619494a3d15d227343c3556481e5b7348f8dca11e140bf12",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session4/learn_example_64_28_02.mp3": {
+    "text": "Exchange one ten, so 64 becomes 5 tens and 14 ones.",
+    "spoken_text": "Exchange one ten, so 64 becomes 5 tens and 14 ones.",
+    "sha256": "e1ff92911cc469d751f6bf634d77e53db6d4177c511987e9c8dbf3889de51d95",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session4/learn_example_64_28_03.mp3": {
+    "text": "Fourteen minus 8 equals 6, and 5 tens minus 2 tens equals 3 tens.",
+    "spoken_text": "Fourteen minus 8 equals 6, and 5 tens minus 2 tens equals 3 tens.",
+    "sha256": "1f0c9c411dac8458894292c287dc7329707bcf5994dc832def4b623817ecb733",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session4/learn_example_64_28_04.mp3": {
+    "text": "The answer is 36.",
+    "spoken_text": "The answer is 36.",
+    "sha256": "b1744e457a1ce66506ece1f5dc53c7b1d4a074216261194d483edf88508bdfb4",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session4/explore_intro.mp3": {
+    "text": "Build 43 using four tens rods and three ones cubes.",
+    "spoken_text": "Build 43 using four tens rods and three ones cubes.",
+    "sha256": "4a3d9cb71c9b3f5e2645ebb08e91e2fcdca3d4cb81046e09b28590dc2d8aaf96",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session4/explore_intro_02.mp3": {
+    "text": "Now build 18 in a different colour.",
+    "spoken_text": "Now build 18 in a different colour.",
+    "sha256": "fa089130cd97f65fe096960ddccd737b6eb7a39b2d96635f2524b59e31a18725",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session4/explore_intro_03.mp3": {
+    "text": "Do we have enough ones to subtract eight ones?",
+    "spoken_text": "Do we have enough ones to subtract eight ones?",
+    "sha256": "a08baa6473d2a0214950e11fc04ff4b797da756302f37dc59ea82fecd519b825",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session4/explore_intro_05.mp3": {
+    "text": "Exchange one ten from 43 to make 3 tens and 13 ones.",
+    "spoken_text": "Exchange one ten from 43 to make 3 tens and 13 ones.",
+    "sha256": "67d0f7f9c6c53edce347483361d396fc7b5c27adbd9d99d8dc2809a5a0b608ad",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session4/explore_intro_06.mp3": {
+    "text": "Remove eight ones and one ten.",
+    "spoken_text": "Remove eight ones and one ten.",
+    "sha256": "7171f8b1764c44c6f14f68d48051978656e998941507fa346966ac5414932e41",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session4/explore_intro_07.mp3": {
+    "text": "Two tens and five ones remain, so 43 minus 18 equals 25.",
+    "spoken_text": "Two tens and five ones remain, so 43 minus 18 equals 25.",
+    "sha256": "bf2be1c256cb15efe6b18146a445fbcf7002ca7bfe34a7bcc3eef90364a1c60a",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session4/simulate_instruction.mp3": {
+    "text": "Let us practise two-digit subtraction.",
+    "spoken_text": "Let us practise two-digit subtraction.",
+    "sha256": "5a5fadbe0e6754efbdfdd4dc9e3ea27b6ae90778358b433ed72a7e989b567bfc",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session4/simulate_instruction_02.mp3": {
+    "text": "Keep the place values aligned and remember to regroup if the top ones digit is smaller than the bottom ones digit.",
+    "spoken_text": "Keep the place values aligned and remember to regroup if the top ones digit is smaller than the bottom ones digit.",
+    "sha256": "d7ff378352cca6aa48bad3923158c363ca512e233b2d08dc53f1b6f0fadff756",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session4/correct_feedback.mp3": {
+    "text": "Correct!",
+    "spoken_text": "Correct!",
+    "sha256": "e34d141bec8d91fd6a0ee804b52ceb3604e3d8aaa8e28abe0a5be0e8c3b1d468",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session4/play_instruction.mp3": {
+    "text": "Solve each problem by aligning the tens and ones.",
+    "spoken_text": "Solve each problem by aligning the tens and ones.",
+    "sha256": "2f1a26f3d1d1dc817dbf90dc815334eec112914985eb060dbb65b60be4a8da1a",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session4/play_instruction_02.mp3": {
+    "text": "Check whether regrouping is necessary before subtracting.",
+    "spoken_text": "Check whether regrouping is necessary before subtracting.",
+    "sha256": "89715baf333c5681b6125ff8eee2eee66b4f351c9912043f2a413c1181b4a81a",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session1/simulate_instruction.mp3": {
+    "text": "Let us practise together.",
+    "spoken_text": "Let us practise together.",
+    "sha256": "2f771b02413045bd9aa62238e6e3200790c392c43a48ee8158e37b3ef0a77e59",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session1/completion.mp3": {
+    "text": "Well done, Math Explorer!",
+    "spoken_text": "Well done, Math Explorer!",
+    "sha256": "a543fb4828c9c0855326bc12e52d308989bd249c823dc30d5f77de7f462a5263",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session2/learn_4.mp3": {
+    "text": "Exchange one ten for ten ones.",
+    "spoken_text": "Exchange one ten for ten ones.",
+    "sha256": "a5c327fe5ca39f577a98cf6e7616ec299d60635bf121903ec4dad31840382e61",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session2/explore_1_06.mp3": {
+    "text": "Count what remains: 3 tens and 5 ones, which makes 35.",
+    "spoken_text": "Count what remains: 3 tens and 5 ones, which makes 35.",
+    "sha256": "2ed521b0254b3e6a08e6dd97800d13211cf2d9df06e6499c78499c1f1b90a9e3",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session2/simulate_2_explanation.mp3": {
+    "text": "The left digit counts tens; the right digit counts ones.",
+    "spoken_text": "The left digit counts tens; the right digit counts ones.",
+    "sha256": "9c7536191ff8064a7783b688de6b28a5b086ba30aeb4d25d01d433fffe5948a0",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session2/simulate_5.mp3": {
+    "text": "What is 42 − 7?",
+    "spoken_text": "What is 42 minus 7?",
+    "sha256": "55f33283e60d2ca0f4f5c348726632aabf3b003153d9e5c424009c6974fdd73a",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session2/completion_03.mp3": {
+    "text": "Keep practicing and checking your answers.",
+    "spoken_text": "Keep practicing and checking your answers.",
+    "sha256": "9ffc023804f0de3745992dd040671c905e4693f8b212f1106d5f6335bfd23538",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session3/explore_1_03.mp3": {
+    "text": "Exchange one ten for ten ones.",
+    "spoken_text": "Exchange one ten for ten ones.",
+    "sha256": "efa04d5fe48b49e7a7301f19f7f5fb4be8c70ba83ce5c655a2ceb57e6fdf7462",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session3/simulate_1_explanation.mp3": {
+    "text": "Exchange 1 ten: 42 becomes 3 tens and 12 ones.",
+    "spoken_text": "Exchange 1 ten: 42 becomes 3 tens and 12 ones.",
+    "sha256": "62d4da2c76e00f217e4b1289bb396889b7315e2bb20414255dc5c5d832249812",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session3/simulate_1_explanation_02.mp3": {
+    "text": "12 − 7 = 5 ones; 3 − 0 = 3 tens.",
+    "spoken_text": "12 minus 7 equals 5 ones; 3 minus 0 equals 3 tens.",
+    "sha256": "851808c65db5ffb72df1c63b504a07491d7df873cf68796bc14ec479210f93bd",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session3/simulate_1_explanation_03.mp3": {
+    "text": "42 − 7 = 35.",
+    "spoken_text": "42 minus 7 equals 35.",
+    "sha256": "555d419dd419c708b794190c5ec8a1e7aa24c830aeb07be48cfac98eb68aa7b5",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session3/simulate_5_explanation.mp3": {
+    "text": "Exchange 1 ten: 61 becomes 5 tens and 11 ones.",
+    "spoken_text": "Exchange 1 ten: 61 becomes 5 tens and 11 ones.",
+    "sha256": "82c32b405b43a165d5166eee2ea29d2e4f4d9f825d724f1a5b576b272e0e2741",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session3/simulate_5_explanation_02.mp3": {
+    "text": "11 − 8 = 3 ones; 5 − 0 = 5 tens.",
+    "spoken_text": "11 minus 8 equals 3 ones; 5 minus 0 equals 5 tens.",
+    "sha256": "904d5661e062010850b426079d97a2c53443d61ebc24bd956465a3ca35297e18",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session3/simulate_5_explanation_03.mp3": {
+    "text": "61 − 8 = 53.",
+    "spoken_text": "61 minus 8 equals 53.",
+    "sha256": "1af8d871bae81cfb660274e5f39f90bffd63d4995458462af7714bd4c60c9c2b",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session3/completion.mp3": {
+    "text": "Well done, Math Explorer!",
+    "spoken_text": "Well done, Math Explorer!",
+    "sha256": "9f9a9d63c0a7f39112e0186c327098b6ab0b6989663cdb955da66d2e0447aa00",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session3/completion_03.mp3": {
+    "text": "Keep practicing and checking your answers.",
+    "spoken_text": "Keep practicing and checking your answers.",
+    "sha256": "d5a1389972d25abac76a038a8b0e4b2a27e6f7fd9fb4d6f9f1798d9ac58c19eb",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session4/authored_play_1_explanation.mp3": {
+    "text": "Exchange 1 ten: 42 becomes 3 tens and 12 ones.",
+    "spoken_text": "Exchange 1 ten: 42 becomes 3 tens and 12 ones.",
+    "sha256": "234983018483ccf5e6721c7eee7be04978957b73c93d451c9eb56ff491ef1f27",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session4/authored_play_2_explanation.mp3": {
+    "text": "Exchange 1 ten: 53 becomes 4 tens and 13 ones.",
+    "spoken_text": "Exchange 1 ten: 53 becomes 4 tens and 13 ones.",
+    "sha256": "b4788ca3bdffae0d67ca28b735b4d9cda13e3ba3e11f57839ed836d9cf207ce3",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session4/authored_play_3_explanation.mp3": {
+    "text": "Exchange 1 ten: 61 becomes 5 tens and 11 ones.",
+    "spoken_text": "Exchange 1 ten: 61 becomes 5 tens and 11 ones.",
+    "sha256": "0efd4dbc1a4c7ce410b1d47a45a58e20cac82cae1ac1b0d0d510c8029a3dd5d4",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session4/authored_play_4_explanation.mp3": {
+    "text": "Exchange 1 ten: 72 becomes 6 tens and 12 ones.",
+    "spoken_text": "Exchange 1 ten: 72 becomes 6 tens and 12 ones.",
+    "sha256": "4cfdf5cdbd30d888e3db409c73de7300fd7717cbc68ba06780b50af4e6d27d40",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session4/authored_completion.mp3": {
+    "text": "Well done, Math Explorer!",
+    "spoken_text": "Well done, Math Explorer!",
+    "sha256": "617d7d49660e8a3545752d57c7d7f432c623654b4390317bc758f789fb6399bb",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session4/authored_completion_03.mp3": {
+    "text": "Keep practicing and checking your answers.",
+    "spoken_text": "Keep practicing and checking your answers.",
+    "sha256": "323253457b9337a351a39eeb814aef1633cfd4560b2c422f82a30a9e9294f6d9",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session5/learn_2_03.mp3": {
+    "text": "Four tens minus two tens equals two tens.",
+    "spoken_text": "Four tens minus two tens equals two tens.",
+    "sha256": "870d438c0d25ad811bafa62d0da3f552101e058f22f3e0317c161017e1217ee8",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session5/play_instruction.mp3": {
+    "text": "You have eight quick subtraction challenges.",
+    "spoken_text": "You have eight quick subtraction challenges.",
+    "sha256": "b54a917bab8a79727b5db205cc30e99e20644e2b7a953bd253553d86a5fd40a0",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session5/play_instruction_03.mp3": {
+    "text": "You can take your time.",
+    "spoken_text": "You can take your time.",
+    "sha256": "001078087a1044e3a3d0cbc663e577537d0a060f91703b2557fa72df298a155e",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session5/simulate_1_explanation.mp3": {
+    "text": "No regrouping is needed.",
+    "spoken_text": "No regrouping is needed.",
+    "sha256": "3e4bccc202f4909e8db55285c9d47c775010209beacc0782387c168668ec8ae0",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session5/simulate_3_explanation.mp3": {
+    "text": "Exchange 1 ten: 53 becomes 4 tens and 13 ones.",
+    "spoken_text": "Exchange 1 ten: 53 becomes 4 tens and 13 ones.",
+    "sha256": "badb966401f048e8030ab8f7b3dd36a87b1bf94d9f12702a4e0cc4fe08441e9e",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session5/completion.mp3": {
+    "text": "Well done, Math Explorer!",
+    "spoken_text": "Well done, Math Explorer!",
+    "sha256": "10cb5a4ec6231003c2716fff47f98b52717dfe00b38f3c90e3e82374b70f4735",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session5/completion_03.mp3": {
+    "text": "Keep practicing and checking your answers.",
+    "spoken_text": "Keep practicing and checking your answers.",
+    "sha256": "5cb5b743729eefdb02d3cca0c3836b75bee6468b31514f481a2961f0705bba6a",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session6/play_instruction.mp3": {
+    "text": "Complete the six-question mission.",
+    "spoken_text": "Complete the six-question mission.",
+    "sha256": "65acd3929ff45685cf5af412563f4b9ae40ebdf4874a840058cef184dfb1b35f",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session6/simulate_1_explanation.mp3": {
+    "text": "No regrouping is needed.",
+    "spoken_text": "No regrouping is needed.",
+    "sha256": "9d5ed8a2f41a740473010ef04d817c7af8f4857ef8b976022f5e342aae64e719",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session6/simulate_3_explanation.mp3": {
+    "text": "Exchange 1 ten: 42 becomes 3 tens and 12 ones.",
+    "spoken_text": "Exchange 1 ten: 42 becomes 3 tens and 12 ones.",
+    "sha256": "d9c5bc95cb4230222c465fead43ea9e2ca5064784820b9f95ba79988782bc2ff",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session6/simulate_6_explanation.mp3": {
+    "text": "Exchange 1 ten: 63 becomes 5 tens and 13 ones.",
+    "spoken_text": "Exchange 1 ten: 63 becomes 5 tens and 13 ones.",
+    "sha256": "da324f571c3e265c1cb97d6995de79ac4cb0a60569872521908f0b47089665e6",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session6/completion.mp3": {
+    "text": "Well done, Math Explorer!",
+    "spoken_text": "Well done, Math Explorer!",
+    "sha256": "f1611a1bd416e59ca2f8e640f09ac69d6e85c33f5637b2d2e5389a8b4134f7e0",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session6/completion_03.mp3": {
+    "text": "Keep practicing and checking your answers.",
+    "spoken_text": "Keep practicing and checking your answers.",
+    "sha256": "4c38e593a726434eb33ea2b7daf270e03586bcb89c6add0aa2febbaf23568247",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session7/simulate_1_explanation.mp3": {
+    "text": "Exchange 1 ten: 61 becomes 5 tens and 11 ones.",
+    "spoken_text": "Exchange 1 ten: 61 becomes 5 tens and 11 ones.",
+    "sha256": "37bbe95c390d1f5710a2e3bfc22de69e2f87916065ef6062b3c588ad6e769c67",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session7/simulate_2_explanation.mp3": {
+    "text": "No regrouping is needed.",
+    "spoken_text": "No regrouping is needed.",
+    "sha256": "16d8b90ced241cdd2b21437a913d0af0c94d14e68c468e4ae80aa5a87dba45a9",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session7/simulate_3_explanation.mp3": {
+    "text": "Exchange 1 ten: 54 becomes 4 tens and 14 ones.",
+    "spoken_text": "Exchange 1 ten: 54 becomes 4 tens and 14 ones.",
+    "sha256": "dd2c7440d7b04efcb8bef6f4a93066833b12d339c87963596223e0cdc7b3e10c",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session7/simulate_4_explanation.mp3": {
+    "text": "Exchange 1 ten: 72 becomes 6 tens and 12 ones.",
+    "spoken_text": "Exchange 1 ten: 72 becomes 6 tens and 12 ones.",
+    "sha256": "51750f75bd37ebf51f469567d12ce20f9a6e72415592df2589b771ab1a0502b3",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session7/simulate_5.mp3": {
+    "text": "Complete 46 − □ = 21.",
+    "spoken_text": "Complete 46 minus □ equals 21.",
+    "sha256": "c584e3c0c8de7e99605dab74ce53f2015e94dedd4a2a9ccc0e7a1a19d0626435",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session7/simulate_6_explanation.mp3": {
+    "text": "Exchange 1 ten: 63 becomes 5 tens and 13 ones.",
+    "spoken_text": "Exchange 1 ten: 63 becomes 5 tens and 13 ones.",
+    "sha256": "1ee1d89cb7e29515993686f05743c9694b0da74f8d883546f8b693ebde2da55e",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session7/play_3_explanation.mp3": {
+    "text": "Exchange 1 ten: 53 becomes 4 tens and 13 ones.",
+    "spoken_text": "Exchange 1 ten: 53 becomes 4 tens and 13 ones.",
+    "sha256": "babc99901b2788e3783be8ac7249c2afdb20bd42eaae88fa56b7bf4bb2b71506",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session7/play_6.mp3": {
+    "text": "44 − □ = 19",
+    "spoken_text": "44 minus □ equals 19",
+    "sha256": "16406fc2beee9657c8a9a2916abea41459f56f73f737221cf4bb02f39e155e00",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session7/completion.mp3": {
+    "text": "Well done, Math Explorer!",
+    "spoken_text": "Well done, Math Explorer!",
+    "sha256": "fc9e67309175ebd43bf8501a8a46cb30b99659e970ed1a48803833ba6a593fda",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session7/completion_03.mp3": {
+    "text": "Keep practicing and checking your answers.",
+    "spoken_text": "Keep practicing and checking your answers.",
+    "sha256": "f16a7ccb5ef516091f97074cd8f8087751af16cb472a911898e5328caeb19242",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session8/learn_5_02.mp3": {
+    "text": "Fourteen minus 8 equals 6, and 5 tens minus 2 tens equals 3 tens.",
+    "spoken_text": "Fourteen minus 8 equals 6, and 5 tens minus 2 tens equals 3 tens.",
+    "sha256": "f9713bcff1522652b0f2c480ab92ff6c8f29fca0cf0d6aedcb4e955a5743be94",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session8/learn_5_03.mp3": {
+    "text": "The answer is 36.",
+    "spoken_text": "The answer is 36.",
+    "sha256": "eaf8ef6d15181f3327ad5c3690959a626832472e63e202f40d06c7d468be7873",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session8/simulate_1_explanation_02.mp3": {
+    "text": "Count the tens and ones carefully.",
+    "spoken_text": "Count the tens and ones carefully.",
+    "sha256": "2f87937bf34784435ce0341e2334d1b6f3cb337e745cef880de2f4321485bc84",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session8/completion.mp3": {
+    "text": "Well done, Math Explorer!",
+    "spoken_text": "Well done, Math Explorer!",
+    "sha256": "d01c9df60095bb75ecbed32bf094be89ba432ad245976079397e8260f5e12cbc",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session8/completion_03.mp3": {
+    "text": "Keep practicing and checking your answers.",
+    "spoken_text": "Keep practicing and checking your answers.",
+    "sha256": "ce1defc374fea20c130e8e28c2ef40b2ae9fa22ae7acba4c4fbeee88336d3bd1",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session1/shared_13.mp3": {
+    "text": "Now you have 3 tens and 12 ones.",
+    "spoken_text": "Now you have 3 tens and 12 ones.",
+    "sha256": "e5dd0f8aad2a543bdc4cfe31dee2aa523cd49dd4d52e963fe631cdd8389176be",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session1/shared_13_02.mp3": {
+    "text": "Take away 7 ones.",
+    "spoken_text": "Take away 7 ones.",
+    "sha256": "7cdf2556ff0b82a8ed3373794bf16d61865f4011ba5ef340d3d8b97000d6d464",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session1/shared_16_02.mp3": {
+    "text": "42 − 7 = 35.",
+    "spoken_text": "42 minus 7 equals 35.",
+    "sha256": "657a298e11c9f69b9d0f2f273c36bc4542fa369346e3365523bbbbda67576bd4",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session1/shared_16_03.mp3": {
+    "text": "Well done!",
+    "spoken_text": "Well done!",
+    "sha256": "2f6600134c01241d99ea6dabad879036825d1ec9d1b6d6abb50ae2ee0ae86e87",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session1/shared_17.mp3": {
+    "text": "Look at the ones.",
+    "spoken_text": "Look at the ones.",
+    "sha256": "515d8d77384538ac0a4038d3d0bccf13c24abeec3bafeb599e29b296a25f91ca",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session1/shared_20.mp3": {
+    "text": "Now there are five tens and eleven ones.",
+    "spoken_text": "Now there are five tens and eleven ones.",
+    "sha256": "ab9f928b746452b771d46b5103bfe741f68c1062e52157b1681bde68e5544fa4",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session1/shared_20_02.mp3": {
+    "text": "Take away eight ones.",
+    "spoken_text": "Take away eight ones.",
+    "sha256": "10822bd4ca81ac2c0489d8a591047d574a3c3c012134c0dd542bfc7026ca95cd",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session1/shared_21.mp3": {
+    "text": "Three ones remain with five tens, so the answer is 53.",
+    "spoken_text": "Three ones remain with five tens, so the answer is 53.",
+    "sha256": "fbdd8c90f42958e13bbfdc1419bd3c99cdaa896568b17df306b8d00c3da4b6d1",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session1/shared_25_02.mp3": {
+    "text": "61 − 8 = 53.",
+    "spoken_text": "61 minus 8 equals 53.",
+    "sha256": "f3cfa5e27f76edbf11f15233a30aa508fb25336eb2ee41a2b9f7af7b1b935034",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session4/authored_support_0.mp3": {
+    "text": "Tens go under tens.",
+    "spoken_text": "Tens go under tens.",
+    "sha256": "6ee185f885c117acbbf60d7f597d30c954b946d21d43dc5c99b51ae232b54719",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session4/authored_support_0_02.mp3": {
+    "text": "Ones go under ones.",
+    "spoken_text": "Ones go under ones.",
+    "sha256": "479eecd62c0821ccc677d3163b11cbb82ae07603dd5701c080b6c221584e66f6",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session4/authored_support_1.mp3": {
+    "text": "Compare the ones digits first.",
+    "spoken_text": "Compare the ones digits first.",
+    "sha256": "3a7fb2578c00adc6adabc3ce2eb89453b3d5f852344dee93059ca71235c16a0d",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session4/authored_support_2.mp3": {
+    "text": "Exchange one ten when needed.",
+    "spoken_text": "Exchange one ten when needed.",
+    "sha256": "8c33afa4667b73f9f4e9b7429bd231ea336a7a0edd69f334b5402ed8ad4f8ffa",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session4/authored_support_3.mp3": {
+    "text": "Subtract ones, then subtract tens.",
+    "spoken_text": "Subtract ones, then subtract tens.",
+    "sha256": "0b3f90e9485ffdbe289c3ba8264ef754b19f19bb322d581780045845eb6ce013",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session4/authored_support_4.mp3": {
+    "text": "Build 43 using tens and ones.",
+    "spoken_text": "Build 43 using tens and ones.",
+    "sha256": "7e08c90fc87a88025463542497c41137a9bdcb774a4c412c35edee07c02d5ac7",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session4/authored_support_4_02.mp3": {
+    "text": "The blocks are ready!",
+    "spoken_text": "The blocks are ready!",
+    "sha256": "453ef4ee4519c2054a9ae9461dcf4936a1c5da90c447604fe115950e29004253",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session4/authored_support_5.mp3": {
+    "text": "Build 18 in a different colour.",
+    "spoken_text": "Build 18 in a different colour.",
+    "sha256": "acbeddd22c9048481165d5940eabb25bc5fa43742cc91d5bd13fd86c90f515ef",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session4/authored_support_5_02.mp3": {
+    "text": "Blue shows what to take away.",
+    "spoken_text": "Blue shows what to take away.",
+    "sha256": "0662151fffeeadd4ef5cf898a8e622fa4cf83e40522b5feffdeea2676f19b099",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session4/authored_support_6.mp3": {
+    "text": "Do you have enough ones to subtract eight ones?",
+    "spoken_text": "Do you have enough ones to subtract eight ones?",
+    "sha256": "345f5760edc5d2433f584d64e27bd1b825a81f45a749274263467bc7f6b3867a",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session4/authored_support_7.mp3": {
+    "text": "Exchange one ten, then remove 8 ones and 1 ten.",
+    "spoken_text": "Exchange one ten, then remove 8 ones and 1 ten.",
+    "sha256": "326e07f1254d12231c1d2baddb989e0558eb1238e43d8ca6b883ece7fbb9bc7a",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session4/authored_support_8.mp3": {
+    "text": "Count the blocks that remain.",
+    "spoken_text": "Count the blocks that remain.",
+    "sha256": "62a9cc2c43f5071c7b25008fd0ca77755c5635e2a1efdf35a6fc2976b2f162bd",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session4/authored_support_9.mp3": {
+    "text": "Regroup 52 as 4 tens and 12 ones.",
+    "spoken_text": "Regroup 52 as 4 tens and 12 ones.",
+    "sha256": "d23bda77535f2868cbc78b56d0a1babd15f55115631a3ba79d8248da7ba1d655",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session4/authored_support_11.mp3": {
+    "text": "Exchange one ten.",
+    "spoken_text": "Exchange one ten.",
+    "sha256": "8fafb94dcf1a126cde24e50b6df8db58ea6369c56b2ee5488c6e9008ab10ecc8",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session4/authored_support_11_02.mp3": {
+    "text": "Add ten ones to the 4 ones.",
+    "spoken_text": "Add ten ones to the 4 ones.",
+    "sha256": "8879ea5aa9acc979c95b8d64cfb9772053b5ca966ca63cafb3c71d806b4a9d8c",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session4/authored_support_13.mp3": {
+    "text": "Subtract the ones first, then subtract the tens.",
+    "spoken_text": "Subtract the ones first, then subtract the tens.",
+    "sha256": "1a474fc943acb958b9e98d72c67567e576a65906aa23d843af59dbc44225048a",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session4/authored_support_15.mp3": {
+    "text": "One ten was exchanged from the 4 tens.",
+    "spoken_text": "One ten was exchanged from the 4 tens.",
+    "sha256": "8ce14f105e433c56881b1ee8a565c31155a84a139fafce36e8888ef86de83d51",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session4/authored_support_17.mp3": {
+    "text": "After regrouping, remove 8 ones and 1 ten.",
+    "spoken_text": "After regrouping, remove 8 ones and 1 ten.",
+    "sha256": "a67051c2dc51efba76f742ccbd9f6596272053e6ae4e867baa3dbfefa713d20d",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session4/authored_support_19.mp3": {
+    "text": "Compare the ones.",
+    "spoken_text": "Compare the ones.",
+    "sha256": "c38ada5c9b95ba38463adb75c758e4425ba81bfb7f6bcef8adf953acb0645ad2",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session4/authored_support_20_02.mp3": {
+    "text": "Then 12 − 7 = 5 and 3 − 1 = 2.",
+    "spoken_text": "Then 12 minus 7 equals 5 and 3 minus 1 equals 2.",
+    "sha256": "954bfcbb90cb1a28f453f32a4d0faac2a31642b1d1ff680a5a2ccc4a6f89d54c",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session4/authored_support_22_02.mp3": {
+    "text": "Then 13 − 6 = 7 and 4 − 2 = 2.",
+    "spoken_text": "Then 13 minus 6 equals 7 and 4 minus 2 equals 2.",
+    "sha256": "2ce2fdfa9468cbce0214238442b82df5dceb733f99c24496369ce9137c40ca4d",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session4/authored_support_24_02.mp3": {
+    "text": "Then 11 − 4 = 7 and 5 − 3 = 2.",
+    "spoken_text": "Then 11 minus 4 equals 7 and 5 minus 3 equals 2.",
+    "sha256": "99d30749d0e07faa83677165ccc86ecd85676c728103e07b1373e9a5c47cf7c0",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session4/authored_support_26_02.mp3": {
+    "text": "Then 12 − 5 = 7 and 6 − 4 = 2.",
+    "spoken_text": "Then 12 minus 5 equals 7 and 6 minus 4 equals 2.",
+    "sha256": "200aff5b346522b6cf34cf53b0ca3df9bc281b6400e13e6ddf7f0f616d7e4e77",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session4/authored_support_28_02.mp3": {
+    "text": "Then 14 − 7 = 7 and 7 − 3 = 4.",
+    "spoken_text": "Then 14 minus 7 equals 7 and 7 minus 3 equals 4.",
+    "sha256": "8baf6d70246a9321316d4d7ac788e4af9a8ca741009dea59a560ae3f97f9bcd4",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session4/authored_support_29.mp3": {
+    "text": "Look at 43 and the blue 18 first.",
+    "spoken_text": "Look at 43 and the blue 18 first.",
+    "sha256": "dcde1a978e11456e81af815b5628d65bb5659364947e6d65ac72e8042f5ad256",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session4/authored_support_29_02.mp3": {
+    "text": "Tap Next.",
+    "spoken_text": "Tap Next.",
+    "sha256": "3aa2b38e422d919943a677c446ca8698b6cf152f99e62c09d4217024b4332070",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session4/authored_support_30.mp3": {
+    "text": "Subtract the eight ones first.",
+    "spoken_text": "Subtract the eight ones first.",
+    "sha256": "061deb71db95f11f65259cc9daf8835cdd5d237b1548e30bb666b325af2f992e",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session4/authored_support_31.mp3": {
+    "text": "One ten has already been taken away.",
+    "spoken_text": "One ten has already been taken away.",
+    "sha256": "1d5630be82c57f64ef027f437c501f91b891c3b1b23d84e9ccb0225557f71ebc",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session4/authored_support_31_02.mp3": {
+    "text": "Count what remains.",
+    "spoken_text": "Count what remains.",
+    "sha256": "5039ebc950d8decb16558e400a873c08167bc669da1ede829cc561850724a661",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session4/authored_support_32.mp3": {
+    "text": "Exchange one ten first.",
+    "spoken_text": "Exchange one ten first.",
+    "sha256": "e79aaf9ecc0254ea1fbf963568191d3b4bbc48699b73ede17396d33e17e46723",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session4/authored_support_32_02.mp3": {
+    "text": "Three ones are not enough.",
+    "spoken_text": "Three ones are not enough.",
+    "sha256": "fe2fd7e29399304edbb12c2cd9ae5fb3c7f994460ea29b3e2db956668412b6e7",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session4/authored_support_33.mp3": {
+    "text": "Take away exactly eight ones, then one ten.",
+    "spoken_text": "Take away exactly eight ones, then one ten.",
+    "sha256": "b7efc877b8c075de299dc7c993ecde86d61facefd62abb2ca225c8076cda4e04",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session4/authored_support_34.mp3": {
+    "text": "Remove eight ones and one ten, then count the blocks.",
+    "spoken_text": "Remove eight ones and one ten, then count the blocks.",
+    "sha256": "b66132806ac72194ebd1e0ede5781b65cee590a1e5b9ad4d3be9cb972a2860fe",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session4/authored_support_35_02.mp3": {
+    "text": "Two tens and five ones make 25.",
+    "spoken_text": "Two tens and five ones make 25.",
+    "sha256": "487d830a64520c3e745ec13dceb5e41f7ede28d2e71c91db43222fbcc3277ca0",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session6/explore_easy_selection.mp3": {
+    "text": "You chose Easy: 57 minus 4.",
+    "spoken_text": "You chose Easy: 57 minus 4.",
+    "sha256": "78840b0b0c0243cd26f03b9cb2f09722d67c5b505e363b9569f65a5f9d7cd764",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session6/explore_easy_selection_02.mp3": {
+    "text": "Tap Start Challenge when you are ready.",
+    "spoken_text": "Tap Start Challenge when you are ready.",
+    "sha256": "3ee55b8160b67119dc8f185009b54c25552845bdc8e60be644cdd23cc6e7da83",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session6/explore_easy_intro.mp3": {
+    "text": "Let us try the Easy challenge: 57 minus 4.",
+    "spoken_text": "Let us try the Easy challenge: 57 minus 4.",
+    "sha256": "270dc7d6a800e8d1e7116362e314129ce7614fcb7f6ae4c04f59402c982fa92f",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session6/explore_easy_intro_02.mp3": {
+    "text": "You have five tens and seven ones.",
+    "spoken_text": "You have five tens and seven ones.",
+    "sha256": "f8778ae8fe722c5c940f2e440661c5c5248ba13906f4023c0e89f76fd7b63373",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session6/explore_easy_intro_03.mp3": {
+    "text": "Take away four ones, then count what remains.",
+    "spoken_text": "Take away four ones, then count what remains.",
+    "sha256": "8d27eb0b9134a16311dcb52fab34c1acdd262b27fcf1b0db8d9e6e791acf4d6f",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session6/explore_easy_hint.mp3": {
+    "text": "Keep the five tens.",
+    "spoken_text": "Keep the five tens.",
+    "sha256": "b52463a31aef6246a519569f90c0b1397f34a4484330a22dc6bbd07a3bf36c43",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session6/explore_easy_hint_02.mp3": {
+    "text": "Take away four of the seven ones.",
+    "spoken_text": "Take away four of the seven ones.",
+    "sha256": "b8874095319bb46f2b1fa4c92a01d6ceb3e573f1790255d1d68a53775eba494e",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session6/explore_easy_hint_03.mp3": {
+    "text": "Count the ones left.",
+    "spoken_text": "Count the ones left.",
+    "sha256": "3fb7ca0ab613d9f7e582e608678f41ba19f688de338127b167dabf1b06b7cf29",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session6/explore_easy_retry.mp3": {
+    "text": "Good try!",
+    "spoken_text": "Good try!",
+    "sha256": "0788240296871d504e043abe2c41da9d71417979103954acdcf7e12aee6dc09e",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session6/explore_easy_retry_02.mp3": {
+    "text": "Look at the seven ones again.",
+    "spoken_text": "Look at the seven ones again.",
+    "sha256": "d4d57c702a9ee76e4ffeaee6464519174d24bcbb2c8a7f3dcc9e3f5b3b2c4229",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session6/explore_easy_retry_03.mp3": {
+    "text": "Take away four ones, then check your tens and ones.",
+    "spoken_text": "Take away four ones, then check your tens and ones.",
+    "sha256": "901716ac97e97c89b0074e5ca8c2052df471c34e52a0e88ac01b34787cdf70ff",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session6/explore_easy_correct.mp3": {
+    "text": "Great job!",
+    "spoken_text": "Great job!",
+    "sha256": "77d168c4dec5951622603051be317e0ef9240e5cfa3accea90a7801e9ed73a8d",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session6/explore_easy_correct_02.mp3": {
+    "text": "Five tens and three ones make 53.",
+    "spoken_text": "Five tens and three ones make 53.",
+    "sha256": "627ea1f4b0e7d864e53cbac32056d6a65683acff9329d4d858c5c4daa945aaa5",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session6/explore_easy_correct_03.mp3": {
+    "text": "So, 57 minus 4 equals 53.",
+    "spoken_text": "So, 57 minus 4 equals 53.",
+    "sha256": "51fccd1711c4d00125df152ffd8b6dccdc1cf566a8f4a7a1c68cefdfa8b05575",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session6/explore_medium_selection.mp3": {
+    "text": "You chose Medium: 68 minus 32.",
+    "spoken_text": "You chose Medium: 68 minus 32.",
+    "sha256": "edbe6185a9c2b0d9e8d35e5a4e136a58e79853ae7ac031b3c083884a884c8275",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session6/explore_medium_intro.mp3": {
+    "text": "Let us try the Medium challenge: 68 minus 32.",
+    "spoken_text": "Let us try the Medium challenge: 68 minus 32.",
+    "sha256": "89ce39c901b79d4df7e6c3f2e4bb5b6eedec57e51a9587ac8d7d8ec057b45a0c",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session6/explore_medium_intro_02.mp3": {
+    "text": "Line up the tens and ones.",
+    "spoken_text": "Line up the tens and ones.",
+    "sha256": "761a5dcf5b4d6e9aaaf6c6b87b487484615ca8f3e9830174f1c936fac848764a",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session6/explore_medium_intro_03.mp3": {
+    "text": "Take away two ones first, then take away three tens.",
+    "spoken_text": "Take away two ones first, then take away three tens.",
+    "sha256": "9bf4bf8a5ee9c0974bf3c7280f951e73cbd4ca554dfc998a12d9b079e8a97f06",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session6/explore_medium_hint.mp3": {
+    "text": "Eight ones are enough to take away two ones.",
+    "spoken_text": "Eight ones are enough to take away two ones.",
+    "sha256": "15f7dadaa29752ca0c38828a12df50a6f7dc3b76233d8f5289a41e1c622307db",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session6/explore_medium_hint_03.mp3": {
+    "text": "Then subtract three tens from six tens.",
+    "spoken_text": "Then subtract three tens from six tens.",
+    "sha256": "929fed984f7c9a4c8f1c2875d37bc8f010ef55f4f8f59fed7b98fb963f851239",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session6/explore_medium_retry_02.mp3": {
+    "text": "Check each place.",
+    "spoken_text": "Check each place.",
+    "sha256": "9d7cd785852f175e98349c920bead901d35a379e9a625a3ef5ccb07ce5ef53fa",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session6/explore_medium_retry_03.mp3": {
+    "text": "Subtract two ones from eight ones, then subtract three tens from six tens.",
+    "spoken_text": "Subtract two ones from eight ones, then subtract three tens from six tens.",
+    "sha256": "abfed6416e312cbdaad1b1b8c3c9c8d58185c005be9bb152319d69451154d236",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session6/explore_medium_correct.mp3": {
+    "text": "Well done!",
+    "spoken_text": "Well done!",
+    "sha256": "4e62835ec3bc6904fd54726ac3f44d249423cb248bea80cc2979dddf719ea680",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session6/explore_medium_correct_02.mp3": {
+    "text": "Three tens and six ones make 36.",
+    "spoken_text": "Three tens and six ones make 36.",
+    "sha256": "941f39e7996786e209d46bfa60bc6778caeb507834ff4c582cb9d312d0fc1b0f",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session6/explore_medium_correct_03.mp3": {
+    "text": "So, 68 minus 32 equals 36.",
+    "spoken_text": "So, 68 minus 32 equals 36.",
+    "sha256": "99750934fc986e2d28c6aca85d90b0568d0331aba2e5c8c57da08c99248de490",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session6/explore_challenge_selection.mp3": {
+    "text": "You chose Challenge: 42 minus 19.",
+    "spoken_text": "You chose Challenge: 42 minus 19.",
+    "sha256": "bb17961bd048ae5e8d146257d6078bbe047a1242b6c4fa850ee036daba6bacb0",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session6/explore_challenge_intro.mp3": {
+    "text": "Let us try the Challenge: 42 minus 19.",
+    "spoken_text": "Let us try the Challenge: 42 minus 19.",
+    "sha256": "a82d24c087be386a3752e1ccb96bcd5525d71e2a984a2b69c223d0bf311d2710",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session6/explore_challenge_intro_02.mp3": {
+    "text": "Two ones are not enough to take away nine ones.",
+    "spoken_text": "Two ones are not enough to take away nine ones.",
+    "sha256": "2319d9fa6bf69033258e5833b6b239807ee096917291d4ec577e1cdcdc5ddcef",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session6/explore_challenge_intro_03.mp3": {
+    "text": "Exchange one ten for ten ones first.",
+    "spoken_text": "Exchange one ten for ten ones first.",
+    "sha256": "a8243deb1a5a61fe6079f4fd0cb4df2b236575292966366623d9e9947c6578f0",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session6/explore_challenge_hint.mp3": {
+    "text": "Exchange one ten.",
+    "spoken_text": "Exchange one ten.",
+    "sha256": "5423edb0d48de9cefbbf7a01ddf546cb8fa00ba087a0299d6ba11460303be93e",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session6/explore_challenge_hint_02.mp3": {
+    "text": "Now you have three tens and twelve ones.",
+    "spoken_text": "Now you have three tens and twelve ones.",
+    "sha256": "87fe57367514096c378535c8a5aa4dc9162debfa5196969aa45a65d9f0e02f13",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session6/explore_challenge_hint_03.mp3": {
+    "text": "Take away nine ones, then take away one ten.",
+    "spoken_text": "Take away nine ones, then take away one ten.",
+    "sha256": "1d69ce9e2112d5a10dcac50e909af5e22e0a1e77710d7fcbac16264c1c22c1fb",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session6/explore_challenge_retry.mp3": {
+    "text": "Keep trying!",
+    "spoken_text": "Keep trying!",
+    "sha256": "8c3a1a80cfc6bcac752aab9a195b510bbf5550d64e060f21039d3b1f25755178",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session6/explore_challenge_retry_02.mp3": {
+    "text": "Check the exchange first.",
+    "spoken_text": "Check the exchange first.",
+    "sha256": "81ecc29c3e2daf0feebd19c46174757191bf49e53ec2006c9e8d26a236e2d581",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session6/explore_challenge_retry_03.mp3": {
+    "text": "Subtract nine ones from twelve ones, then subtract one ten from three tens.",
+    "spoken_text": "Subtract nine ones from twelve ones, then subtract one ten from three tens.",
+    "sha256": "882389dd820c01703caf1679b38afc2bf70e64242589a02cbc1b8f21af2ce40c",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session6/explore_challenge_correct.mp3": {
+    "text": "Wonderful work!",
+    "spoken_text": "Wonderful work!",
+    "sha256": "8d10dd7ae33f906ae089233bf6316bb54500d9eba7fd879fd59e92160faa0224",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session6/explore_challenge_correct_02.mp3": {
+    "text": "Two tens and three ones make 23.",
+    "spoken_text": "Two tens and three ones make 23.",
+    "sha256": "f39325fcfe2f539c9a798af10d606e998748fc087c3d66261d57de1c32811f35",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session6/explore_challenge_correct_03.mp3": {
+    "text": "So, 42 minus 19 equals 23.",
+    "spoken_text": "So, 42 minus 19 equals 23.",
+    "sha256": "826e3a619db024156e28fb178bc778f27f47aa3fbd5da8f74d3ed3e258983cf8",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session6/explore_exchanged.mp3": {
+    "text": "You exchanged one ten for ten ones.",
+    "spoken_text": "You exchanged one ten for ten ones.",
+    "sha256": "e2631f59952234b9df25494b36848cc615d05462f122ef9827080d4c367f6c29",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session6/explore_exchanged_02.mp3": {
+    "text": "Now 42 has three tens and twelve ones.",
+    "spoken_text": "Now 42 has three tens and twelve ones.",
+    "sha256": "49e332d249617f5827fb7eb69860f08c1f19b5478b71d34bdb736f633f112203",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session6/explore_exchanged_03.mp3": {
+    "text": "Take away nine ones.",
+    "spoken_text": "Take away nine ones.",
+    "sha256": "39a822e747c6ab3a8f6d88ec7fc5970ca06a902eaa12c8e78b316331c131ce8b",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session6/explore_medium_tens.mp3": {
+    "text": "You have taken away two ones.",
+    "spoken_text": "You have taken away two ones.",
+    "sha256": "c3e129d03989ee57f1f9dc648deb076dd3f1c246fedbb321468324c284049a55",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session6/explore_medium_tens_02.mp3": {
+    "text": "Now take away three tens.",
+    "spoken_text": "Now take away three tens.",
+    "sha256": "4758ab4016f8a5563dd10ae57c1b2dd3938d5e5ae1cdfd2977d4b486f1f6a56f",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session6/explore_challenge_tens.mp3": {
+    "text": "You have taken away nine ones.",
+    "spoken_text": "You have taken away nine ones.",
+    "sha256": "bd831a98e105778effdc8c64ed90fe830b1399ad618ea3ff9faaece34a766a40",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session6/explore_challenge_tens_02.mp3": {
+    "text": "Now take away one ten.",
+    "spoken_text": "Now take away one ten.",
+    "sha256": "e8bbd5350cc876580526dfaf41b99c1a7fbff28c1b4bad09f72b589d20ef0b9d",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session6/explore_count.mp3": {
+    "text": "Count the tens and ones left.",
+    "spoken_text": "Count the tens and ones left.",
+    "sha256": "85d7a2bba0024eabed79cee7711c9d62914c1619beeb56988dcf59252a20df66",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session6/explore_count_02.mp3": {
+    "text": "Enter your answer, or tap Check Answer to check your blocks.",
+    "spoken_text": "Enter your answer, or tap Check Answer to check your blocks.",
+    "sha256": "4a07c12b4f98392d65a4a3d235ac8aee347bc8d5463282d57ca8ebb537b1125e",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session6/explore_answer_needed.mp3": {
+    "text": "Enter one digit for tens and one digit for ones, or finish taking away the blocks first.",
+    "spoken_text": "Enter one digit for tens and one digit for ones, or finish taking away the blocks first.",
+    "sha256": "405c0f157f540dbbc1e85b94f22dac9a9b16e46861476f5a6a9bf54f70e71cab",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session6/explore_ones_first.mp3": {
+    "text": "Subtract the ones first.",
+    "spoken_text": "Subtract the ones first.",
+    "sha256": "f1f561fd16ff37e92e5e49b6288cab087445f13624bf4550419f793590e26c6d",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session6/explore_ones_first_02.mp3": {
+    "text": "Then subtract the tens.",
+    "spoken_text": "Then subtract the tens.",
+    "sha256": "99a8b943099475d90c8d35e310797a51a20672de7915c09799f0b5874cf4111d",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session6/explore_exchange_first.mp3": {
+    "text": "Exchange one ten first.",
+    "spoken_text": "Exchange one ten first.",
+    "sha256": "ea0c97ffff04b190ce8f9fb5d9338d69df4fe19fa45f70acee347f9a09bbca47",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session6/explore_enough_ones.mp3": {
+    "text": "You have taken away enough ones.",
+    "spoken_text": "You have taken away enough ones.",
+    "sha256": "d38bec66076634b96e954506ffb1a4f8bb1fd41e96c3a9fde246e1c06343fee0",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session6/explore_enough_ones_02.mp3": {
+    "text": "Now check the tens.",
+    "spoken_text": "Now check the tens.",
+    "sha256": "8f50ca70e2c7ce3e2053231d7fd0c3b6433dc82bfd904ebce51f0cc3f30d216b",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session6/explore_keep_tens.mp3": {
+    "text": "Keep the remaining tens.",
+    "spoken_text": "Keep the remaining tens.",
+    "sha256": "55bf2cc52e379c882d9de7652f3b0edac0ca6fa75ee261bc5356df8c8dac10fb",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session6/explore_keep_tens_02.mp3": {
+    "text": "Count your answer.",
+    "spoken_text": "Count your answer.",
+    "sha256": "9ec1dcb1651f9f513b130d171456dcf4ea54eee1f041cbc3881b0ab140bdaec3",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session6/explore_try_first.mp3": {
+    "text": "Try an answer first.",
+    "spoken_text": "Try an answer first.",
+    "sha256": "5ecc2a374b04cc7ab35c0c6abbbd277fc3ba830b42f89cd7cc1b75a03bf2438c",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session6/explore_try_first_02.mp3": {
+    "text": "Then you can listen to the explanation.",
+    "spoken_text": "Then you can listen to the explanation.",
+    "sha256": "453215113070c25a594620644d91989a1889852b679b9a7c0023ef629b2c9167",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session7/practice2_missing_simulate.mp3": {
+    "text": "Complete 46 minus the missing number equals 21.",
+    "spoken_text": "Complete 46 minus the missing number equals 21.",
+    "sha256": "7c386f79bee24a543c5beebbc8f048ab83c616db2166f7ebd6d89d03935d8d4c",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session7/practice2_missing_simulate_02.mp3": {
+    "text": "What number goes in the box?",
+    "spoken_text": "What number goes in the box?",
+    "sha256": "b862ce648c342dd38b577199bd298739f564fb324cd1016bd3e0128ac78b0793",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session7/practice2_missing_play.mp3": {
+    "text": "44 minus the missing number equals 19.",
+    "spoken_text": "44 minus the missing number equals 19.",
+    "sha256": "330ae380160b55bec19ba677967ad705baed6520b8c582c0bc9308dacf1ae01d",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session7/practice2_select_first.mp3": {
+    "text": "Choose one solution, then tap Check My Choice.",
+    "spoken_text": "Choose one solution, then tap Check My Choice.",
+    "sha256": "4e75ed080df715f982ac5b933482a2bcb9c6df521114062dc28a218df75071eb",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session7/practice2_explore_correct.mp3": {
+    "text": "Good thinking!",
+    "spoken_text": "Good thinking!",
+    "sha256": "d34096b7a70f4b39aa8b240d6b5482683103debfcd4b97fb041043e2ca886f9a",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session7/practice2_explore_correct_02.mp3": {
+    "text": "The first solution contains an error.",
+    "spoken_text": "The first solution contains an error.",
+    "sha256": "e3c92ce99d4c95d51158ce95a694fc578a8bbfc8898860081ce1326d04c6bee6",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session7/practice2_explore_correct_03.mp3": {
+    "text": "Tap Show Correction to review the steps.",
+    "spoken_text": "Tap Show Correction to review the steps.",
+    "sha256": "c15a8e20085166ecedcd58656d5236b7893326dcba3a5c5414a743f7cc7ebb4f",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session7/practice2_explore_retry.mp3": {
+    "text": "That solution is correct.",
+    "spoken_text": "That solution is correct.",
+    "sha256": "4dc841d642a7a7d925f9fb8e7059dea374e29dba5705baf8504fa4b66fe25904",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session7/practice2_explore_retry_02.mp3": {
+    "text": "Look at the other cards, or tap Show Correction to review the error.",
+    "spoken_text": "Look at the other cards, or tap Show Correction to review the error.",
+    "sha256": "9cd6182134f67af1ed60b3be2cc21e08f1e5e6d92d311276f221bd69625e086d",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session7/practice2_play_locked.mp3": {
+    "text": "Try the problem on your own first.",
+    "spoken_text": "Try the problem on your own first.",
+    "sha256": "28c64ad3cd3c37e74e8d00698e6d1a5ffd77835032d0b29bd71d451507c50fe2",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session7/practice2_play_locked_02.mp3": {
+    "text": "You can review an explanation after answering.",
+    "spoken_text": "You can review an explanation after answering.",
+    "sha256": "a510fd3c5a72c0b60f53ce218694aa6f9bd31ea73b48cef1d032c5a39590c40b",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session7/practice2_input_needed.mp3": {
+    "text": "Enter two digits before you check your answer.",
+    "spoken_text": "Enter two digits before you check your answer.",
+    "sha256": "660a7eba6ac6c4d947d83dca14f7e0e84b4f91c93d4b83ada754efdc068beda6",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session8/guided_worked_1.mp3": {
+    "text": "Exchange one ten: 53 becomes 4 tens and 13 ones.",
+    "spoken_text": "Exchange one ten: 53 becomes 4 tens and 13 ones.",
+    "sha256": "af4e66952d95989cbb1ae6c7055137a1541699dc68a8b38b0fa2b76ba77b79a6",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session8/guided_worked_1_02.mp3": {
+    "text": "Thirteen minus 7 is 6.",
+    "spoken_text": "Thirteen minus 7 is 6.",
+    "sha256": "eb3abf66c1490e0b9f4c8a935d3bd7ee1673bc67226ef67f86217afec4155e47",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session8/guided_worked_1_03.mp3": {
+    "text": "Four tens minus 2 tens is 2 tens.",
+    "spoken_text": "Four tens minus 2 tens is 2 tens.",
+    "sha256": "36e8f38a5fbd2c27f4016a061286b52d8b151e3c9d36de2f5375e24841d3ae50",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session8/guided_worked_1_04.mp3": {
+    "text": "There are 26 books remaining.",
+    "spoken_text": "There are 26 books remaining.",
+    "sha256": "18c065575c8531045ae7bb2a5e71227f74ea2ab13dd00814f5cb75abb83d7c7e",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session8/challenge_worked_1.mp3": {
+    "text": "Exchange one ten: 56 becomes 4 tens and 16 ones.",
+    "spoken_text": "Exchange one ten: 56 becomes 4 tens and 16 ones.",
+    "sha256": "a8e7393c80362a9ba961f20d82c14cd3b5125ae8dae03b14ed920210af0619d3",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session8/challenge_worked_1_02.mp3": {
+    "text": "Sixteen minus 8 is 8.",
+    "spoken_text": "Sixteen minus 8 is 8.",
+    "sha256": "0c2c33659f33ae8b67e6408ebde405c95b5354e75e8dcff7517c5367c0523093",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session8/challenge_worked_1_03.mp3": {
+    "text": "Four tens minus 1 ten is 3 tens.",
+    "spoken_text": "Four tens minus 1 ten is 3 tens.",
+    "sha256": "e897c482643e91be3f00107e35d37c36e30b1bc784f950c50bc3935b355ddfc2",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session8/challenge_worked_1_04.mp3": {
+    "text": "Ana has 38 stickers remaining.",
+    "spoken_text": "Ana has 38 stickers remaining.",
+    "sha256": "bf33bdeec393bc9e46760a910903b72e039888402745a4903b378e1ccb66f516",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session8/guided_worked_2.mp3": {
+    "text": "Exchange one ten: 35 becomes 2 tens and 15 ones.",
+    "spoken_text": "Exchange one ten: 35 becomes 2 tens and 15 ones.",
+    "sha256": "139f7a3d03b8d13d5ff3e412838771ac83d4471c6d83d9de5d9b72ba9f9fcfff",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session8/guided_worked_2_02.mp3": {
+    "text": "Fifteen minus 8 is 7.",
+    "spoken_text": "Fifteen minus 8 is 7.",
+    "sha256": "23b612f37752d6e79f011396d280dc908de1462eef5c1711b69467e2f44988aa",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session8/guided_worked_2_03.mp3": {
+    "text": "Two tens remain, so Ben has 27 pesos left.",
+    "spoken_text": "Two tens remain, so Ben has 27 pesos left.",
+    "sha256": "491dbcb7218bad57d1494571a03dfc2481b6b53b24093417f73c614d62e59104",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session8/challenge_worked_2.mp3": {
+    "text": "Exchange one ten: 82 becomes 7 tens and 12 ones.",
+    "spoken_text": "Exchange one ten: 82 becomes 7 tens and 12 ones.",
+    "sha256": "532c46f064fff223def6be535801902437a60b353e6471b4b0945fb22ccc8504",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session8/challenge_worked_2_02.mp3": {
+    "text": "Twelve minus 5 is 7.",
+    "spoken_text": "Twelve minus 5 is 7.",
+    "sha256": "a8a435d581953d41958356a780a0ec7a0ab7f2a2d096c8c02492960abb368885",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session8/challenge_worked_2_03.mp3": {
+    "text": "Seven tens minus 3 tens is 4 tens.",
+    "spoken_text": "Seven tens minus 3 tens is 4 tens.",
+    "sha256": "4f0efab75d9313c0053b1d1b4d59d98f8d6925f1e97355605d3fcf779c27c9b5",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session8/challenge_worked_2_04.mp3": {
+    "text": "There are 47 books remaining in the library.",
+    "spoken_text": "There are 47 books remaining in the library.",
+    "sha256": "520d603039d27ecef41bba8b1c46296216a47e5e1ac361f91b0329de5608b91d",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session8/guided_worked_3.mp3": {
+    "text": "Exchange one ten: 62 becomes 5 tens and 12 ones.",
+    "spoken_text": "Exchange one ten: 62 becomes 5 tens and 12 ones.",
+    "sha256": "9f5a459adde1942d0860d965ff1952868ac033c1c7ede128f36e1e9fca75f7d0",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session8/guided_worked_3_02.mp3": {
+    "text": "Twelve minus 8 is 4.",
+    "spoken_text": "Twelve minus 8 is 4.",
+    "sha256": "0bd2c1d4314c96bf2b9dfda66b3f61ee5a22763209cf3e8d0c9c93c5ab25f7b3",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session8/guided_worked_3_03.mp3": {
+    "text": "Five tens minus 2 tens is 3 tens.",
+    "spoken_text": "Five tens minus 2 tens is 3 tens.",
+    "sha256": "76eb67eee8a4d4891c461b051adb550910e33ead9ab53482c2eedbe7c0e0ef38",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session8/guided_worked_3_04.mp3": {
+    "text": "There are 34 sheets remaining.",
+    "spoken_text": "There are 34 sheets remaining.",
+    "sha256": "d1083aeec11fa555159a8058ad99dd19739ae0097a3f1a5676b515a7bd3500bf",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session8/challenge_worked_3.mp3": {
+    "text": "Exchange one ten: 43 becomes 3 tens and 13 ones.",
+    "spoken_text": "Exchange one ten: 43 becomes 3 tens and 13 ones.",
+    "sha256": "2f0006a455c801dc66090eefc0629fbc175a670cff35caf29984fd24bc01b0be",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session8/challenge_worked_3_03.mp3": {
+    "text": "Three tens remain, so Carlo has 36 pesos left.",
+    "spoken_text": "Three tens remain, so Carlo has 36 pesos left.",
+    "sha256": "385955654179e6b441f60e0390deb72872883c16849f93e047ea8876c77bb371",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session8/guided_worked_4.mp3": {
+    "text": "Subtract the ones: 8 minus 5 is 3.",
+    "spoken_text": "Subtract the ones: 8 minus 5 is 3.",
+    "sha256": "1af04452b70df483e34311160aaea18b4bc61f35cb9d822eb090eef196466001",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session8/guided_worked_4_02.mp3": {
+    "text": "Subtract the tens: 4 minus 1 is 3.",
+    "spoken_text": "Subtract the tens: 4 minus 1 is 3.",
+    "sha256": "7a8ffc44d749b211a1e8007d7b600f28317f75bd9f6e2b400cca4d0ad0c57739",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session8/guided_worked_4_03.mp3": {
+    "text": "There are 33 stickers remaining.",
+    "spoken_text": "There are 33 stickers remaining.",
+    "sha256": "1693b803aa4e224232c88f440acc5532446dea1c4cec841a4548ea2a8e55b07b",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session8/challenge_worked_4.mp3": {
+    "text": "Exchange one ten: 91 becomes 8 tens and 11 ones.",
+    "spoken_text": "Exchange one ten: 91 becomes 8 tens and 11 ones.",
+    "sha256": "7fe664c5b84da0d6bab45d6144a50ffb98a768630c86545f88d62f1c36c399ab",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session8/challenge_worked_4_02.mp3": {
+    "text": "Eleven minus 6 is 5.",
+    "spoken_text": "Eleven minus 6 is 5.",
+    "sha256": "0a48908e999755623dc1425b2d34a6d319a88bf63527c9e907f7b79802ac848d",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session8/challenge_worked_4_03.mp3": {
+    "text": "Eight tens minus 4 tens is 4 tens.",
+    "spoken_text": "Eight tens minus 4 tens is 4 tens.",
+    "sha256": "39c8fdccf0462a2847dcdde16dd5b721b8d7be6b5a868665e027aac708bceec3",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session8/challenge_worked_4_04.mp3": {
+    "text": "The farmer has 45 mangoes remaining.",
+    "spoken_text": "The farmer has 45 mangoes remaining.",
+    "sha256": "73e9d55e8bf418997730b258d58eb2c66934256c69cd226a772afc244363a03c",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session8/guided_worked_5.mp3": {
+    "text": "Exchange one ten: 74 becomes 6 tens and 14 ones.",
+    "spoken_text": "Exchange one ten: 74 becomes 6 tens and 14 ones.",
+    "sha256": "99ae15cb4f54d5027c9b4ba33865dc0036fcee66f7a643d42320a2969ce74e31",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session8/guided_worked_5_02.mp3": {
+    "text": "Fourteen minus 6 is 8.",
+    "spoken_text": "Fourteen minus 6 is 8.",
+    "sha256": "dec9ffc8bbc13df00cbec759091510e2478b12372b43f7d4ec2bba062c13135f",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session8/guided_worked_5_03.mp3": {
+    "text": "Six tens minus 3 tens is 3 tens.",
+    "spoken_text": "Six tens minus 3 tens is 3 tens.",
+    "sha256": "830ee1ae436bf412f4a43699ce1fafe8ba30951fe96a963bf4347f7af4e17cda",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session8/guided_worked_5_04.mp3": {
+    "text": "There are 38 mangoes remaining.",
+    "spoken_text": "There are 38 mangoes remaining.",
+    "sha256": "aeb8b9cd30d36c71cbe1baa4e6a96b1596623d1cca0ed5abb2ac683c7cece851",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session8/challenge_worked_5.mp3": {
+    "text": "Exchange one ten: 65 becomes 5 tens and 15 ones.",
+    "spoken_text": "Exchange one ten: 65 becomes 5 tens and 15 ones.",
+    "sha256": "df42015ccd4685a6828e9cbda6466884288360827dc40e1ffa1f6644c3d03e94",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session8/challenge_worked_5_02.mp3": {
+    "text": "Fifteen minus 7 is 8.",
+    "spoken_text": "Fifteen minus 7 is 8.",
+    "sha256": "770b5fd28fac6146ed268b5f587deba920aa5c5f25bc8b820a0f924e8130b6cb",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  },
+  "audio/session8/challenge_worked_5_04.mp3": {
+    "text": "The teacher has 38 pencils remaining.",
+    "spoken_text": "The teacher has 38 pencils remaining.",
+    "sha256": "41469c76104d2ece549ee6630969c3d1282505d34e3934c4455e65bc617b0046",
+    "model": "hexgrad/Kokoro-82M",
+    "voice": "af_heart",
+    "speed": 0.88
+  }
+}

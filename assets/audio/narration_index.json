@@ -1,0 +1,4006 @@
+{
+  "When subtracting two-digit numbers, line up the tens and ones.": [
+    "audio/session4/learn_intro.mp3"
+  ],
+  "Tens must be under tens, and ones must be under ones.": [
+    "audio/session4/learn_intro_02.mp3"
+  ],
+  "Subtract the ones first.": [
+    "audio/session4/learn_intro_03.mp3"
+  ],
+  "When subtracting two-digit numbers, line up the tens and ones. Tens must be under tens, and ones must be under ones. Subtract the ones first.": [
+    "audio/session4/learn_intro.mp3",
+    "audio/session4/learn_intro_02.mp3",
+    "audio/session4/learn_intro_03.mp3"
+  ],
+  "Let us solve 52 minus 27.": [
+    "audio/session4/learn_example_52_27.mp3"
+  ],
+  "Two ones cannot subtract seven ones, so we exchange one ten.": [
+    "audio/session4/learn_example_52_27_02.mp3"
+  ],
+  "The number 52 becomes 4 tens and 12 ones.": [
+    "audio/session4/learn_example_52_27_03.mp3"
+  ],
+  "Now subtract the ones: 12 minus 7 equals 5.": [
+    "audio/session4/learn_example_52_27_04.mp3"
+  ],
+  "Then subtract the tens: 4 tens minus 2 tens equals 2 tens.": [
+    "audio/session4/learn_example_52_27_05.mp3"
+  ],
+  "The answer is 25.": [
+    "audio/session4/learn_example_52_27_06.mp3"
+  ],
+  "Let us solve 52 minus 27. Two ones cannot subtract seven ones, so we exchange one ten. The number 52 becomes 4 tens and 12 ones. Now subtract the ones: 12 minus 7 equals 5. Then subtract the tens: 4 tens minus 2 tens equals 2 tens. The answer is 25.": [
+    "audio/session4/learn_example_52_27.mp3",
+    "audio/session4/learn_example_52_27_02.mp3",
+    "audio/session4/learn_example_52_27_03.mp3",
+    "audio/session4/learn_example_52_27_04.mp3",
+    "audio/session4/learn_example_52_27_05.mp3",
+    "audio/session4/learn_example_52_27_06.mp3"
+  ],
+  "Try another example: 64 minus 28.": [
+    "audio/session4/learn_example_64_28.mp3"
+  ],
+  "Exchange one ten, so 64 becomes 5 tens and 14 ones.": [
+    "audio/session4/learn_example_64_28_02.mp3"
+  ],
+  "Fourteen minus 8 equals 6, and 5 tens minus 2 tens equals 3 tens.": [
+    "audio/session4/learn_example_64_28_03.mp3"
+  ],
+  "The answer is 36.": [
+    "audio/session4/learn_example_64_28_04.mp3"
+  ],
+  "Try another example: 64 minus 28. Exchange one ten, so 64 becomes 5 tens and 14 ones. Fourteen minus 8 equals 6, and 5 tens minus 2 tens equals 3 tens. The answer is 36.": [
+    "audio/session4/learn_example_64_28.mp3",
+    "audio/session4/learn_example_64_28_02.mp3",
+    "audio/session4/learn_example_64_28_03.mp3",
+    "audio/session4/learn_example_64_28_04.mp3"
+  ],
+  "Build 43 using four tens rods and three ones cubes.": [
+    "audio/session4/explore_intro.mp3"
+  ],
+  "Now build 18 in a different colour.": [
+    "audio/session4/explore_intro_02.mp3"
+  ],
+  "Do we have enough ones to subtract eight ones?": [
+    "audio/session4/explore_intro_03.mp3"
+  ],
+  "No.": [
+    "audio/session4/explore_intro_04.mp3"
+  ],
+  "Exchange one ten from 43 to make 3 tens and 13 ones.": [
+    "audio/session4/explore_intro_05.mp3"
+  ],
+  "Remove eight ones and one ten.": [
+    "audio/session4/explore_intro_06.mp3"
+  ],
+  "Two tens and five ones remain, so 43 minus 18 equals 25.": [
+    "audio/session4/explore_intro_07.mp3"
+  ],
+  "Build 43 using four tens rods and three ones cubes. Now build 18 in a different colour. Do we have enough ones to subtract eight ones? No. Exchange one ten from 43 to make 3 tens and 13 ones. Remove eight ones and one ten. Two tens and five ones remain, so 43 minus 18 equals 25.": [
+    "audio/session4/explore_intro.mp3",
+    "audio/session4/explore_intro_02.mp3",
+    "audio/session4/explore_intro_03.mp3",
+    "audio/session4/explore_intro_04.mp3",
+    "audio/session4/explore_intro_05.mp3",
+    "audio/session4/explore_intro_06.mp3",
+    "audio/session4/explore_intro_07.mp3"
+  ],
+  "Let us practise two-digit subtraction.": [
+    "audio/session4/simulate_instruction.mp3"
+  ],
+  "Keep the place values aligned and remember to regroup if the top ones digit is smaller than the bottom ones digit.": [
+    "audio/session4/simulate_instruction_02.mp3"
+  ],
+  "Let us practise two-digit subtraction. Keep the place values aligned and remember to regroup if the top ones digit is smaller than the bottom ones digit.": [
+    "audio/session4/simulate_instruction.mp3",
+    "audio/session4/simulate_instruction_02.mp3"
+  ],
+  "Correct!": [
+    "audio/session1/shared_0.mp3"
+  ],
+  "Well done.": [
+    "audio/session4/correct_feedback_02.mp3"
+  ],
+  "You kept the place values aligned.": [
+    "audio/session4/correct_feedback_03.mp3"
+  ],
+  "Correct! Well done. You kept the place values aligned.": [
+    "audio/session4/correct_feedback.mp3",
+    "audio/session4/correct_feedback_02.mp3",
+    "audio/session4/correct_feedback_03.mp3"
+  ],
+  "Good try!": [
+    "audio/session4/incorrect_hint.mp3"
+  ],
+  "Look at the ones again.": [
+    "audio/session4/incorrect_hint_02.mp3"
+  ],
+  "Do you need to exchange one ten?": [
+    "audio/session4/incorrect_hint_03.mp3"
+  ],
+  "Good try! Look at the ones again. Do you need to exchange one ten?": [
+    "audio/session4/incorrect_hint.mp3",
+    "audio/session4/incorrect_hint_02.mp3",
+    "audio/session4/incorrect_hint_03.mp3"
+  ],
+  "Let us do it together.": [
+    "audio/session4/incorrect_extra_support.mp3"
+  ],
+  "Exchange one ten for ten ones.": [
+    "audio/session4/incorrect_extra_support_02.mp3"
+  ],
+  "Then subtract the ones before the tens.": [
+    "audio/session4/incorrect_extra_support_03.mp3"
+  ],
+  "Let us do it together. Exchange one ten for ten ones. Then subtract the ones before the tens.": [
+    "audio/session4/incorrect_extra_support.mp3",
+    "audio/session4/incorrect_extra_support_02.mp3",
+    "audio/session4/incorrect_extra_support_03.mp3"
+  ],
+  "Solve each problem by aligning the tens and ones.": [
+    "audio/session4/play_instruction.mp3"
+  ],
+  "Check whether regrouping is necessary before subtracting.": [
+    "audio/session4/play_instruction_02.mp3"
+  ],
+  "Solve each problem by aligning the tens and ones. Check whether regrouping is necessary before subtracting.": [
+    "audio/session4/play_instruction.mp3",
+    "audio/session4/play_instruction_02.mp3"
+  ],
+  "Wonderful work!": [
+    "audio/session4/completion.mp3"
+  ],
+  "You finished the Build and Regroup Two lesson.": [
+    "audio/session4/completion_02.mp3"
+  ],
+  "Keep practising, and remember: ones first, regroup when needed, then subtract the tens!": [
+    "audio/session4/completion_03.mp3"
+  ],
+  "Wonderful work! You finished the Build and Regroup Two lesson. Keep practising, and remember: ones first, regroup when needed, then subtract the tens!": [
+    "audio/session4/completion.mp3",
+    "audio/session4/completion_02.mp3",
+    "audio/session4/completion_03.mp3"
+  ],
+  "Hello, Math Explorer!": [
+    "audio/session1/learn_1.mp3"
+  ],
+  "Before we learn subtraction, let us discover how numbers are made.": [
+    "audio/session1/learn_1_02.mp3"
+  ],
+  "Hello, Math Explorer! Before we learn subtraction, let us discover how numbers are made.": [
+    "audio/session1/learn_1.mp3",
+    "audio/session1/learn_1_02.mp3"
+  ],
+  "A digit is a symbol we use to write a number.": [
+    "audio/session1/learn_2.mp3"
+  ],
+  "For example, 4 and 7 are digits in the number 47.": [
+    "audio/session1/learn_2_02.mp3"
+  ],
+  "A digit is a symbol we use to write a number. For example, 4 and 7 are digits in the number 47.": [
+    "audio/session1/learn_2.mp3",
+    "audio/session1/learn_2_02.mp3"
+  ],
+  "Ones tell us how many individual units we have.": [
+    "audio/session1/learn_3.mp3"
+  ],
+  "Tens tell us how many groups of ten we have.": [
+    "audio/session1/learn_3_02.mp3"
+  ],
+  "When we group ten ones together, we get one ten.": [
+    "audio/session1/learn_3_03.mp3"
+  ],
+  "Ones tell us how many individual units we have. Tens tell us how many groups of ten we have. When we group ten ones together, we get one ten.": [
+    "audio/session1/learn_3.mp3",
+    "audio/session1/learn_3_02.mp3",
+    "audio/session1/learn_3_03.mp3"
+  ],
+  "In a two-digit number, the digit on the left represents tens, and the digit on the right represents ones.": [
+    "audio/session1/learn_4.mp3"
+  ],
+  "Let us look at 47!": [
+    "audio/session1/learn_4_02.mp3"
+  ],
+  "In a two-digit number, the digit on the left represents tens, and the digit on the right represents ones. Let us look at 47!": [
+    "audio/session1/learn_4.mp3",
+    "audio/session1/learn_4_02.mp3"
+  ],
+  "The digit 4 is in the tens place, so its value is 40.": [
+    "audio/session1/learn_5.mp3"
+  ],
+  "The digit 7 is in the ones place, so its value is 7.": [
+    "audio/session1/learn_5_02.mp3"
+  ],
+  "Therefore, 47 means 4 tens and 7 ones.": [
+    "audio/session1/learn_5_03.mp3"
+  ],
+  "Forty plus seven equals 47.": [
+    "audio/session1/learn_5_04.mp3"
+  ],
+  "The digit 4 is in the tens place, so its value is 40. The digit 7 is in the ones place, so its value is 7. Therefore, 47 means 4 tens and 7 ones. Forty plus seven equals 47.": [
+    "audio/session1/learn_5.mp3",
+    "audio/session1/learn_5_02.mp3",
+    "audio/session1/learn_5_03.mp3",
+    "audio/session1/learn_5_04.mp3"
+  ],
+  "Let us build the number 63.": [
+    "audio/session1/explore_1.mp3"
+  ],
+  "A tens rod represents 10, and a small cube represents 1.": [
+    "audio/session1/explore_1_02.mp3"
+  ],
+  "Drag six tens rods into the Tens column and three ones cubes into the Ones column.": [
+    "audio/session1/explore_1_03.mp3"
+  ],
+  "Six tens are 60, and three ones are 3.": [
+    "audio/session1/explore_1_04.mp3"
+  ],
+  "Together, 60 plus 3 equals 63.": [
+    "audio/session1/explore_1_05.mp3"
+  ],
+  "Now try building 25 and 81.": [
+    "audio/session1/explore_1_06.mp3"
+  ],
+  "Let us build the number 63. A tens rod represents 10, and a small cube represents 1. Drag six tens rods into the Tens column and three ones cubes into the Ones column. Six tens are 60, and three ones are 3. Together, 60 plus 3 equals 63. Now try building 25 and 81.": [
+    "audio/session1/explore_1.mp3",
+    "audio/session1/explore_1_02.mp3",
+    "audio/session1/explore_1_03.mp3",
+    "audio/session1/explore_1_04.mp3",
+    "audio/session1/explore_1_05.mp3",
+    "audio/session1/explore_1_06.mp3"
+  ],
+  "Let us practise together.": [
+    "audio/session1/simulate_instruction.mp3"
+  ],
+  "Think about the place of each digit before you answer.": [
+    "audio/session1/simulate_instruction_02.mp3"
+  ],
+  "You can take your time.": [
+    "audio/session1/simulate_instruction_03.mp3"
+  ],
+  "Let us practise together. Think about the place of each digit before you answer. You can take your time.": [
+    "audio/session1/simulate_instruction.mp3",
+    "audio/session1/simulate_instruction_02.mp3",
+    "audio/session1/simulate_instruction_03.mp3"
+  ],
+  "It is time for the Build It Right challenge!": [
+    "audio/session1/play_instruction.mp3"
+  ],
+  "Answer each question by choosing the correct answer or building the number.": [
+    "audio/session1/play_instruction_02.mp3"
+  ],
+  "Check your tens and ones carefully.": [
+    "audio/session1/play_instruction_03.mp3"
+  ],
+  "It is time for the Build It Right challenge! Answer each question by choosing the correct answer or building the number. Check your tens and ones carefully.": [
+    "audio/session1/play_instruction.mp3",
+    "audio/session1/play_instruction_02.mp3",
+    "audio/session1/play_instruction_03.mp3"
+  ],
+  "In 47, how many tens are there?": [
+    "audio/session1/simulate_1.mp3"
+  ],
+  "4 tens.": [
+    "audio/session1/simulate_1_explanation.mp3"
+  ],
+  "Count the tens and ones carefully.": [
+    "audio/session1/simulate_1_explanation_02.mp3"
+  ],
+  "4 tens. Count the tens and ones carefully.": [
+    "audio/session1/simulate_1_explanation.mp3",
+    "audio/session1/simulate_1_explanation_02.mp3"
+  ],
+  "In 47, how many ones are there?": [
+    "audio/session1/simulate_2.mp3"
+  ],
+  "7 ones.": [
+    "audio/session1/simulate_2_explanation.mp3"
+  ],
+  "7 ones. Count the tens and ones carefully.": [
+    "audio/session1/simulate_2_explanation.mp3",
+    "audio/session1/simulate_1_explanation_02.mp3"
+  ],
+  "What is the value of 6 in 63?": [
+    "audio/session1/simulate_3.mp3"
+  ],
+  "A digit in the tens place is worth ten times the digit; a digit in the ones place is worth the digit itself.": [
+    "audio/session1/simulate_3_explanation.mp3"
+  ],
+  "Here the value is 60.": [
+    "audio/session1/simulate_3_explanation_02.mp3"
+  ],
+  "A digit in the tens place is worth ten times the digit; a digit in the ones place is worth the digit itself. Here the value is 60.": [
+    "audio/session1/simulate_3_explanation.mp3",
+    "audio/session1/simulate_3_explanation_02.mp3"
+  ],
+  "What is the value of 3 in 63?": [
+    "audio/session1/simulate_4.mp3"
+  ],
+  "Here the value is 3.": [
+    "audio/session1/simulate_4_explanation_02.mp3"
+  ],
+  "A digit in the tens place is worth ten times the digit; a digit in the ones place is worth the digit itself. Here the value is 3.": [
+    "audio/session1/simulate_3_explanation.mp3",
+    "audio/session1/simulate_4_explanation_02.mp3"
+  ],
+  "What number is made by 5 tens and 2 ones?": [
+    "audio/session1/simulate_5.mp3"
+  ],
+  "52.": [
+    "audio/session1/simulate_5_explanation.mp3"
+  ],
+  "52. Count the tens and ones carefully.": [
+    "audio/session1/simulate_5_explanation.mp3",
+    "audio/session1/simulate_1_explanation_02.mp3"
+  ],
+  "Represent 34 using tens and ones.": [
+    "audio/session1/play_1.mp3"
+  ],
+  "The left digit counts tens; the right digit counts ones.": [
+    "audio/session1/play_1_explanation.mp3"
+  ],
+  "The correct representation is 3 tens and 4 ones.": [
+    "audio/session1/play_1_explanation_02.mp3"
+  ],
+  "The left digit counts tens; the right digit counts ones. The correct representation is 3 tens and 4 ones.": [
+    "audio/session1/play_1_explanation.mp3",
+    "audio/session1/play_1_explanation_02.mp3"
+  ],
+  "How many tens are in 58?": [
+    "audio/session1/play_2.mp3"
+  ],
+  "5 tens.": [
+    "audio/session1/play_2_explanation.mp3"
+  ],
+  "5 tens. Count the tens and ones carefully.": [
+    "audio/session1/play_2_explanation.mp3",
+    "audio/session1/simulate_1_explanation_02.mp3"
+  ],
+  "What number is made by 7 tens and 4 ones?": [
+    "audio/session1/play_3.mp3"
+  ],
+  "74.": [
+    "audio/session1/play_3_explanation.mp3"
+  ],
+  "74. Count the tens and ones carefully.": [
+    "audio/session1/play_3_explanation.mp3",
+    "audio/session1/simulate_1_explanation_02.mp3"
+  ],
+  "What is the value of 6 in 69?": [
+    "audio/session1/play_4.mp3"
+  ],
+  "Which representation shows 82 correctly?": [
+    "audio/session1/play_5.mp3"
+  ],
+  "The correct representation is 8 tens and 2 ones.": [
+    "audio/session1/play_5_explanation_02.mp3"
+  ],
+  "The left digit counts tens; the right digit counts ones. The correct representation is 8 tens and 2 ones.": [
+    "audio/session1/play_1_explanation.mp3",
+    "audio/session1/play_5_explanation_02.mp3"
+  ],
+  "Well done, Math Explorer!": [
+    "audio/session2/completion.mp3"
+  ],
+  "You completed Place Value.": [
+    "audio/session1/completion_02.mp3"
+  ],
+  "Keep practicing and checking your answers.": [
+    "audio/session1/completion_03.mp3"
+  ],
+  "Well done, Math Explorer! You completed Place Value. Keep practicing and checking your answers.": [
+    "audio/session1/completion.mp3",
+    "audio/session1/completion_02.mp3",
+    "audio/session1/completion_03.mp3"
+  ],
+  "Sometimes, we do not have enough ones to subtract the number we need.": [
+    "audio/session2/learn_1.mp3"
+  ],
+  "We can exchange one ten for ten ones.": [
+    "audio/session2/learn_1_02.mp3"
+  ],
+  "This is called regrouping.": [
+    "audio/session2/learn_1_03.mp3"
+  ],
+  "Sometimes, we do not have enough ones to subtract the number we need. We can exchange one ten for ten ones. This is called regrouping.": [
+    "audio/session2/learn_1.mp3",
+    "audio/session2/learn_1_02.mp3",
+    "audio/session2/learn_1_03.mp3"
+  ],
+  "One ten is equal to ten ones.": [
+    "audio/session2/learn_2.mp3"
+  ],
+  "Regrouping changes how the number is shown, but it does not change its total value.": [
+    "audio/session2/learn_2_02.mp3"
+  ],
+  "One ten is equal to ten ones. Regrouping changes how the number is shown, but it does not change its total value.": [
+    "audio/session2/learn_2.mp3",
+    "audio/session2/learn_2_02.mp3"
+  ],
+  "Let us solve 32 minus 7.": [
+    "audio/session2/learn_3.mp3"
+  ],
+  "The number 32 has 3 tens and 2 ones.": [
+    "audio/session2/learn_3_02.mp3"
+  ],
+  "We cannot take away 7 ones from only 2 ones.": [
+    "audio/session2/learn_3_03.mp3"
+  ],
+  "Let us solve 32 minus 7. The number 32 has 3 tens and 2 ones. We cannot take away 7 ones from only 2 ones.": [
+    "audio/session2/learn_3.mp3",
+    "audio/session2/learn_3_02.mp3",
+    "audio/session2/learn_3_03.mp3"
+  ],
+  "Now 32 is shown as 2 tens and 12 ones.": [
+    "audio/session2/learn_4_02.mp3"
+  ],
+  "The total is still 32.": [
+    "audio/session2/learn_4_03.mp3"
+  ],
+  "Exchange one ten for ten ones. Now 32 is shown as 2 tens and 12 ones. The total is still 32.": [
+    "audio/session2/learn_4.mp3",
+    "audio/session2/learn_4_02.mp3",
+    "audio/session2/learn_4_03.mp3"
+  ],
+  "Subtract the ones: 12 minus 7 equals 5.": [
+    "audio/session2/learn_5.mp3"
+  ],
+  "Two tens remain, so the answer is 25.": [
+    "audio/session2/learn_5_02.mp3"
+  ],
+  "Therefore, 32 minus 7 equals 25.": [
+    "audio/session2/learn_5_03.mp3"
+  ],
+  "Subtract the ones: 12 minus 7 equals 5. Two tens remain, so the answer is 25. Therefore, 32 minus 7 equals 25.": [
+    "audio/session2/learn_5.mp3",
+    "audio/session2/learn_5_02.mp3",
+    "audio/session2/learn_5_03.mp3"
+  ],
+  "Look at 42.": [
+    "audio/session2/explore_1.mp3"
+  ],
+  "It has 4 tens and 2 ones.": [
+    "audio/session2/explore_1_02.mp3"
+  ],
+  "Tap one tens rod to exchange it for ten ones.": [
+    "audio/session2/explore_1_03.mp3"
+  ],
+  "Now you have 3 tens and 12 ones.": [
+    "audio/session2/explore_1_04.mp3"
+  ],
+  "Take away 7 ones.": [
+    "audio/session2/explore_1_05.mp3"
+  ],
+  "Count what remains: 3 tens and 5 ones, which makes 35.": [
+    "audio/session1/shared_14.mp3"
+  ],
+  "Look at 42. It has 4 tens and 2 ones. Tap one tens rod to exchange it for ten ones. Now you have 3 tens and 12 ones. Take away 7 ones. Count what remains: 3 tens and 5 ones, which makes 35.": [
+    "audio/session2/explore_1.mp3",
+    "audio/session2/explore_1_02.mp3",
+    "audio/session2/explore_1_03.mp3",
+    "audio/session2/explore_1_04.mp3",
+    "audio/session2/explore_1_05.mp3",
+    "audio/session2/explore_1_06.mp3"
+  ],
+  "Let us check what you know about regrouping.": [
+    "audio/session2/simulate_instruction.mp3"
+  ],
+  "Listen to each question and think about what happens when one ten is exchanged.": [
+    "audio/session2/simulate_instruction_02.mp3"
+  ],
+  "Let us check what you know about regrouping. Listen to each question and think about what happens when one ten is exchanged.": [
+    "audio/session2/simulate_instruction.mp3",
+    "audio/session2/simulate_instruction_02.mp3"
+  ],
+  "Look at the ones digits.": [
+    "audio/session2/play_instruction.mp3"
+  ],
+  "Decide whether you need to regroup.": [
+    "audio/session2/play_instruction_02.mp3"
+  ],
+  "Choose “Regroup” or “No regrouping” for each subtraction problem.": [
+    "audio/session2/play_instruction_03.mp3"
+  ],
+  "Look at the ones digits. Decide whether you need to regroup. Choose “Regroup” or “No regrouping” for each subtraction problem.": [
+    "audio/session2/play_instruction.mp3",
+    "audio/session2/play_instruction_02.mp3",
+    "audio/session2/play_instruction_03.mp3"
+  ],
+  "How many ones are in one ten?": [
+    "audio/session2/simulate_1.mp3"
+  ],
+  "One ten is equal to 10 ones.": [
+    "audio/session2/simulate_1_explanation.mp3"
+  ],
+  "In 42, how many tens and ones are there before regrouping?": [
+    "audio/session2/simulate_2.mp3"
+  ],
+  "The correct representation is 4 tens and 2 ones.": [
+    "audio/session2/simulate_2_explanation_02.mp3"
+  ],
+  "The left digit counts tens; the right digit counts ones. The correct representation is 4 tens and 2 ones.": [
+    "audio/session2/simulate_2_explanation.mp3",
+    "audio/session2/simulate_2_explanation_02.mp3"
+  ],
+  "After exchanging one ten, how many tens remain?": [
+    "audio/session2/simulate_3.mp3"
+  ],
+  "One ten was exchanged, so 4 tens became 3 tens.": [
+    "audio/session2/simulate_3_explanation.mp3"
+  ],
+  "After exchanging one ten, how many ones do we have?": [
+    "audio/session2/simulate_4.mp3"
+  ],
+  "The 2 ones and 10 exchanged ones make 12 ones.": [
+    "audio/session2/simulate_4_explanation.mp3"
+  ],
+  "What is 42 − 7?": [
+    "audio/session3/simulate_1.mp3"
+  ],
+  "Exchange 1 ten: 42 becomes 3 tens and 12 ones.": [
+    "audio/session2/simulate_5_explanation.mp3"
+  ],
+  "12 − 7 = 5 ones; 3 − 0 = 3 tens.": [
+    "audio/session2/simulate_5_explanation_02.mp3"
+  ],
+  "42 − 7 = 35.": [
+    "audio/session2/simulate_5_explanation_03.mp3"
+  ],
+  "Exchange 1 ten: 42 becomes 3 tens and 12 ones. 12 − 7 = 5 ones; 3 − 0 = 3 tens. 42 − 7 = 35.": [
+    "audio/session3/simulate_1_explanation.mp3",
+    "audio/session3/simulate_1_explanation_02.mp3",
+    "audio/session3/simulate_1_explanation_03.mp3"
+  ],
+  "Does 35 − 4 need regrouping?": [
+    "audio/session2/play_1.mp3"
+  ],
+  "No regrouping is needed.": [
+    "audio/session2/play_1_explanation.mp3"
+  ],
+  "5 − 4 = 1 one; 3 − 0 = 3 tens.": [
+    "audio/session2/play_1_explanation_02.mp3"
+  ],
+  "35 − 4 = 31.": [
+    "audio/session2/play_1_explanation_03.mp3"
+  ],
+  "No regrouping is needed. 5 − 4 = 1 one; 3 − 0 = 3 tens. 35 − 4 = 31.": [
+    "audio/session2/play_1_explanation.mp3",
+    "audio/session2/play_1_explanation_02.mp3",
+    "audio/session2/play_1_explanation_03.mp3"
+  ],
+  "Does 42 − 7 need regrouping?": [
+    "audio/session2/play_2.mp3"
+  ],
+  "Does 56 − 3 need regrouping?": [
+    "audio/session2/play_3.mp3"
+  ],
+  "6 − 3 = 3 ones; 5 − 0 = 5 tens.": [
+    "audio/session2/play_3_explanation_02.mp3"
+  ],
+  "56 − 3 = 53.": [
+    "audio/session2/play_3_explanation_03.mp3"
+  ],
+  "No regrouping is needed. 6 − 3 = 3 ones; 5 − 0 = 5 tens. 56 − 3 = 53.": [
+    "audio/session2/play_1_explanation.mp3",
+    "audio/session2/play_3_explanation_02.mp3",
+    "audio/session2/play_3_explanation_03.mp3"
+  ],
+  "Does 61 − 8 need regrouping?": [
+    "audio/session2/play_4.mp3"
+  ],
+  "Exchange 1 ten: 61 becomes 5 tens and 11 ones.": [
+    "audio/session2/play_4_explanation.mp3"
+  ],
+  "11 − 8 = 3 ones; 5 − 0 = 5 tens.": [
+    "audio/session2/play_4_explanation_02.mp3"
+  ],
+  "61 − 8 = 53.": [
+    "audio/session2/play_4_explanation_03.mp3"
+  ],
+  "Exchange 1 ten: 61 becomes 5 tens and 11 ones. 11 − 8 = 3 ones; 5 − 0 = 5 tens. 61 − 8 = 53.": [
+    "audio/session3/simulate_5_explanation.mp3",
+    "audio/session3/simulate_5_explanation_02.mp3",
+    "audio/session3/simulate_5_explanation_03.mp3"
+  ],
+  "Does 74 − 2 need regrouping?": [
+    "audio/session2/play_5.mp3"
+  ],
+  "4 − 2 = 2 ones; 7 − 0 = 7 tens.": [
+    "audio/session2/play_5_explanation_02.mp3"
+  ],
+  "74 − 2 = 72.": [
+    "audio/session2/play_5_explanation_03.mp3"
+  ],
+  "No regrouping is needed. 4 − 2 = 2 ones; 7 − 0 = 7 tens. 74 − 2 = 72.": [
+    "audio/session2/play_1_explanation.mp3",
+    "audio/session2/play_5_explanation_02.mp3",
+    "audio/session2/play_5_explanation_03.mp3"
+  ],
+  "You completed Regrouping.": [
+    "audio/session2/completion_02.mp3"
+  ],
+  "Well done, Math Explorer! You completed Regrouping. Keep practicing and checking your answers.": [
+    "audio/session2/completion.mp3",
+    "audio/session2/completion_02.mp3",
+    "audio/session2/completion_03.mp3"
+  ],
+  "When subtracting a one-digit number from a two-digit number, begin with the ones place.": [
+    "audio/session3/learn_1.mp3"
+  ],
+  "If there are not enough ones, exchange one ten for ten ones.": [
+    "audio/session3/learn_1_02.mp3"
+  ],
+  "Then subtract the ones and count the remaining tens.": [
+    "audio/session3/learn_1_03.mp3"
+  ],
+  "When subtracting a one-digit number from a two-digit number, begin with the ones place. If there are not enough ones, exchange one ten for ten ones. Then subtract the ones and count the remaining tens.": [
+    "audio/session3/learn_1.mp3",
+    "audio/session3/learn_1_02.mp3",
+    "audio/session3/learn_1_03.mp3"
+  ],
+  "Let us solve 42 minus 7.": [
+    "audio/session3/learn_2.mp3"
+  ],
+  "The number 42 has 4 tens and 2 ones.": [
+    "audio/session3/learn_2_02.mp3"
+  ],
+  "Two ones are not enough to take away seven ones, so we exchange one ten.": [
+    "audio/session3/learn_2_03.mp3"
+  ],
+  "Let us solve 42 minus 7. The number 42 has 4 tens and 2 ones. Two ones are not enough to take away seven ones, so we exchange one ten.": [
+    "audio/session3/learn_2.mp3",
+    "audio/session3/learn_2_02.mp3",
+    "audio/session3/learn_2_03.mp3"
+  ],
+  "Now 42 is represented by 3 tens and 12 ones.": [
+    "audio/session3/learn_3.mp3"
+  ],
+  "Twelve minus 7 equals 5.": [
+    "audio/session3/learn_3_02.mp3"
+  ],
+  "Three tens remain, so 42 minus 7 equals 35.": [
+    "audio/session3/learn_3_03.mp3"
+  ],
+  "Now 42 is represented by 3 tens and 12 ones. Twelve minus 7 equals 5. Three tens remain, so 42 minus 7 equals 35.": [
+    "audio/session3/learn_3.mp3",
+    "audio/session3/learn_3_02.mp3",
+    "audio/session3/learn_3_03.mp3"
+  ],
+  "Now consider 53 minus 6.": [
+    "audio/session3/learn_4.mp3"
+  ],
+  "Exchange one ten to show 53 as 4 tens and 13 ones.": [
+    "audio/session3/learn_4_02.mp3"
+  ],
+  "Thirteen minus 6 equals 7.": [
+    "audio/session3/learn_4_03.mp3"
+  ],
+  "Four tens remain, so 53 minus 6 equals 47.": [
+    "audio/session3/learn_4_04.mp3"
+  ],
+  "Now consider 53 minus 6. Exchange one ten to show 53 as 4 tens and 13 ones. Thirteen minus 6 equals 7. Four tens remain, so 53 minus 6 equals 47.": [
+    "audio/session3/learn_4.mp3",
+    "audio/session3/learn_4_02.mp3",
+    "audio/session3/learn_4_03.mp3",
+    "audio/session3/learn_4_04.mp3"
+  ],
+  "Let us solve 61 minus 8 using blocks.": [
+    "audio/session3/explore_1.mp3"
+  ],
+  "Build 61 with six tens and one one.": [
+    "audio/session3/explore_1_02.mp3"
+  ],
+  "Now there are five tens and eleven ones.": [
+    "audio/session3/explore_1_04.mp3"
+  ],
+  "Take away eight ones.": [
+    "audio/session3/explore_1_05.mp3"
+  ],
+  "Three ones remain with five tens, so the answer is 53.": [
+    "audio/session3/explore_1_06.mp3"
+  ],
+  "Let us solve 61 minus 8 using blocks. Build 61 with six tens and one one. Exchange one ten for ten ones. Now there are five tens and eleven ones. Take away eight ones. Three ones remain with five tens, so the answer is 53.": [
+    "audio/session3/explore_1.mp3",
+    "audio/session3/explore_1_02.mp3",
+    "audio/session3/explore_1_03.mp3",
+    "audio/session3/explore_1_04.mp3",
+    "audio/session3/explore_1_05.mp3",
+    "audio/session3/explore_1_06.mp3"
+  ],
+  "Let us practise.": [
+    "audio/session3/simulate_instruction.mp3"
+  ],
+  "Remember to exchange one ten whenever the ones you have are not enough to subtract the ones you need.": [
+    "audio/session3/simulate_instruction_02.mp3"
+  ],
+  "Let us practise. Remember to exchange one ten whenever the ones you have are not enough to subtract the ones you need.": [
+    "audio/session3/simulate_instruction.mp3",
+    "audio/session3/simulate_instruction_02.mp3"
+  ],
+  "You are ready for the one-digit subtraction challenge!": [
+    "audio/session3/play_instruction.mp3"
+  ],
+  "Solve each problem.": [
+    "audio/session3/play_instruction_02.mp3"
+  ],
+  "Remember to regroup when necessary.": [
+    "audio/session3/play_instruction_03.mp3"
+  ],
+  "You are ready for the one-digit subtraction challenge! Solve each problem. Remember to regroup when necessary.": [
+    "audio/session3/play_instruction.mp3",
+    "audio/session3/play_instruction_02.mp3",
+    "audio/session3/play_instruction_03.mp3"
+  ],
+  "What do we exchange when 2 ones are not enough to subtract 7?": [
+    "audio/session3/simulate_2.mp3"
+  ],
+  "The total value stays the same.": [
+    "audio/session3/simulate_2_explanation_02.mp3"
+  ],
+  "Exchange one ten for ten ones. The total value stays the same.": [
+    "audio/session3/explore_1_03.mp3",
+    "audio/session3/simulate_2_explanation_02.mp3"
+  ],
+  "After regrouping 53, how many ones do we have?": [
+    "audio/session3/simulate_3.mp3"
+  ],
+  "The 3 ones and the 10 exchanged ones make 13 ones.": [
+    "audio/session3/simulate_3_explanation.mp3"
+  ],
+  "The total is still 53.": [
+    "audio/session3/simulate_3_explanation_02.mp3"
+  ],
+  "The 3 ones and the 10 exchanged ones make 13 ones. The total is still 53.": [
+    "audio/session3/simulate_3_explanation.mp3",
+    "audio/session3/simulate_3_explanation_02.mp3"
+  ],
+  "What is 53 − 6?": [
+    "audio/session3/simulate_4.mp3"
+  ],
+  "Exchange 1 ten: 53 becomes 4 tens and 13 ones.": [
+    "audio/session3/simulate_4_explanation.mp3"
+  ],
+  "13 − 6 = 7 ones; 4 − 0 = 4 tens.": [
+    "audio/session3/simulate_4_explanation_02.mp3"
+  ],
+  "53 − 6 = 47.": [
+    "audio/session3/simulate_4_explanation_03.mp3"
+  ],
+  "Exchange 1 ten: 53 becomes 4 tens and 13 ones. 13 − 6 = 7 ones; 4 − 0 = 4 tens. 53 − 6 = 47.": [
+    "audio/session3/simulate_4_explanation.mp3",
+    "audio/session3/simulate_4_explanation_02.mp3",
+    "audio/session3/simulate_4_explanation_03.mp3"
+  ],
+  "What is 61 − 8?": [
+    "audio/session3/simulate_5.mp3"
+  ],
+  "32 − 5": [
+    "audio/session3/play_1.mp3"
+  ],
+  "Exchange 1 ten: 32 becomes 2 tens and 12 ones.": [
+    "audio/session3/play_1_explanation.mp3"
+  ],
+  "12 − 5 = 7 ones; 2 − 0 = 2 tens.": [
+    "audio/session3/play_1_explanation_02.mp3"
+  ],
+  "32 − 5 = 27.": [
+    "audio/session3/play_1_explanation_03.mp3"
+  ],
+  "Exchange 1 ten: 32 becomes 2 tens and 12 ones. 12 − 5 = 7 ones; 2 − 0 = 2 tens. 32 − 5 = 27.": [
+    "audio/session3/play_1_explanation.mp3",
+    "audio/session3/play_1_explanation_02.mp3",
+    "audio/session3/play_1_explanation_03.mp3"
+  ],
+  "41 − 6": [
+    "audio/session3/play_2.mp3"
+  ],
+  "Exchange 1 ten: 41 becomes 3 tens and 11 ones.": [
+    "audio/session3/play_2_explanation.mp3"
+  ],
+  "11 − 6 = 5 ones; 3 − 0 = 3 tens.": [
+    "audio/session3/play_2_explanation_02.mp3"
+  ],
+  "41 − 6 = 35.": [
+    "audio/session3/play_2_explanation_03.mp3"
+  ],
+  "Exchange 1 ten: 41 becomes 3 tens and 11 ones. 11 − 6 = 5 ones; 3 − 0 = 3 tens. 41 − 6 = 35.": [
+    "audio/session3/play_2_explanation.mp3",
+    "audio/session3/play_2_explanation_02.mp3",
+    "audio/session3/play_2_explanation_03.mp3"
+  ],
+  "54 − 8": [
+    "audio/session3/play_3.mp3"
+  ],
+  "Exchange 1 ten: 54 becomes 4 tens and 14 ones.": [
+    "audio/session3/play_3_explanation.mp3"
+  ],
+  "14 − 8 = 6 ones; 4 − 0 = 4 tens.": [
+    "audio/session3/play_3_explanation_02.mp3"
+  ],
+  "54 − 8 = 46.": [
+    "audio/session3/play_3_explanation_03.mp3"
+  ],
+  "Exchange 1 ten: 54 becomes 4 tens and 14 ones. 14 − 8 = 6 ones; 4 − 0 = 4 tens. 54 − 8 = 46.": [
+    "audio/session3/play_3_explanation.mp3",
+    "audio/session3/play_3_explanation_02.mp3",
+    "audio/session3/play_3_explanation_03.mp3"
+  ],
+  "63 − 7": [
+    "audio/session3/play_4.mp3"
+  ],
+  "Exchange 1 ten: 63 becomes 5 tens and 13 ones.": [
+    "audio/session3/play_4_explanation.mp3"
+  ],
+  "13 − 7 = 6 ones; 5 − 0 = 5 tens.": [
+    "audio/session3/play_4_explanation_02.mp3"
+  ],
+  "63 − 7 = 56.": [
+    "audio/session3/play_4_explanation_03.mp3"
+  ],
+  "Exchange 1 ten: 63 becomes 5 tens and 13 ones. 13 − 7 = 6 ones; 5 − 0 = 5 tens. 63 − 7 = 56.": [
+    "audio/session3/play_4_explanation.mp3",
+    "audio/session3/play_4_explanation_02.mp3",
+    "audio/session3/play_4_explanation_03.mp3"
+  ],
+  "72 − 9": [
+    "audio/session3/play_5.mp3"
+  ],
+  "Exchange 1 ten: 72 becomes 6 tens and 12 ones.": [
+    "audio/session3/play_5_explanation.mp3"
+  ],
+  "12 − 9 = 3 ones; 6 − 0 = 6 tens.": [
+    "audio/session3/play_5_explanation_02.mp3"
+  ],
+  "72 − 9 = 63.": [
+    "audio/session3/play_5_explanation_03.mp3"
+  ],
+  "Exchange 1 ten: 72 becomes 6 tens and 12 ones. 12 − 9 = 3 ones; 6 − 0 = 6 tens. 72 − 9 = 63.": [
+    "audio/session3/play_5_explanation.mp3",
+    "audio/session3/play_5_explanation_02.mp3",
+    "audio/session3/play_5_explanation_03.mp3"
+  ],
+  "You completed Build & Regroup I.": [
+    "audio/session3/completion_02.mp3"
+  ],
+  "Well done, Math Explorer! You completed Build & Regroup I. Keep practicing and checking your answers.": [
+    "audio/session3/completion.mp3",
+    "audio/session3/completion_02.mp3",
+    "audio/session3/completion_03.mp3"
+  ],
+  "Let us solve 52 minus 27. Two ones cannot subtract seven ones, so we exchange one ten. The number 52 becomes 4 tens and 12 ones.": [
+    "audio/session4/learn_example_52_27.mp3",
+    "audio/session4/learn_example_52_27_02.mp3",
+    "audio/session4/learn_example_52_27_03.mp3"
+  ],
+  "Now subtract the ones: 12 minus 7 equals 5. Then subtract the tens: 4 tens minus 2 tens equals 2 tens. The answer is 25.": [
+    "audio/session4/learn_example_52_27_04.mp3",
+    "audio/session4/learn_example_52_27_05.mp3",
+    "audio/session4/learn_example_52_27_06.mp3"
+  ],
+  "What is 52 − 27?": [
+    "audio/session4/authored_simulate_1.mp3"
+  ],
+  "Exchange 1 ten: 52 becomes 4 tens and 12 ones.": [
+    "audio/session4/authored_simulate_1_explanation.mp3"
+  ],
+  "12 − 7 = 5 ones; 4 − 2 = 2 tens.": [
+    "audio/session4/authored_simulate_1_explanation_02.mp3"
+  ],
+  "52 − 27 = 25.": [
+    "audio/session4/authored_simulate_1_explanation_03.mp3"
+  ],
+  "Exchange 1 ten: 52 becomes 4 tens and 12 ones. 12 − 7 = 5 ones; 4 − 2 = 2 tens. 52 − 27 = 25.": [
+    "audio/session4/authored_simulate_1_explanation.mp3",
+    "audio/session4/authored_simulate_1_explanation_02.mp3",
+    "audio/session4/authored_simulate_1_explanation_03.mp3"
+  ],
+  "In 64 − 28, how many ones do we have after regrouping?": [
+    "audio/session4/authored_simulate_2.mp3"
+  ],
+  "Exchange 1 ten: 64 becomes 5 tens and 14 ones.": [
+    "audio/session4/authored_simulate_2_explanation.mp3"
+  ],
+  "14 − 8 = 6 ones; 5 − 2 = 3 tens.": [
+    "audio/session4/authored_simulate_2_explanation_02.mp3"
+  ],
+  "64 − 28 = 36.": [
+    "audio/session4/authored_simulate_2_explanation_03.mp3"
+  ],
+  "Exchange 1 ten: 64 becomes 5 tens and 14 ones. 14 − 8 = 6 ones; 5 − 2 = 3 tens. 64 − 28 = 36.": [
+    "audio/session4/authored_simulate_2_explanation.mp3",
+    "audio/session4/authored_simulate_2_explanation_02.mp3",
+    "audio/session4/authored_simulate_2_explanation_03.mp3"
+  ],
+  "What is 64 − 28?": [
+    "audio/session4/authored_simulate_3.mp3"
+  ],
+  "In 43 − 18, how many tens remain immediately after exchanging one ten?": [
+    "audio/session4/authored_simulate_4.mp3"
+  ],
+  "Exchange 1 ten: 43 becomes 3 tens and 13 ones.": [
+    "audio/session4/authored_simulate_4_explanation.mp3"
+  ],
+  "13 − 8 = 5 ones; 3 − 1 = 2 tens.": [
+    "audio/session4/authored_simulate_4_explanation_02.mp3"
+  ],
+  "43 − 18 = 25.": [
+    "audio/session4/authored_simulate_4_explanation_03.mp3"
+  ],
+  "Exchange 1 ten: 43 becomes 3 tens and 13 ones. 13 − 8 = 5 ones; 3 − 1 = 2 tens. 43 − 18 = 25.": [
+    "audio/session4/authored_simulate_4_explanation.mp3",
+    "audio/session4/authored_simulate_4_explanation_02.mp3",
+    "audio/session4/authored_simulate_4_explanation_03.mp3"
+  ],
+  "What is 43 − 18?": [
+    "audio/session4/authored_simulate_5.mp3"
+  ],
+  "42 − 17": [
+    "audio/session4/authored_play_1.mp3"
+  ],
+  "12 − 7 = 5 ones; 3 − 1 = 2 tens.": [
+    "audio/session4/authored_play_1_explanation_02.mp3"
+  ],
+  "42 − 17 = 25.": [
+    "audio/session4/authored_play_1_explanation_03.mp3"
+  ],
+  "Exchange 1 ten: 42 becomes 3 tens and 12 ones. 12 − 7 = 5 ones; 3 − 1 = 2 tens. 42 − 17 = 25.": [
+    "audio/session4/authored_play_1_explanation.mp3",
+    "audio/session4/authored_play_1_explanation_02.mp3",
+    "audio/session4/authored_play_1_explanation_03.mp3"
+  ],
+  "53 − 26": [
+    "audio/session4/authored_play_2.mp3"
+  ],
+  "13 − 6 = 7 ones; 4 − 2 = 2 tens.": [
+    "audio/session4/authored_play_2_explanation_02.mp3"
+  ],
+  "53 − 26 = 27.": [
+    "audio/session4/authored_play_2_explanation_03.mp3"
+  ],
+  "Exchange 1 ten: 53 becomes 4 tens and 13 ones. 13 − 6 = 7 ones; 4 − 2 = 2 tens. 53 − 26 = 27.": [
+    "audio/session4/authored_play_2_explanation.mp3",
+    "audio/session4/authored_play_2_explanation_02.mp3",
+    "audio/session4/authored_play_2_explanation_03.mp3"
+  ],
+  "61 − 34": [
+    "audio/session4/authored_play_3.mp3"
+  ],
+  "11 − 4 = 7 ones; 5 − 3 = 2 tens.": [
+    "audio/session4/authored_play_3_explanation_02.mp3"
+  ],
+  "61 − 34 = 27.": [
+    "audio/session4/authored_play_3_explanation_03.mp3"
+  ],
+  "Exchange 1 ten: 61 becomes 5 tens and 11 ones. 11 − 4 = 7 ones; 5 − 3 = 2 tens. 61 − 34 = 27.": [
+    "audio/session4/authored_play_3_explanation.mp3",
+    "audio/session4/authored_play_3_explanation_02.mp3",
+    "audio/session4/authored_play_3_explanation_03.mp3"
+  ],
+  "72 − 45": [
+    "audio/session4/authored_play_4.mp3"
+  ],
+  "12 − 5 = 7 ones; 6 − 4 = 2 tens.": [
+    "audio/session4/authored_play_4_explanation_02.mp3"
+  ],
+  "72 − 45 = 27.": [
+    "audio/session4/authored_play_4_explanation_03.mp3"
+  ],
+  "Exchange 1 ten: 72 becomes 6 tens and 12 ones. 12 − 5 = 7 ones; 6 − 4 = 2 tens. 72 − 45 = 27.": [
+    "audio/session4/authored_play_4_explanation.mp3",
+    "audio/session4/authored_play_4_explanation_02.mp3",
+    "audio/session4/authored_play_4_explanation_03.mp3"
+  ],
+  "84 − 37": [
+    "audio/session4/authored_play_5.mp3"
+  ],
+  "Exchange 1 ten: 84 becomes 7 tens and 14 ones.": [
+    "audio/session4/authored_play_5_explanation.mp3"
+  ],
+  "14 − 7 = 7 ones; 7 − 3 = 4 tens.": [
+    "audio/session4/authored_play_5_explanation_02.mp3"
+  ],
+  "84 − 37 = 47.": [
+    "audio/session4/authored_play_5_explanation_03.mp3"
+  ],
+  "Exchange 1 ten: 84 becomes 7 tens and 14 ones. 14 − 7 = 7 ones; 7 − 3 = 4 tens. 84 − 37 = 47.": [
+    "audio/session4/authored_play_5_explanation.mp3",
+    "audio/session4/authored_play_5_explanation_02.mp3",
+    "audio/session4/authored_play_5_explanation_03.mp3"
+  ],
+  "You completed Build & Regroup II.": [
+    "audio/session4/authored_completion_02.mp3"
+  ],
+  "Well done, Math Explorer! You completed Build & Regroup II. Keep practicing and checking your answers.": [
+    "audio/session4/authored_completion.mp3",
+    "audio/session4/authored_completion_02.mp3",
+    "audio/session4/authored_completion_03.mp3"
+  ],
+  "Before subtracting, look at the ones digits.": [
+    "audio/session5/learn_1.mp3"
+  ],
+  "If the top ones digit is equal to or greater than the bottom ones digit, you can subtract without regrouping.": [
+    "audio/session5/learn_1_02.mp3"
+  ],
+  "If the top ones digit is smaller, exchange one ten for ten ones.": [
+    "audio/session5/learn_1_03.mp3"
+  ],
+  "Before subtracting, look at the ones digits. If the top ones digit is equal to or greater than the bottom ones digit, you can subtract without regrouping. If the top ones digit is smaller, exchange one ten for ten ones.": [
+    "audio/session5/learn_1.mp3",
+    "audio/session5/learn_1_02.mp3",
+    "audio/session5/learn_1_03.mp3"
+  ],
+  "Let us solve 46 minus 23.": [
+    "audio/session5/learn_2.mp3"
+  ],
+  "Six ones minus three ones equals three ones.": [
+    "audio/session5/learn_2_02.mp3"
+  ],
+  "Four tens minus two tens equals two tens.": [
+    "audio/session5/learn_2_03.mp3"
+  ],
+  "The answer is 23.": [
+    "audio/session5/learn_2_04.mp3"
+  ],
+  "We did not need to regroup.": [
+    "audio/session5/learn_2_05.mp3"
+  ],
+  "Let us solve 46 minus 23. Six ones minus three ones equals three ones. Four tens minus two tens equals two tens. The answer is 23. We did not need to regroup.": [
+    "audio/session5/learn_2.mp3",
+    "audio/session5/learn_2_02.mp3",
+    "audio/session5/learn_2_03.mp3",
+    "audio/session5/learn_2_04.mp3",
+    "audio/session5/learn_2_05.mp3"
+  ],
+  "Now solve 46 minus 28.": [
+    "audio/session5/learn_3.mp3"
+  ],
+  "Six ones are not enough to subtract eight ones, so exchange one ten.": [
+    "audio/session5/learn_3_02.mp3"
+  ],
+  "We now have 3 tens and 16 ones.": [
+    "audio/session5/learn_3_03.mp3"
+  ],
+  "Sixteen minus 8 equals 8, and 3 tens minus 2 tens equals 1 ten.": [
+    "audio/session5/learn_3_04.mp3"
+  ],
+  "The answer is 18.": [
+    "audio/session5/learn_3_05.mp3"
+  ],
+  "Now solve 46 minus 28. Six ones are not enough to subtract eight ones, so exchange one ten. We now have 3 tens and 16 ones. Sixteen minus 8 equals 8, and 3 tens minus 2 tens equals 1 ten. The answer is 18.": [
+    "audio/session5/learn_3.mp3",
+    "audio/session5/learn_3_02.mp3",
+    "audio/session5/learn_3_03.mp3",
+    "audio/session5/learn_3_04.mp3",
+    "audio/session5/learn_3_05.mp3"
+  ],
+  "Remember: look at the ones digits, decide whether regrouping is needed, subtract the ones, subtract the tens if needed, and check your answer.": [
+    "audio/session5/learn_4.mp3"
+  ],
+  "Look at these two problems: 64 minus 22 and 64 minus 28.": [
+    "audio/session5/explore_1.mp3"
+  ],
+  "In the first problem, four ones minus two ones is possible, so no regrouping is needed.": [
+    "audio/session5/explore_1_02.mp3"
+  ],
+  "In the second, four ones are not enough to subtract eight ones, so we regroup.": [
+    "audio/session5/explore_1_03.mp3"
+  ],
+  "Choose the correct method for each card.": [
+    "audio/session5/explore_1_04.mp3"
+  ],
+  "Look at these two problems: 64 minus 22 and 64 minus 28. In the first problem, four ones minus two ones is possible, so no regrouping is needed. In the second, four ones are not enough to subtract eight ones, so we regroup. Choose the correct method for each card.": [
+    "audio/session5/explore_1.mp3",
+    "audio/session5/explore_1_02.mp3",
+    "audio/session5/explore_1_03.mp3",
+    "audio/session5/explore_1_04.mp3"
+  ],
+  "Let us practise choosing a strategy and solving the problem.": [
+    "audio/session5/simulate_instruction.mp3"
+  ],
+  "Listen carefully and look at the ones digits.": [
+    "audio/session5/simulate_instruction_02.mp3"
+  ],
+  "Let us practise choosing a strategy and solving the problem. Listen carefully and look at the ones digits.": [
+    "audio/session5/simulate_instruction.mp3",
+    "audio/session5/simulate_instruction_02.mp3"
+  ],
+  "You have eight quick subtraction challenges.": [
+    "audio/session5/play_instruction.mp3"
+  ],
+  "Work carefully and choose or enter the correct answer.": [
+    "audio/session5/play_instruction_02.mp3"
+  ],
+  "You have eight quick subtraction challenges. Work carefully and choose or enter the correct answer. You can take your time.": [
+    "audio/session5/play_instruction.mp3",
+    "audio/session5/play_instruction_02.mp3",
+    "audio/session5/play_instruction_03.mp3"
+  ],
+  "Does 48 − 6 require regrouping?": [
+    "audio/session5/simulate_1.mp3"
+  ],
+  "8 − 6 = 2 ones; 4 − 0 = 4 tens.": [
+    "audio/session5/simulate_1_explanation_02.mp3"
+  ],
+  "48 − 6 = 42.": [
+    "audio/session5/simulate_1_explanation_03.mp3"
+  ],
+  "No regrouping is needed. 8 − 6 = 2 ones; 4 − 0 = 4 tens. 48 − 6 = 42.": [
+    "audio/session5/simulate_1_explanation.mp3",
+    "audio/session5/simulate_1_explanation_02.mp3",
+    "audio/session5/simulate_1_explanation_03.mp3"
+  ],
+  "Does 67 − 25 require regrouping?": [
+    "audio/session5/simulate_2.mp3"
+  ],
+  "7 − 5 = 2 ones; 6 − 2 = 4 tens.": [
+    "audio/session5/simulate_2_explanation_02.mp3"
+  ],
+  "67 − 25 = 42.": [
+    "audio/session5/simulate_2_explanation_03.mp3"
+  ],
+  "No regrouping is needed. 7 − 5 = 2 ones; 6 − 2 = 4 tens. 67 − 25 = 42.": [
+    "audio/session5/simulate_1_explanation.mp3",
+    "audio/session5/simulate_2_explanation_02.mp3",
+    "audio/session5/simulate_2_explanation_03.mp3"
+  ],
+  "What is 53 − 28?": [
+    "audio/session5/simulate_3.mp3"
+  ],
+  "13 − 8 = 5 ones; 4 − 2 = 2 tens.": [
+    "audio/session5/simulate_3_explanation_02.mp3"
+  ],
+  "53 − 28 = 25.": [
+    "audio/session5/simulate_3_explanation_03.mp3"
+  ],
+  "Exchange 1 ten: 53 becomes 4 tens and 13 ones. 13 − 8 = 5 ones; 4 − 2 = 2 tens. 53 − 28 = 25.": [
+    "audio/session5/simulate_3_explanation.mp3",
+    "audio/session5/simulate_3_explanation_02.mp3",
+    "audio/session5/simulate_3_explanation_03.mp3"
+  ],
+  "What is 76 − 42?": [
+    "audio/session5/simulate_4.mp3"
+  ],
+  "6 − 2 = 4 ones; 7 − 4 = 3 tens.": [
+    "audio/session5/simulate_4_explanation_02.mp3"
+  ],
+  "76 − 42 = 34.": [
+    "audio/session5/simulate_4_explanation_03.mp3"
+  ],
+  "No regrouping is needed. 6 − 2 = 4 ones; 7 − 4 = 3 tens. 76 − 42 = 34.": [
+    "audio/session5/simulate_1_explanation.mp3",
+    "audio/session5/simulate_4_explanation_02.mp3",
+    "audio/session5/simulate_4_explanation_03.mp3"
+  ],
+  "What is 82 − 37?": [
+    "audio/session5/simulate_5.mp3"
+  ],
+  "Exchange 1 ten: 82 becomes 7 tens and 12 ones.": [
+    "audio/session5/simulate_5_explanation.mp3"
+  ],
+  "12 − 7 = 5 ones; 7 − 3 = 4 tens.": [
+    "audio/session5/simulate_5_explanation_02.mp3"
+  ],
+  "82 − 37 = 45.": [
+    "audio/session5/simulate_5_explanation_03.mp3"
+  ],
+  "Exchange 1 ten: 82 becomes 7 tens and 12 ones. 12 − 7 = 5 ones; 7 − 3 = 4 tens. 82 − 37 = 45.": [
+    "audio/session5/simulate_5_explanation.mp3",
+    "audio/session5/simulate_5_explanation_02.mp3",
+    "audio/session5/simulate_5_explanation_03.mp3"
+  ],
+  "What is 35 − 9?": [
+    "audio/session5/simulate_6.mp3"
+  ],
+  "Exchange 1 ten: 35 becomes 2 tens and 15 ones.": [
+    "audio/session5/simulate_6_explanation.mp3"
+  ],
+  "15 − 9 = 6 ones; 2 − 0 = 2 tens.": [
+    "audio/session5/simulate_6_explanation_02.mp3"
+  ],
+  "35 − 9 = 26.": [
+    "audio/session5/simulate_6_explanation_03.mp3"
+  ],
+  "Exchange 1 ten: 35 becomes 2 tens and 15 ones. 15 − 9 = 6 ones; 2 − 0 = 2 tens. 35 − 9 = 26.": [
+    "audio/session5/simulate_6_explanation.mp3",
+    "audio/session5/simulate_6_explanation_02.mp3",
+    "audio/session5/simulate_6_explanation_03.mp3"
+  ],
+  "48 − 6": [
+    "audio/session5/play_1.mp3"
+  ],
+  "67 − 25": [
+    "audio/session5/play_2.mp3"
+  ],
+  "53 − 28": [
+    "audio/session5/play_3.mp3"
+  ],
+  "76 − 42": [
+    "audio/session5/play_4.mp3"
+  ],
+  "82 − 37": [
+    "audio/session5/play_5.mp3"
+  ],
+  "35 − 9": [
+    "audio/session5/play_6.mp3"
+  ],
+  "91 − 46": [
+    "audio/session5/play_7.mp3"
+  ],
+  "Exchange 1 ten: 91 becomes 8 tens and 11 ones.": [
+    "audio/session5/play_7_explanation.mp3"
+  ],
+  "11 − 6 = 5 ones; 8 − 4 = 4 tens.": [
+    "audio/session5/play_7_explanation_02.mp3"
+  ],
+  "91 − 46 = 45.": [
+    "audio/session5/play_7_explanation_03.mp3"
+  ],
+  "Exchange 1 ten: 91 becomes 8 tens and 11 ones. 11 − 6 = 5 ones; 8 − 4 = 4 tens. 91 − 46 = 45.": [
+    "audio/session5/play_7_explanation.mp3",
+    "audio/session5/play_7_explanation_02.mp3",
+    "audio/session5/play_7_explanation_03.mp3"
+  ],
+  "64 − 31": [
+    "audio/session5/play_8.mp3"
+  ],
+  "4 − 1 = 3 ones; 6 − 3 = 3 tens.": [
+    "audio/session5/play_8_explanation_02.mp3"
+  ],
+  "64 − 31 = 33.": [
+    "audio/session5/play_8_explanation_03.mp3"
+  ],
+  "No regrouping is needed. 4 − 1 = 3 ones; 6 − 3 = 3 tens. 64 − 31 = 33.": [
+    "audio/session5/simulate_1_explanation.mp3",
+    "audio/session5/play_8_explanation_02.mp3",
+    "audio/session5/play_8_explanation_03.mp3"
+  ],
+  "You completed Quick Subtract.": [
+    "audio/session5/completion_02.mp3"
+  ],
+  "Well done, Math Explorer! You completed Quick Subtract. Keep practicing and checking your answers.": [
+    "audio/session5/completion.mp3",
+    "audio/session5/completion_02.mp3",
+    "audio/session5/completion_03.mp3"
+  ],
+  "Let us review what we have learned.": [
+    "audio/session6/learn_1.mp3"
+  ],
+  "First, identify the numbers.": [
+    "audio/session6/learn_1_02.mp3"
+  ],
+  "Next, look at the ones place and decide whether regrouping is needed.": [
+    "audio/session6/learn_1_03.mp3"
+  ],
+  "Subtract the ones, then subtract the tens.": [
+    "audio/session6/learn_1_04.mp3"
+  ],
+  "Finally, check whether your answer makes sense.": [
+    "audio/session6/learn_1_05.mp3"
+  ],
+  "Let us review what we have learned. First, identify the numbers. Next, look at the ones place and decide whether regrouping is needed. Subtract the ones, then subtract the tens. Finally, check whether your answer makes sense.": [
+    "audio/session6/learn_1.mp3",
+    "audio/session6/learn_1_02.mp3",
+    "audio/session6/learn_1_03.mp3",
+    "audio/session6/learn_1_04.mp3",
+    "audio/session6/learn_1_05.mp3"
+  ],
+  "Let us solve 73 minus 28.": [
+    "audio/session6/learn_2.mp3"
+  ],
+  "Three ones are not enough to subtract eight ones, so exchange one ten.": [
+    "audio/session6/learn_2_02.mp3"
+  ],
+  "Now 73 is 6 tens and 13 ones.": [
+    "audio/session6/learn_2_03.mp3"
+  ],
+  "Thirteen minus 8 equals 5, and 6 tens minus 2 tens equals 4 tens.": [
+    "audio/session6/learn_2_04.mp3"
+  ],
+  "The answer is 45.": [
+    "audio/session6/learn_2_05.mp3"
+  ],
+  "Let us solve 73 minus 28. Three ones are not enough to subtract eight ones, so exchange one ten. Now 73 is 6 tens and 13 ones. Thirteen minus 8 equals 5, and 6 tens minus 2 tens equals 4 tens. The answer is 45.": [
+    "audio/session6/learn_2.mp3",
+    "audio/session6/learn_2_02.mp3",
+    "audio/session6/learn_2_03.mp3",
+    "audio/session6/learn_2_04.mp3",
+    "audio/session6/learn_2_05.mp3"
+  ],
+  "Choose a challenge card.": [
+    "audio/session6/explore_1.mp3"
+  ],
+  "For 57 minus 4, look at the ones and use blocks or a number line.": [
+    "audio/session6/explore_1_02.mp3"
+  ],
+  "For 68 minus 32, line up the tens and ones.": [
+    "audio/session6/explore_1_03.mp3"
+  ],
+  "For 42 minus 19, check whether you need to exchange a ten.": [
+    "audio/session6/explore_1_04.mp3"
+  ],
+  "Try each problem before revealing the solution.": [
+    "audio/session6/explore_1_05.mp3"
+  ],
+  "Choose a challenge card. For 57 minus 4, look at the ones and use blocks or a number line. For 68 minus 32, line up the tens and ones. For 42 minus 19, check whether you need to exchange a ten. Try each problem before revealing the solution.": [
+    "audio/session6/explore_1.mp3",
+    "audio/session6/explore_1_02.mp3",
+    "audio/session6/explore_1_03.mp3",
+    "audio/session6/explore_1_04.mp3",
+    "audio/session6/explore_1_05.mp3"
+  ],
+  "Let us solve mixed problems together.": [
+    "audio/session6/simulate_instruction.mp3"
+  ],
+  "Choose a strategy, and use the hint only if you need help.": [
+    "audio/session6/simulate_instruction_02.mp3"
+  ],
+  "Let us solve mixed problems together. Choose a strategy, and use the hint only if you need help.": [
+    "audio/session6/simulate_instruction.mp3",
+    "audio/session6/simulate_instruction_02.mp3"
+  ],
+  "Complete the six-question mission.": [
+    "audio/session6/play_instruction.mp3"
+  ],
+  "Try to solve each problem on your own.": [
+    "audio/session6/play_instruction_02.mp3"
+  ],
+  "If you make a mistake, review the feedback and try again.": [
+    "audio/session6/play_instruction_03.mp3"
+  ],
+  "Complete the six-question mission. Try to solve each problem on your own. If you make a mistake, review the feedback and try again.": [
+    "audio/session6/play_instruction.mp3",
+    "audio/session6/play_instruction_02.mp3",
+    "audio/session6/play_instruction_03.mp3"
+  ],
+  "What is 57 − 4?": [
+    "audio/session6/simulate_1.mp3"
+  ],
+  "7 − 4 = 3 ones; 5 − 0 = 5 tens.": [
+    "audio/session6/simulate_1_explanation_02.mp3"
+  ],
+  "57 − 4 = 53.": [
+    "audio/session6/simulate_1_explanation_03.mp3"
+  ],
+  "No regrouping is needed. 7 − 4 = 3 ones; 5 − 0 = 5 tens. 57 − 4 = 53.": [
+    "audio/session6/simulate_1_explanation.mp3",
+    "audio/session6/simulate_1_explanation_02.mp3",
+    "audio/session6/simulate_1_explanation_03.mp3"
+  ],
+  "What is 68 − 32?": [
+    "audio/session6/simulate_2.mp3"
+  ],
+  "8 − 2 = 6 ones; 6 − 3 = 3 tens.": [
+    "audio/session6/simulate_2_explanation_02.mp3"
+  ],
+  "68 − 32 = 36.": [
+    "audio/session6/simulate_2_explanation_03.mp3"
+  ],
+  "No regrouping is needed. 8 − 2 = 6 ones; 6 − 3 = 3 tens. 68 − 32 = 36.": [
+    "audio/session6/simulate_1_explanation.mp3",
+    "audio/session6/simulate_2_explanation_02.mp3",
+    "audio/session6/simulate_2_explanation_03.mp3"
+  ],
+  "What is 42 − 19?": [
+    "audio/session6/simulate_3.mp3"
+  ],
+  "12 − 9 = 3 ones; 3 − 1 = 2 tens.": [
+    "audio/session6/simulate_3_explanation_02.mp3"
+  ],
+  "42 − 19 = 23.": [
+    "audio/session6/simulate_3_explanation_03.mp3"
+  ],
+  "Exchange 1 ten: 42 becomes 3 tens and 12 ones. 12 − 9 = 3 ones; 3 − 1 = 2 tens. 42 − 19 = 23.": [
+    "audio/session6/simulate_3_explanation.mp3",
+    "audio/session6/simulate_3_explanation_02.mp3",
+    "audio/session6/simulate_3_explanation_03.mp3"
+  ],
+  "What is 75 − 27?": [
+    "audio/session6/simulate_4.mp3"
+  ],
+  "Exchange 1 ten: 75 becomes 6 tens and 15 ones.": [
+    "audio/session6/simulate_4_explanation.mp3"
+  ],
+  "15 − 7 = 8 ones; 6 − 2 = 4 tens.": [
+    "audio/session6/simulate_4_explanation_02.mp3"
+  ],
+  "75 − 27 = 48.": [
+    "audio/session6/simulate_4_explanation_03.mp3"
+  ],
+  "Exchange 1 ten: 75 becomes 6 tens and 15 ones. 15 − 7 = 8 ones; 6 − 2 = 4 tens. 75 − 27 = 48.": [
+    "audio/session6/simulate_4_explanation.mp3",
+    "audio/session6/simulate_4_explanation_02.mp3",
+    "audio/session6/simulate_4_explanation_03.mp3"
+  ],
+  "What is 86 − 43?": [
+    "audio/session6/simulate_5.mp3"
+  ],
+  "6 − 3 = 3 ones; 8 − 4 = 4 tens.": [
+    "audio/session6/simulate_5_explanation_02.mp3"
+  ],
+  "86 − 43 = 43.": [
+    "audio/session6/simulate_5_explanation_03.mp3"
+  ],
+  "No regrouping is needed. 6 − 3 = 3 ones; 8 − 4 = 4 tens. 86 − 43 = 43.": [
+    "audio/session6/simulate_1_explanation.mp3",
+    "audio/session6/simulate_5_explanation_02.mp3",
+    "audio/session6/simulate_5_explanation_03.mp3"
+  ],
+  "What is 63 − 8?": [
+    "audio/session6/simulate_6.mp3"
+  ],
+  "13 − 8 = 5 ones; 5 − 0 = 5 tens.": [
+    "audio/session6/simulate_6_explanation_02.mp3"
+  ],
+  "63 − 8 = 55.": [
+    "audio/session6/simulate_6_explanation_03.mp3"
+  ],
+  "Exchange 1 ten: 63 becomes 5 tens and 13 ones. 13 − 8 = 5 ones; 5 − 0 = 5 tens. 63 − 8 = 55.": [
+    "audio/session6/simulate_6_explanation.mp3",
+    "audio/session6/simulate_6_explanation_02.mp3",
+    "audio/session6/simulate_6_explanation_03.mp3"
+  ],
+  "57 − 4": [
+    "audio/session6/play_1.mp3"
+  ],
+  "68 − 32": [
+    "audio/session6/play_2.mp3"
+  ],
+  "42 − 19": [
+    "audio/session6/play_3.mp3"
+  ],
+  "75 − 27": [
+    "audio/session6/play_4.mp3"
+  ],
+  "86 − 43": [
+    "audio/session6/play_5.mp3"
+  ],
+  "63 − 8": [
+    "audio/session6/play_6.mp3"
+  ],
+  "You completed Practice Zone I.": [
+    "audio/session6/completion_02.mp3"
+  ],
+  "Well done, Math Explorer! You completed Practice Zone I. Keep practicing and checking your answers.": [
+    "audio/session6/completion.mp3",
+    "audio/session6/completion_02.mp3",
+    "audio/session6/completion_03.mp3"
+  ],
+  "Mathematicians check their answers to make sure they are correct.": [
+    "audio/session7/learn_1.mp3"
+  ],
+  "We can check subtraction by adding the difference to the number we subtracted.": [
+    "audio/session7/learn_1_02.mp3"
+  ],
+  "The result should equal the starting number.": [
+    "audio/session7/learn_1_03.mp3"
+  ],
+  "Mathematicians check their answers to make sure they are correct. We can check subtraction by adding the difference to the number we subtracted. The result should equal the starting number.": [
+    "audio/session7/learn_1.mp3",
+    "audio/session7/learn_1_02.mp3",
+    "audio/session7/learn_1_03.mp3"
+  ],
+  "Let us check 52 minus 27 equals 25.": [
+    "audio/session7/learn_2.mp3"
+  ],
+  "Add 25 plus 27.": [
+    "audio/session7/learn_2_02.mp3"
+  ],
+  "The result is 52, which is the starting number, so our subtraction answer is correct.": [
+    "audio/session7/learn_2_03.mp3"
+  ],
+  "Let us check 52 minus 27 equals 25. Add 25 plus 27. The result is 52, which is the starting number, so our subtraction answer is correct.": [
+    "audio/session7/learn_2.mp3",
+    "audio/session7/learn_2_02.mp3",
+    "audio/session7/learn_2_03.mp3"
+  ],
+  "Now look at this incorrect answer: 52 minus 27 equals 35.": [
+    "audio/session7/learn_3.mp3"
+  ],
+  "This is not correct.": [
+    "audio/session7/learn_3_02.mp3"
+  ],
+  "We must regroup 52 as 4 tens and 12 ones.": [
+    "audio/session7/learn_3_03.mp3"
+  ],
+  "Twelve minus 7 equals 5, and 4 tens minus 2 tens equals 2 tens.": [
+    "audio/session7/learn_3_04.mp3"
+  ],
+  "The correct answer is 25.": [
+    "audio/session7/learn_3_05.mp3"
+  ],
+  "Now look at this incorrect answer: 52 minus 27 equals 35. This is not correct. We must regroup 52 as 4 tens and 12 ones. Twelve minus 7 equals 5, and 4 tens minus 2 tens equals 2 tens. The correct answer is 25.": [
+    "audio/session7/learn_3.mp3",
+    "audio/session7/learn_3_02.mp3",
+    "audio/session7/learn_3_03.mp3",
+    "audio/session7/learn_3_04.mp3",
+    "audio/session7/learn_3_05.mp3"
+  ],
+  "When you make a mistake, do not give up.": [
+    "audio/session7/learn_4.mp3"
+  ],
+  "Find the step that needs fixing, correct it, and check the answer again.": [
+    "audio/session7/learn_4_02.mp3"
+  ],
+  "When you make a mistake, do not give up. Find the step that needs fixing, correct it, and check the answer again.": [
+    "audio/session7/learn_4.mp3",
+    "audio/session7/learn_4_02.mp3"
+  ],
+  "Some subtraction solutions contain mistakes.": [
+    "audio/session7/explore_1.mp3"
+  ],
+  "Look carefully at each example and tap the solution that is incorrect.": [
+    "audio/session7/explore_1_02.mp3"
+  ],
+  "The first example says 42 minus 17 equals 35.": [
+    "audio/session7/explore_1_03.mp3"
+  ],
+  "Regroup 42 as 3 tens and 12 ones.": [
+    "audio/session7/explore_1_04.mp3"
+  ],
+  "Twelve minus 7 is 5, and 3 tens minus 1 ten is 2 tens.": [
+    "audio/session7/explore_1_05.mp3"
+  ],
+  "The other examples, 64 minus 28 equals 36 and 75 minus 23 equals 52, are correct.": [
+    "audio/session7/explore_1_07.mp3"
+  ],
+  "Some subtraction solutions contain mistakes. Look carefully at each example and tap the solution that is incorrect. The first example says 42 minus 17 equals 35. Regroup 42 as 3 tens and 12 ones. Twelve minus 7 is 5, and 3 tens minus 1 ten is 2 tens. The correct answer is 25. The other examples, 64 minus 28 equals 36 and 75 minus 23 equals 52, are correct.": [
+    "audio/session7/explore_1.mp3",
+    "audio/session7/explore_1_02.mp3",
+    "audio/session7/explore_1_03.mp3",
+    "audio/session7/explore_1_04.mp3",
+    "audio/session7/explore_1_05.mp3",
+    "audio/session7/learn_3_05.mp3",
+    "audio/session7/explore_1_07.mp3"
+  ],
+  "Let us practise solving and checking.": [
+    "audio/session7/simulate_instruction.mp3"
+  ],
+  "For each question, calculate carefully.": [
+    "audio/session7/simulate_instruction_02.mp3"
+  ],
+  "For the error question, decide whether the stated answer is correct.": [
+    "audio/session7/simulate_instruction_03.mp3"
+  ],
+  "Let us practise solving and checking. For each question, calculate carefully. For the error question, decide whether the stated answer is correct.": [
+    "audio/session7/simulate_instruction.mp3",
+    "audio/session7/simulate_instruction_02.mp3",
+    "audio/session7/simulate_instruction_03.mp3"
+  ],
+  "This time, answer independently.": [
+    "audio/session7/play_instruction.mp3"
+  ],
+  "Read each question carefully.": [
+    "audio/session7/play_instruction_02.mp3"
+  ],
+  "There will be no hint before your first attempt, but you can review the explanation after answering.": [
+    "audio/session7/play_instruction_03.mp3"
+  ],
+  "This time, answer independently. Read each question carefully. There will be no hint before your first attempt, but you can review the explanation after answering.": [
+    "audio/session7/play_instruction.mp3",
+    "audio/session7/play_instruction_02.mp3",
+    "audio/session7/play_instruction_03.mp3"
+  ],
+  "What is 61 − 26?": [
+    "audio/session7/simulate_1.mp3"
+  ],
+  "11 − 6 = 5 ones; 5 − 2 = 3 tens.": [
+    "audio/session7/simulate_1_explanation_02.mp3"
+  ],
+  "61 − 26 = 35.": [
+    "audio/session7/simulate_1_explanation_03.mp3"
+  ],
+  "Exchange 1 ten: 61 becomes 5 tens and 11 ones. 11 − 6 = 5 ones; 5 − 2 = 3 tens. 61 − 26 = 35.": [
+    "audio/session7/simulate_1_explanation.mp3",
+    "audio/session7/simulate_1_explanation_02.mp3",
+    "audio/session7/simulate_1_explanation_03.mp3"
+  ],
+  "What is 83 − 41?": [
+    "audio/session7/simulate_2.mp3"
+  ],
+  "3 − 1 = 2 ones; 8 − 4 = 4 tens.": [
+    "audio/session7/simulate_2_explanation_02.mp3"
+  ],
+  "83 − 41 = 42.": [
+    "audio/session7/simulate_2_explanation_03.mp3"
+  ],
+  "No regrouping is needed. 3 − 1 = 2 ones; 8 − 4 = 4 tens. 83 − 41 = 42.": [
+    "audio/session7/simulate_2_explanation.mp3",
+    "audio/session7/simulate_2_explanation_02.mp3",
+    "audio/session7/simulate_2_explanation_03.mp3"
+  ],
+  "What is 54 − 19?": [
+    "audio/session7/simulate_3.mp3"
+  ],
+  "14 − 9 = 5 ones; 4 − 1 = 3 tens.": [
+    "audio/session7/simulate_3_explanation_02.mp3"
+  ],
+  "54 − 19 = 35.": [
+    "audio/session7/simulate_3_explanation_03.mp3"
+  ],
+  "Exchange 1 ten: 54 becomes 4 tens and 14 ones. 14 − 9 = 5 ones; 4 − 1 = 3 tens. 54 − 19 = 35.": [
+    "audio/session7/simulate_3_explanation.mp3",
+    "audio/session7/simulate_3_explanation_02.mp3",
+    "audio/session7/simulate_3_explanation_03.mp3"
+  ],
+  "What is 72 − 38?": [
+    "audio/session7/simulate_4.mp3"
+  ],
+  "12 − 8 = 4 ones; 6 − 3 = 3 tens.": [
+    "audio/session7/simulate_4_explanation_02.mp3"
+  ],
+  "72 − 38 = 34.": [
+    "audio/session7/simulate_4_explanation_03.mp3"
+  ],
+  "Exchange 1 ten: 72 becomes 6 tens and 12 ones. 12 − 8 = 4 ones; 6 − 3 = 3 tens. 72 − 38 = 34.": [
+    "audio/session7/simulate_4_explanation.mp3",
+    "audio/session7/simulate_4_explanation_02.mp3",
+    "audio/session7/simulate_4_explanation_03.mp3"
+  ],
+  "Complete 46 − □ = 21.": [
+    "audio/session7/simulate_5.mp3"
+  ],
+  "The missing number is 46 − 21 = 25.": [
+    "audio/session7/simulate_5_explanation.mp3"
+  ],
+  "Check by adding it to 21.": [
+    "audio/session7/simulate_5_explanation_02.mp3"
+  ],
+  "The missing number is 46 − 21 = 25. Check by adding it to 21.": [
+    "audio/session7/simulate_5_explanation.mp3",
+    "audio/session7/simulate_5_explanation_02.mp3"
+  ],
+  "Is 63 − 28 = 45 correct?": [
+    "audio/session7/simulate_6.mp3"
+  ],
+  "13 − 8 = 5 ones; 5 − 2 = 3 tens.": [
+    "audio/session7/simulate_6_explanation_02.mp3"
+  ],
+  "63 − 28 = 35.": [
+    "audio/session7/simulate_6_explanation_03.mp3"
+  ],
+  "Exchange 1 ten: 63 becomes 5 tens and 13 ones. 13 − 8 = 5 ones; 5 − 2 = 3 tens. 63 − 28 = 35.": [
+    "audio/session7/simulate_6_explanation.mp3",
+    "audio/session7/simulate_6_explanation_02.mp3",
+    "audio/session7/simulate_6_explanation_03.mp3"
+  ],
+  "74 − 6": [
+    "audio/session7/play_1.mp3"
+  ],
+  "Exchange 1 ten: 74 becomes 6 tens and 14 ones.": [
+    "audio/session7/play_1_explanation.mp3"
+  ],
+  "14 − 6 = 8 ones; 6 − 0 = 6 tens.": [
+    "audio/session7/play_1_explanation_02.mp3"
+  ],
+  "74 − 6 = 68.": [
+    "audio/session7/play_1_explanation_03.mp3"
+  ],
+  "Exchange 1 ten: 74 becomes 6 tens and 14 ones. 14 − 6 = 8 ones; 6 − 0 = 6 tens. 74 − 6 = 68.": [
+    "audio/session7/play_1_explanation.mp3",
+    "audio/session7/play_1_explanation_02.mp3",
+    "audio/session7/play_1_explanation_03.mp3"
+  ],
+  "65 − 23": [
+    "audio/session7/play_2.mp3"
+  ],
+  "5 − 3 = 2 ones; 6 − 2 = 4 tens.": [
+    "audio/session7/play_2_explanation_02.mp3"
+  ],
+  "65 − 23 = 42.": [
+    "audio/session7/play_2_explanation_03.mp3"
+  ],
+  "No regrouping is needed. 5 − 3 = 2 ones; 6 − 2 = 4 tens. 65 − 23 = 42.": [
+    "audio/session7/simulate_2_explanation.mp3",
+    "audio/session7/play_2_explanation_02.mp3",
+    "audio/session7/play_2_explanation_03.mp3"
+  ],
+  "53 − 27": [
+    "audio/session7/play_3.mp3"
+  ],
+  "13 − 7 = 6 ones; 4 − 2 = 2 tens.": [
+    "audio/session7/play_3_explanation_02.mp3"
+  ],
+  "53 − 27 = 26.": [
+    "audio/session7/play_3_explanation_03.mp3"
+  ],
+  "Exchange 1 ten: 53 becomes 4 tens and 13 ones. 13 − 7 = 6 ones; 4 − 2 = 2 tens. 53 − 27 = 26.": [
+    "audio/session7/play_3_explanation.mp3",
+    "audio/session7/play_3_explanation_02.mp3",
+    "audio/session7/play_3_explanation_03.mp3"
+  ],
+  "81 − 46": [
+    "audio/session7/play_4.mp3"
+  ],
+  "Exchange 1 ten: 81 becomes 7 tens and 11 ones.": [
+    "audio/session7/play_4_explanation.mp3"
+  ],
+  "11 − 6 = 5 ones; 7 − 4 = 3 tens.": [
+    "audio/session7/play_4_explanation_02.mp3"
+  ],
+  "81 − 46 = 35.": [
+    "audio/session7/play_4_explanation_03.mp3"
+  ],
+  "Exchange 1 ten: 81 becomes 7 tens and 11 ones. 11 − 6 = 5 ones; 7 − 4 = 3 tens. 81 − 46 = 35.": [
+    "audio/session7/play_4_explanation.mp3",
+    "audio/session7/play_4_explanation_02.mp3",
+    "audio/session7/play_4_explanation_03.mp3"
+  ],
+  "92 − 51": [
+    "audio/session7/play_5.mp3"
+  ],
+  "2 − 1 = 1 ones; 9 − 5 = 4 tens.": [
+    "audio/session7/play_5_explanation_02.mp3"
+  ],
+  "92 − 51 = 41.": [
+    "audio/session7/play_5_explanation_03.mp3"
+  ],
+  "No regrouping is needed. 2 − 1 = 1 ones; 9 − 5 = 4 tens. 92 − 51 = 41.": [
+    "audio/session7/simulate_2_explanation.mp3",
+    "audio/session7/play_5_explanation_02.mp3",
+    "audio/session7/play_5_explanation_03.mp3"
+  ],
+  "44 − □ = 19": [
+    "audio/session7/play_6.mp3"
+  ],
+  "The missing number is 44 − 19 = 25.": [
+    "audio/session7/play_6_explanation.mp3"
+  ],
+  "Check by adding it to 19.": [
+    "audio/session7/play_6_explanation_02.mp3"
+  ],
+  "The missing number is 44 − 19 = 25. Check by adding it to 19.": [
+    "audio/session7/play_6_explanation.mp3",
+    "audio/session7/play_6_explanation_02.mp3"
+  ],
+  "You completed Practice Zone II.": [
+    "audio/session7/completion_02.mp3"
+  ],
+  "Well done, Math Explorer! You completed Practice Zone II. Keep practicing and checking your answers.": [
+    "audio/session7/completion.mp3",
+    "audio/session7/completion_02.mp3",
+    "audio/session7/completion_03.mp3"
+  ],
+  "Sometimes, subtraction helps us solve problems in everyday life.": [
+    "audio/session8/learn_1.mp3"
+  ],
+  "We may want to know how many objects remain after some are given away, used, borrowed, or sold.": [
+    "audio/session8/learn_1_02.mp3"
+  ],
+  "Sometimes, subtraction helps us solve problems in everyday life. We may want to know how many objects remain after some are given away, used, borrowed, or sold.": [
+    "audio/session8/learn_1.mp3",
+    "audio/session8/learn_1_02.mp3"
+  ],
+  "Follow these steps.": [
+    "audio/session8/learn_2.mp3"
+  ],
+  "First, read or listen to the story.": [
+    "audio/session8/learn_2_02.mp3"
+  ],
+  "Second, find the starting amount.": [
+    "audio/session8/learn_2_03.mp3"
+  ],
+  "Third, find how many items are taken away.": [
+    "audio/session8/learn_2_04.mp3"
+  ],
+  "Fourth, decide which operation is needed.": [
+    "audio/session8/learn_2_05.mp3"
+  ],
+  "Fifth, write the subtraction equation.": [
+    "audio/session8/learn_2_06.mp3"
+  ],
+  "Sixth, solve the equation.": [
+    "audio/session8/learn_2_07.mp3"
+  ],
+  "Seventh, answer the question and include the correct unit or object.": [
+    "audio/session8/learn_2_08.mp3"
+  ],
+  "Follow these steps. First, read or listen to the story. Second, find the starting amount. Third, find how many items are taken away. Fourth, decide which operation is needed. Fifth, write the subtraction equation. Sixth, solve the equation. Seventh, answer the question and include the correct unit or object.": [
+    "audio/session8/learn_2.mp3",
+    "audio/session8/learn_2_02.mp3",
+    "audio/session8/learn_2_03.mp3",
+    "audio/session8/learn_2_04.mp3",
+    "audio/session8/learn_2_05.mp3",
+    "audio/session8/learn_2_06.mp3",
+    "audio/session8/learn_2_07.mp3",
+    "audio/session8/learn_2_08.mp3"
+  ],
+  "Here is an example: Mia has 64 apples.": [
+    "audio/session8/learn_3.mp3"
+  ],
+  "She gives 28 apples to her friends.": [
+    "audio/session8/learn_3_02.mp3"
+  ],
+  "How many apples does Mia have left?": [
+    "audio/session8/learn_3_03.mp3"
+  ],
+  "Here is an example: Mia has 64 apples. She gives 28 apples to her friends. How many apples does Mia have left?": [
+    "audio/session8/learn_3.mp3",
+    "audio/session8/learn_3_02.mp3",
+    "audio/session8/learn_3_03.mp3"
+  ],
+  "The starting amount is 64 apples.": [
+    "audio/session8/learn_4.mp3"
+  ],
+  "The amount given away is 28 apples.": [
+    "audio/session8/learn_4_02.mp3"
+  ],
+  "Because some apples are given away, we subtract: 64 minus 28.": [
+    "audio/session8/learn_4_03.mp3"
+  ],
+  "The starting amount is 64 apples. The amount given away is 28 apples. Because some apples are given away, we subtract: 64 minus 28.": [
+    "audio/session8/learn_4.mp3",
+    "audio/session8/learn_4_02.mp3",
+    "audio/session8/learn_4_03.mp3"
+  ],
+  "Regroup 64 as 5 tens and 14 ones.": [
+    "audio/session8/learn_5.mp3"
+  ],
+  "Mia has 36 apples left.": [
+    "audio/session8/learn_5_04.mp3"
+  ],
+  "Regroup 64 as 5 tens and 14 ones. Fourteen minus 8 equals 6, and 5 tens minus 2 tens equals 3 tens. The answer is 36. Mia has 36 apples left.": [
+    "audio/session8/learn_5.mp3",
+    "audio/session8/learn_5_02.mp3",
+    "audio/session8/learn_5_03.mp3",
+    "audio/session8/learn_5_04.mp3"
+  ],
+  "Look at the picture of a classroom with 45 pencils.": [
+    "audio/session8/explore_1.mp3"
+  ],
+  "The pupils use 12 pencils.": [
+    "audio/session8/explore_1_02.mp3"
+  ],
+  "Listen to the story again.": [
+    "audio/session8/explore_1_03.mp3"
+  ],
+  "At first there are 45 pencils.": [
+    "audio/session8/explore_1_04.mp3"
+  ],
+  "Twelve are used, so the number decreases.": [
+    "audio/session8/explore_1_05.mp3"
+  ],
+  "We use subtraction: 45 minus 12 equals 33.": [
+    "audio/session8/explore_1_06.mp3"
+  ],
+  "There are 33 pencils remaining.": [
+    "audio/session8/explore_1_07.mp3"
+  ],
+  "Look at the picture of a classroom with 45 pencils. The pupils use 12 pencils. Listen to the story again. At first there are 45 pencils. Twelve are used, so the number decreases. We use subtraction: 45 minus 12 equals 33. There are 33 pencils remaining.": [
+    "audio/session8/explore_1.mp3",
+    "audio/session8/explore_1_02.mp3",
+    "audio/session8/explore_1_03.mp3",
+    "audio/session8/explore_1_04.mp3",
+    "audio/session8/explore_1_05.mp3",
+    "audio/session8/explore_1_06.mp3",
+    "audio/session8/explore_1_07.mp3"
+  ],
+  "I will read each story.": [
+    "audio/session8/simulate_instruction.mp3"
+  ],
+  "Listen for the starting amount and the amount taken away.": [
+    "audio/session8/simulate_instruction_02.mp3"
+  ],
+  "Then choose subtraction and solve the problem.": [
+    "audio/session8/simulate_instruction_03.mp3"
+  ],
+  "Remember to include the object or unit in your answer.": [
+    "audio/session8/simulate_instruction_04.mp3"
+  ],
+  "I will read each story. Listen for the starting amount and the amount taken away. Then choose subtraction and solve the problem. Remember to include the object or unit in your answer.": [
+    "audio/session8/simulate_instruction.mp3",
+    "audio/session8/simulate_instruction_02.mp3",
+    "audio/session8/simulate_instruction_03.mp3",
+    "audio/session8/simulate_instruction_04.mp3"
+  ],
+  "Welcome to the Story Solver Challenge!": [
+    "audio/session8/play_instruction.mp3"
+  ],
+  "Listen to each story, look at the picture, and solve the problem independently.": [
+    "audio/session8/play_instruction_02.mp3"
+  ],
+  "You may replay the story before answering.": [
+    "audio/session8/play_instruction_03.mp3"
+  ],
+  "Welcome to the Story Solver Challenge! Listen to each story, look at the picture, and solve the problem independently. You may replay the story before answering.": [
+    "audio/session8/play_instruction.mp3",
+    "audio/session8/play_instruction_02.mp3",
+    "audio/session8/play_instruction_03.mp3"
+  ],
+  "There are 53 books on a shelf.": [
+    "audio/session8/simulate_1.mp3"
+  ],
+  "Twenty-seven are borrowed.": [
+    "audio/session8/simulate_1_02.mp3"
+  ],
+  "How many remain?": [
+    "audio/session8/simulate_1_03.mp3"
+  ],
+  "There are 53 books on a shelf. Twenty-seven are borrowed. How many remain?": [
+    "audio/session8/simulate_1.mp3",
+    "audio/session8/simulate_1_02.mp3",
+    "audio/session8/simulate_1_03.mp3"
+  ],
+  "26 books.": [
+    "audio/session8/simulate_1_explanation.mp3"
+  ],
+  "26 books. Count the tens and ones carefully.": [
+    "audio/session8/simulate_1_explanation.mp3",
+    "audio/session8/simulate_1_explanation_02.mp3"
+  ],
+  "Ben has 35 pesos and spends 8 pesos.": [
+    "audio/session8/simulate_2.mp3"
+  ],
+  "How much is left?": [
+    "audio/session8/simulate_2_02.mp3"
+  ],
+  "Ben has 35 pesos and spends 8 pesos. How much is left?": [
+    "audio/session8/simulate_2.mp3",
+    "audio/session8/simulate_2_02.mp3"
+  ],
+  "Start with 35; take away 8.": [
+    "audio/session8/simulate_2_explanation.mp3"
+  ],
+  "35 − 8 = 27.": [
+    "audio/session8/simulate_2_explanation_02.mp3"
+  ],
+  "Include the object in your answer: 27 pesos.": [
+    "audio/session8/simulate_2_explanation_03.mp3"
+  ],
+  "Start with 35; take away 8. 35 − 8 = 27. Include the object in your answer: 27 pesos.": [
+    "audio/session8/simulate_2_explanation.mp3",
+    "audio/session8/simulate_2_explanation_02.mp3",
+    "audio/session8/simulate_2_explanation_03.mp3"
+  ],
+  "A class has 62 sheets of paper and uses 28.": [
+    "audio/session8/simulate_3.mp3"
+  ],
+  "A class has 62 sheets of paper and uses 28. How many remain?": [
+    "audio/session8/simulate_3.mp3",
+    "audio/session8/simulate_1_03.mp3"
+  ],
+  "Start with 62; take away 28.": [
+    "audio/session8/simulate_3_explanation.mp3"
+  ],
+  "62 − 28 = 34.": [
+    "audio/session8/simulate_3_explanation_02.mp3"
+  ],
+  "Include the object in your answer: 34 sheets.": [
+    "audio/session8/simulate_3_explanation_03.mp3"
+  ],
+  "Start with 62; take away 28. 62 − 28 = 34. Include the object in your answer: 34 sheets.": [
+    "audio/session8/simulate_3_explanation.mp3",
+    "audio/session8/simulate_3_explanation_02.mp3",
+    "audio/session8/simulate_3_explanation_03.mp3"
+  ],
+  "A basket contains 48 stickers.": [
+    "audio/session8/simulate_4.mp3"
+  ],
+  "Fifteen are given away.": [
+    "audio/session8/simulate_4_02.mp3"
+  ],
+  "A basket contains 48 stickers. Fifteen are given away. How many remain?": [
+    "audio/session8/simulate_4.mp3",
+    "audio/session8/simulate_4_02.mp3",
+    "audio/session8/simulate_1_03.mp3"
+  ],
+  "33 stickers.": [
+    "audio/session8/simulate_4_explanation.mp3"
+  ],
+  "33 stickers. Count the tens and ones carefully.": [
+    "audio/session8/simulate_4_explanation.mp3",
+    "audio/session8/simulate_1_explanation_02.mp3"
+  ],
+  "A store has 74 mangoes and sells 36.": [
+    "audio/session8/simulate_5.mp3"
+  ],
+  "A store has 74 mangoes and sells 36. How many remain?": [
+    "audio/session8/simulate_5.mp3",
+    "audio/session8/simulate_1_03.mp3"
+  ],
+  "Start with 74; take away 36.": [
+    "audio/session8/simulate_5_explanation.mp3"
+  ],
+  "74 − 36 = 38.": [
+    "audio/session8/simulate_5_explanation_02.mp3"
+  ],
+  "Include the object in your answer: 38 mangoes.": [
+    "audio/session8/simulate_5_explanation_03.mp3"
+  ],
+  "Start with 74; take away 36. 74 − 36 = 38. Include the object in your answer: 38 mangoes.": [
+    "audio/session8/simulate_5_explanation.mp3",
+    "audio/session8/simulate_5_explanation_02.mp3",
+    "audio/session8/simulate_5_explanation_03.mp3"
+  ],
+  "Ana has 56 stickers and gives 18 to a friend.": [
+    "audio/session8/play_1.mp3"
+  ],
+  "Ana has 56 stickers and gives 18 to a friend. How many remain?": [
+    "audio/session8/play_1.mp3",
+    "audio/session8/simulate_1_03.mp3"
+  ],
+  "Start with 56; take away 18.": [
+    "audio/session8/play_1_explanation.mp3"
+  ],
+  "56 − 18 = 38.": [
+    "audio/session8/play_1_explanation_02.mp3"
+  ],
+  "Include the object in your answer: 38 stickers.": [
+    "audio/session8/play_1_explanation_03.mp3"
+  ],
+  "Start with 56; take away 18. 56 − 18 = 38. Include the object in your answer: 38 stickers.": [
+    "audio/session8/play_1_explanation.mp3",
+    "audio/session8/play_1_explanation_02.mp3",
+    "audio/session8/play_1_explanation_03.mp3"
+  ],
+  "A library has 82 books and learners borrow 35.": [
+    "audio/session8/play_2.mp3"
+  ],
+  "A library has 82 books and learners borrow 35. How many remain?": [
+    "audio/session8/play_2.mp3",
+    "audio/session8/simulate_1_03.mp3"
+  ],
+  "Start with 82; take away 35.": [
+    "audio/session8/play_2_explanation.mp3"
+  ],
+  "82 − 35 = 47.": [
+    "audio/session8/play_2_explanation_02.mp3"
+  ],
+  "Include the object in your answer: 47 books.": [
+    "audio/session8/play_2_explanation_03.mp3"
+  ],
+  "Start with 82; take away 35. 82 − 35 = 47. Include the object in your answer: 47 books.": [
+    "audio/session8/play_2_explanation.mp3",
+    "audio/session8/play_2_explanation_02.mp3",
+    "audio/session8/play_2_explanation_03.mp3"
+  ],
+  "Carlo has 43 pesos and spends 7.": [
+    "audio/session8/play_3.mp3"
+  ],
+  "How much remains?": [
+    "audio/session8/play_3_02.mp3"
+  ],
+  "Carlo has 43 pesos and spends 7. How much remains?": [
+    "audio/session8/play_3.mp3",
+    "audio/session8/play_3_02.mp3"
+  ],
+  "Start with 43; take away 7.": [
+    "audio/session8/play_3_explanation.mp3"
+  ],
+  "43 − 7 = 36.": [
+    "audio/session8/play_3_explanation_02.mp3"
+  ],
+  "Include the object in your answer: 36 pesos.": [
+    "audio/session8/play_3_explanation_03.mp3"
+  ],
+  "Start with 43; take away 7. 43 − 7 = 36. Include the object in your answer: 36 pesos.": [
+    "audio/session8/play_3_explanation.mp3",
+    "audio/session8/play_3_explanation_02.mp3",
+    "audio/session8/play_3_explanation_03.mp3"
+  ],
+  "A farmer picks 91 mangoes and sells 46.": [
+    "audio/session8/play_4.mp3"
+  ],
+  "A farmer picks 91 mangoes and sells 46. How many remain?": [
+    "audio/session8/play_4.mp3",
+    "audio/session8/simulate_1_03.mp3"
+  ],
+  "Start with 91; take away 46.": [
+    "audio/session8/play_4_explanation.mp3"
+  ],
+  "Include the object in your answer: 45 mangoes.": [
+    "audio/session8/play_4_explanation_03.mp3"
+  ],
+  "Start with 91; take away 46. 91 − 46 = 45. Include the object in your answer: 45 mangoes.": [
+    "audio/session8/play_4_explanation.mp3",
+    "audio/session8/play_4_explanation_02.mp3",
+    "audio/session8/play_4_explanation_03.mp3"
+  ],
+  "A teacher has 65 pencils and gives 27 to pupils.": [
+    "audio/session8/play_5.mp3"
+  ],
+  "A teacher has 65 pencils and gives 27 to pupils. How many remain?": [
+    "audio/session8/play_5.mp3",
+    "audio/session8/simulate_1_03.mp3"
+  ],
+  "Start with 65; take away 27.": [
+    "audio/session8/play_5_explanation.mp3"
+  ],
+  "65 − 27 = 38.": [
+    "audio/session8/play_5_explanation_02.mp3"
+  ],
+  "Include the object in your answer: 38 pencils.": [
+    "audio/session8/play_5_explanation_03.mp3"
+  ],
+  "Start with 65; take away 27. 65 − 27 = 38. Include the object in your answer: 38 pencils.": [
+    "audio/session8/play_5_explanation.mp3",
+    "audio/session8/play_5_explanation_02.mp3",
+    "audio/session8/play_5_explanation_03.mp3"
+  ],
+  "You completed Story Solver.": [
+    "audio/session8/completion_02.mp3"
+  ],
+  "Well done, Math Explorer! You completed Story Solver. Keep practicing and checking your answers.": [
+    "audio/session8/completion.mp3",
+    "audio/session8/completion_02.mp3",
+    "audio/session8/completion_03.mp3"
+  ],
+  "Good job!": [
+    "audio/session1/shared_1.mp3"
+  ],
+  "Try again.": [
+    "audio/session1/shared_2.mp3"
+  ],
+  "Choose an answer, then tap Check.": [
+    "audio/session1/shared_3.mp3"
+  ],
+  "The left digit counts tens.": [
+    "audio/session1/shared_4.mp3"
+  ],
+  "The right digit counts ones.": [
+    "audio/session1/shared_4_02.mp3"
+  ],
+  "Ten ones make one ten.": [
+    "audio/session1/shared_4_03.mp3"
+  ],
+  "The left digit counts tens. The right digit counts ones. Ten ones make one ten.": [
+    "audio/session1/shared_4.mp3",
+    "audio/session1/shared_4_02.mp3",
+    "audio/session1/shared_4_03.mp3"
+  ],
+  "Try building the number on your own first.": [
+    "audio/session1/shared_5.mp3"
+  ],
+  "You can review a hint after your first attempt.": [
+    "audio/session1/shared_5_02.mp3"
+  ],
+  "Try building the number on your own first. You can review a hint after your first attempt.": [
+    "audio/session1/shared_5.mp3",
+    "audio/session1/shared_5_02.mp3"
+  ],
+  "Tap a placed block to remove it.": [
+    "audio/session1/shared_6.mp3"
+  ],
+  "Mission complete!": [
+    "audio/session1/shared_7.mp3"
+  ],
+  "Tap Next to return to the map.": [
+    "audio/session1/shared_8.mp3"
+  ],
+  "One ten has the same value as ten ones.": [
+    "audio/session1/shared_9.mp3"
+  ],
+  "Exchange one ten, then subtract the ones.": [
+    "audio/session1/shared_9_02.mp3"
+  ],
+  "One ten has the same value as ten ones. Exchange one ten, then subtract the ones.": [
+    "audio/session1/shared_9.mp3",
+    "audio/session1/shared_9_02.mp3"
+  ],
+  "Compare the ones digits.": [
+    "audio/session1/shared_10.mp3"
+  ],
+  "Do you have enough ones to subtract?": [
+    "audio/session1/shared_10_02.mp3"
+  ],
+  "Compare the ones digits. Do you have enough ones to subtract?": [
+    "audio/session1/shared_10.mp3",
+    "audio/session1/shared_10_02.mp3"
+  ],
+  "Try another session from the map.": [
+    "audio/session1/shared_11.mp3"
+  ],
+  "Tap a tens rod to break it into 10 ones.": [
+    "audio/session1/shared_12.mp3"
+  ],
+  "Now you have 3 tens and 12 ones. Take away 7 ones.": [
+    "audio/session1/shared_13.mp3",
+    "audio/session1/shared_13_02.mp3"
+  ],
+  "Count the blocks left.": [
+    "audio/session1/shared_15.mp3"
+  ],
+  "How many tens and ones remain?": [
+    "audio/session1/shared_15_02.mp3"
+  ],
+  "Count the blocks left. How many tens and ones remain?": [
+    "audio/session1/shared_15.mp3",
+    "audio/session1/shared_15_02.mp3"
+  ],
+  "3 tens and 5 ones remain.": [
+    "audio/session1/shared_16.mp3"
+  ],
+  "Well done!": [
+    "audio/session3/well_done.mp3"
+  ],
+  "3 tens and 5 ones remain. 42 − 7 = 35. Well done!": [
+    "audio/session1/shared_16.mp3",
+    "audio/session1/shared_16_02.mp3",
+    "audio/session1/shared_16_03.mp3"
+  ],
+  "Look at the ones.": [
+    "audio/session1/shared_17.mp3"
+  ],
+  "Exchange one ten for ten ones, subtract the ones, then count the tens.": [
+    "audio/session1/shared_17_02.mp3"
+  ],
+  "Look at the ones. Exchange one ten for ten ones, subtract the ones, then count the tens.": [
+    "audio/session1/shared_17.mp3",
+    "audio/session1/shared_17_02.mp3"
+  ],
+  "Exchange one ten if you need more ones, then subtract.": [
+    "audio/session1/shared_18_02.mp3"
+  ],
+  "Look at the ones. Exchange one ten if you need more ones, then subtract.": [
+    "audio/session1/shared_17.mp3",
+    "audio/session1/shared_18_02.mp3"
+  ],
+  "Review the lesson or return to the map.": [
+    "audio/session1/shared_19.mp3"
+  ],
+  "Now there are five tens and eleven ones. Take away eight ones.": [
+    "audio/session1/shared_20.mp3",
+    "audio/session1/shared_20_02.mp3"
+  ],
+  "Count the blocks that remain.": [
+    "audio/session4/authored_support_8.mp3"
+  ],
+  "Three ones remain with five tens, so the answer is 53. Count the blocks that remain.": [
+    "audio/session1/shared_21.mp3",
+    "audio/session1/shared_21_02.mp3"
+  ],
+  "Five tens and three ones make 53.": [
+    "audio/session1/shared_22_02.mp3"
+  ],
+  "Correct! Five tens and three ones make 53.": [
+    "audio/session1/shared_0.mp3",
+    "audio/session1/shared_22_02.mp3"
+  ],
+  "61 is ready: 6 tens and 1 one.": [
+    "audio/session1/shared_23.mp3"
+  ],
+  "Tap a rod or drag it to the break box.": [
+    "audio/session1/shared_23_02.mp3"
+  ],
+  "61 is ready: 6 tens and 1 one. Tap a rod or drag it to the break box.": [
+    "audio/session1/shared_23.mp3",
+    "audio/session1/shared_23_02.mp3"
+  ],
+  "Count the remaining blocks.": [
+    "audio/session1/shared_24.mp3"
+  ],
+  "5 tens and 3 ones make 53.": [
+    "audio/session1/shared_24_02.mp3"
+  ],
+  "Count the remaining blocks. 5 tens and 3 ones make 53.": [
+    "audio/session1/shared_24.mp3",
+    "audio/session1/shared_24_02.mp3"
+  ],
+  "5 tens and 3 ones remain.": [
+    "audio/session1/shared_25.mp3"
+  ],
+  "5 tens and 3 ones remain. 61 − 8 = 53.": [
+    "audio/session1/shared_25.mp3",
+    "audio/session1/shared_25_02.mp3"
+  ],
+  "Three tens and five ones make thirty five.": [
+    "audio/session1/shared_26_02.mp3"
+  ],
+  "Correct! Three tens and five ones make thirty five.": [
+    "audio/session1/shared_0.mp3",
+    "audio/session1/shared_26_02.mp3"
+  ],
+  "Tens go under tens.": [
+    "audio/session4/authored_support_0.mp3"
+  ],
+  "Ones go under ones.": [
+    "audio/session4/authored_support_0_02.mp3"
+  ],
+  "Tens go under tens. Ones go under ones.": [
+    "audio/session4/authored_support_0.mp3",
+    "audio/session4/authored_support_0_02.mp3"
+  ],
+  "Compare the ones digits first.": [
+    "audio/session4/authored_support_1.mp3"
+  ],
+  "Exchange one ten when needed.": [
+    "audio/session4/authored_support_2.mp3"
+  ],
+  "Subtract ones, then subtract tens.": [
+    "audio/session4/authored_support_3.mp3"
+  ],
+  "Build 43 using tens and ones.": [
+    "audio/session4/authored_support_4.mp3"
+  ],
+  "The blocks are ready!": [
+    "audio/session4/authored_support_4_02.mp3"
+  ],
+  "Build 43 using tens and ones. The blocks are ready!": [
+    "audio/session4/authored_support_4.mp3",
+    "audio/session4/authored_support_4_02.mp3"
+  ],
+  "Build 18 in a different colour.": [
+    "audio/session4/authored_support_5.mp3"
+  ],
+  "Blue shows what to take away.": [
+    "audio/session4/authored_support_5_02.mp3"
+  ],
+  "Build 18 in a different colour. Blue shows what to take away.": [
+    "audio/session4/authored_support_5.mp3",
+    "audio/session4/authored_support_5_02.mp3"
+  ],
+  "Do you have enough ones to subtract eight ones?": [
+    "audio/session4/authored_support_6.mp3"
+  ],
+  "Exchange one ten, then remove 8 ones and 1 ten.": [
+    "audio/session4/authored_support_7.mp3"
+  ],
+  "Regroup 52 as 4 tens and 12 ones.": [
+    "audio/session4/authored_support_9.mp3"
+  ],
+  "Exchange one ten.": [
+    "audio/session4/authored_support_11.mp3"
+  ],
+  "Add ten ones to the 4 ones.": [
+    "audio/session4/authored_support_11_02.mp3"
+  ],
+  "Exchange one ten. Add ten ones to the 4 ones.": [
+    "audio/session4/authored_support_11.mp3",
+    "audio/session4/authored_support_11_02.mp3"
+  ],
+  "Subtract the ones first, then subtract the tens.": [
+    "audio/session4/authored_support_13.mp3"
+  ],
+  "One ten was exchanged from the 4 tens.": [
+    "audio/session4/authored_support_15.mp3"
+  ],
+  "After regrouping, remove 8 ones and 1 ten.": [
+    "audio/session4/authored_support_17.mp3"
+  ],
+  "Compare the ones.": [
+    "audio/session4/authored_support_19.mp3"
+  ],
+  "Compare the ones. Do you need to exchange one ten?": [
+    "audio/session4/authored_support_19.mp3",
+    "audio/session4/incorrect_hint_03.mp3"
+  ],
+  "Then 12 − 7 = 5 and 3 − 1 = 2.": [
+    "audio/session4/authored_support_20_02.mp3"
+  ],
+  "Exchange one ten. Then 12 − 7 = 5 and 3 − 1 = 2.": [
+    "audio/session4/authored_support_11.mp3",
+    "audio/session4/authored_support_20_02.mp3"
+  ],
+  "Then 13 − 6 = 7 and 4 − 2 = 2.": [
+    "audio/session4/authored_support_22_02.mp3"
+  ],
+  "Exchange one ten. Then 13 − 6 = 7 and 4 − 2 = 2.": [
+    "audio/session4/authored_support_11.mp3",
+    "audio/session4/authored_support_22_02.mp3"
+  ],
+  "Then 11 − 4 = 7 and 5 − 3 = 2.": [
+    "audio/session4/authored_support_24_02.mp3"
+  ],
+  "Exchange one ten. Then 11 − 4 = 7 and 5 − 3 = 2.": [
+    "audio/session4/authored_support_11.mp3",
+    "audio/session4/authored_support_24_02.mp3"
+  ],
+  "Then 12 − 5 = 7 and 6 − 4 = 2.": [
+    "audio/session4/authored_support_26_02.mp3"
+  ],
+  "Exchange one ten. Then 12 − 5 = 7 and 6 − 4 = 2.": [
+    "audio/session4/authored_support_11.mp3",
+    "audio/session4/authored_support_26_02.mp3"
+  ],
+  "Then 14 − 7 = 7 and 7 − 3 = 4.": [
+    "audio/session4/authored_support_28_02.mp3"
+  ],
+  "Exchange one ten. Then 14 − 7 = 7 and 7 − 3 = 4.": [
+    "audio/session4/authored_support_11.mp3",
+    "audio/session4/authored_support_28_02.mp3"
+  ],
+  "Look at 43 and the blue 18 first.": [
+    "audio/session4/authored_support_29.mp3"
+  ],
+  "Tap Next.": [
+    "audio/session4/authored_support_29_02.mp3"
+  ],
+  "Look at 43 and the blue 18 first. Tap Next.": [
+    "audio/session4/authored_support_29.mp3",
+    "audio/session4/authored_support_29_02.mp3"
+  ],
+  "Subtract the eight ones first.": [
+    "audio/session4/authored_support_30.mp3"
+  ],
+  "One ten has already been taken away.": [
+    "audio/session4/authored_support_31.mp3"
+  ],
+  "Count what remains.": [
+    "audio/session4/authored_support_31_02.mp3"
+  ],
+  "One ten has already been taken away. Count what remains.": [
+    "audio/session4/authored_support_31.mp3",
+    "audio/session4/authored_support_31_02.mp3"
+  ],
+  "Exchange one ten first.": [
+    "audio/session4/authored_support_32.mp3"
+  ],
+  "Three ones are not enough.": [
+    "audio/session4/authored_support_32_02.mp3"
+  ],
+  "Exchange one ten first. Three ones are not enough.": [
+    "audio/session4/authored_support_32.mp3",
+    "audio/session4/authored_support_32_02.mp3"
+  ],
+  "Take away exactly eight ones, then one ten.": [
+    "audio/session4/authored_support_33.mp3"
+  ],
+  "Remove eight ones and one ten, then count the blocks.": [
+    "audio/session4/authored_support_34.mp3"
+  ],
+  "Two tens and five ones make 25.": [
+    "audio/session4/authored_support_35_02.mp3"
+  ],
+  "Correct! Two tens and five ones make 25.": [
+    "audio/session4/correct_feedback.mp3",
+    "audio/session4/authored_support_35_02.mp3"
+  ],
+  "Drag 6 tens rods into Tens and 3 ones cubes into Ones.": [
+    "audio/session1/build_63.mp3"
+  ],
+  "Build 63.": [
+    "audio/session1/build_63_02.mp3"
+  ],
+  "Drag 6 tens rods into Tens and 3 ones cubes into Ones. Build 63.": [
+    "audio/session1/build_63.mp3",
+    "audio/session1/build_63_02.mp3"
+  ],
+  "Build 63 using tens and ones.": [
+    "audio/session1/play_build_63.mp3"
+  ],
+  "63 needs 6 tens and 3 ones.": [
+    "audio/session1/hint_63.mp3"
+  ],
+  "63 is 6 tens and 3 ones.": [
+    "audio/session1/correct_63.mp3"
+  ],
+  "Build 63, then tap Check.": [
+    "audio/session1/retry_63.mp3"
+  ],
+  "Drag 2 tens rods into Tens and 5 ones cubes into Ones.": [
+    "audio/session1/build_25.mp3"
+  ],
+  "Build 25.": [
+    "audio/session1/build_25_02.mp3"
+  ],
+  "Drag 2 tens rods into Tens and 5 ones cubes into Ones. Build 25.": [
+    "audio/session1/build_25.mp3",
+    "audio/session1/build_25_02.mp3"
+  ],
+  "Build 25 using tens and ones.": [
+    "audio/session1/play_build_25.mp3"
+  ],
+  "25 needs 2 tens and 5 ones.": [
+    "audio/session1/hint_25.mp3"
+  ],
+  "25 is 2 tens and 5 ones.": [
+    "audio/session1/correct_25.mp3"
+  ],
+  "Build 25, then tap Check.": [
+    "audio/session1/retry_25.mp3"
+  ],
+  "Drag 8 tens rods into Tens and 1 ones cubes into Ones.": [
+    "audio/session1/build_81.mp3"
+  ],
+  "Build 81.": [
+    "audio/session1/build_81_02.mp3"
+  ],
+  "Drag 8 tens rods into Tens and 1 ones cubes into Ones. Build 81.": [
+    "audio/session1/build_81.mp3",
+    "audio/session1/build_81_02.mp3"
+  ],
+  "Build 81 using tens and ones.": [
+    "audio/session1/play_build_81.mp3"
+  ],
+  "81 needs 8 tens and 1 ones.": [
+    "audio/session1/hint_81.mp3"
+  ],
+  "81 is 8 tens and 1 ones.": [
+    "audio/session1/correct_81.mp3"
+  ],
+  "Build 81, then tap Check.": [
+    "audio/session1/retry_81.mp3"
+  ],
+  "Drag 3 tens rods into Tens and 4 ones cubes into Ones.": [
+    "audio/session1/build_34.mp3"
+  ],
+  "Build 34.": [
+    "audio/session1/build_34_02.mp3"
+  ],
+  "Drag 3 tens rods into Tens and 4 ones cubes into Ones. Build 34.": [
+    "audio/session1/build_34.mp3",
+    "audio/session1/build_34_02.mp3"
+  ],
+  "Build 34 using tens and ones.": [
+    "audio/session1/play_build_34.mp3"
+  ],
+  "34 needs 3 tens and 4 ones.": [
+    "audio/session1/hint_34.mp3"
+  ],
+  "34 is 3 tens and 4 ones.": [
+    "audio/session1/correct_34.mp3"
+  ],
+  "Build 34, then tap Check.": [
+    "audio/session1/retry_34.mp3"
+  ],
+  "Drag 5 tens rods into Tens and 8 ones cubes into Ones.": [
+    "audio/session1/build_58.mp3"
+  ],
+  "Build 58.": [
+    "audio/session1/build_58_02.mp3"
+  ],
+  "Drag 5 tens rods into Tens and 8 ones cubes into Ones. Build 58.": [
+    "audio/session1/build_58.mp3",
+    "audio/session1/build_58_02.mp3"
+  ],
+  "Build 58 using tens and ones.": [
+    "audio/session1/play_build_58.mp3"
+  ],
+  "58 needs 5 tens and 8 ones.": [
+    "audio/session1/hint_58.mp3"
+  ],
+  "58 is 5 tens and 8 ones.": [
+    "audio/session1/correct_58.mp3"
+  ],
+  "Build 58, then tap Check.": [
+    "audio/session1/retry_58.mp3"
+  ],
+  "Drag 7 tens rods into Tens and 4 ones cubes into Ones.": [
+    "audio/session1/build_74.mp3"
+  ],
+  "Build 74.": [
+    "audio/session1/build_74_02.mp3"
+  ],
+  "Drag 7 tens rods into Tens and 4 ones cubes into Ones. Build 74.": [
+    "audio/session1/build_74.mp3",
+    "audio/session1/build_74_02.mp3"
+  ],
+  "Build 74 using tens and ones.": [
+    "audio/session1/play_build_74.mp3"
+  ],
+  "74 needs 7 tens and 4 ones.": [
+    "audio/session1/hint_74.mp3"
+  ],
+  "74 is 7 tens and 4 ones.": [
+    "audio/session1/correct_74.mp3"
+  ],
+  "Build 74, then tap Check.": [
+    "audio/session1/retry_74.mp3"
+  ],
+  "Drag 6 tens rods into Tens and 9 ones cubes into Ones.": [
+    "audio/session1/build_69.mp3"
+  ],
+  "Build 69.": [
+    "audio/session1/build_69_02.mp3"
+  ],
+  "Drag 6 tens rods into Tens and 9 ones cubes into Ones. Build 69.": [
+    "audio/session1/build_69.mp3",
+    "audio/session1/build_69_02.mp3"
+  ],
+  "Build 69 using tens and ones.": [
+    "audio/session1/play_build_69.mp3"
+  ],
+  "69 needs 6 tens and 9 ones.": [
+    "audio/session1/hint_69.mp3"
+  ],
+  "69 is 6 tens and 9 ones.": [
+    "audio/session1/correct_69.mp3"
+  ],
+  "Build 69, then tap Check.": [
+    "audio/session1/retry_69.mp3"
+  ],
+  "Drag 8 tens rods into Tens and 2 ones cubes into Ones.": [
+    "audio/session1/build_82.mp3"
+  ],
+  "Build 82.": [
+    "audio/session1/build_82_02.mp3"
+  ],
+  "Drag 8 tens rods into Tens and 2 ones cubes into Ones. Build 82.": [
+    "audio/session1/build_82.mp3",
+    "audio/session1/build_82_02.mp3"
+  ],
+  "Build 82 using tens and ones.": [
+    "audio/session1/play_build_82.mp3"
+  ],
+  "82 needs 8 tens and 2 ones.": [
+    "audio/session1/hint_82.mp3"
+  ],
+  "82 is 8 tens and 2 ones.": [
+    "audio/session1/correct_82.mp3"
+  ],
+  "Build 82, then tap Check.": [
+    "audio/session1/retry_82.mp3"
+  ],
+  "Your blocks show 0.": [
+    "audio/session1/blocks_0.mp3"
+  ],
+  "Your blocks show 1.": [
+    "audio/session1/blocks_1.mp3"
+  ],
+  "Your blocks show 2.": [
+    "audio/session1/blocks_2.mp3"
+  ],
+  "Your blocks show 3.": [
+    "audio/session1/blocks_3.mp3"
+  ],
+  "Your blocks show 4.": [
+    "audio/session1/blocks_4.mp3"
+  ],
+  "Your blocks show 5.": [
+    "audio/session1/blocks_5.mp3"
+  ],
+  "Your blocks show 6.": [
+    "audio/session1/blocks_6.mp3"
+  ],
+  "Your blocks show 7.": [
+    "audio/session1/blocks_7.mp3"
+  ],
+  "Your blocks show 8.": [
+    "audio/session1/blocks_8.mp3"
+  ],
+  "Your blocks show 9.": [
+    "audio/session1/blocks_9.mp3"
+  ],
+  "Your blocks show 10.": [
+    "audio/session1/blocks_10.mp3"
+  ],
+  "Your blocks show 11.": [
+    "audio/session1/blocks_11.mp3"
+  ],
+  "Your blocks show 12.": [
+    "audio/session1/blocks_12.mp3"
+  ],
+  "Your blocks show 13.": [
+    "audio/session1/blocks_13.mp3"
+  ],
+  "Your blocks show 14.": [
+    "audio/session1/blocks_14.mp3"
+  ],
+  "Your blocks show 15.": [
+    "audio/session1/blocks_15.mp3"
+  ],
+  "Your blocks show 16.": [
+    "audio/session1/blocks_16.mp3"
+  ],
+  "Your blocks show 17.": [
+    "audio/session1/blocks_17.mp3"
+  ],
+  "Your blocks show 18.": [
+    "audio/session1/blocks_18.mp3"
+  ],
+  "Your blocks show 19.": [
+    "audio/session1/blocks_19.mp3"
+  ],
+  "Your blocks show 20.": [
+    "audio/session1/blocks_20.mp3"
+  ],
+  "Your blocks show 21.": [
+    "audio/session1/blocks_21.mp3"
+  ],
+  "Your blocks show 22.": [
+    "audio/session1/blocks_22.mp3"
+  ],
+  "Your blocks show 23.": [
+    "audio/session1/blocks_23.mp3"
+  ],
+  "Your blocks show 24.": [
+    "audio/session1/blocks_24.mp3"
+  ],
+  "Your blocks show 25.": [
+    "audio/session1/blocks_25.mp3"
+  ],
+  "Your blocks show 26.": [
+    "audio/session1/blocks_26.mp3"
+  ],
+  "Your blocks show 27.": [
+    "audio/session1/blocks_27.mp3"
+  ],
+  "Your blocks show 28.": [
+    "audio/session1/blocks_28.mp3"
+  ],
+  "Your blocks show 29.": [
+    "audio/session1/blocks_29.mp3"
+  ],
+  "Your blocks show 30.": [
+    "audio/session1/blocks_30.mp3"
+  ],
+  "Your blocks show 31.": [
+    "audio/session1/blocks_31.mp3"
+  ],
+  "Your blocks show 32.": [
+    "audio/session1/blocks_32.mp3"
+  ],
+  "Your blocks show 33.": [
+    "audio/session1/blocks_33.mp3"
+  ],
+  "Your blocks show 34.": [
+    "audio/session1/blocks_34.mp3"
+  ],
+  "Your blocks show 35.": [
+    "audio/session1/blocks_35.mp3"
+  ],
+  "Your blocks show 36.": [
+    "audio/session1/blocks_36.mp3"
+  ],
+  "Your blocks show 37.": [
+    "audio/session1/blocks_37.mp3"
+  ],
+  "Your blocks show 38.": [
+    "audio/session1/blocks_38.mp3"
+  ],
+  "Your blocks show 39.": [
+    "audio/session1/blocks_39.mp3"
+  ],
+  "Your blocks show 40.": [
+    "audio/session1/blocks_40.mp3"
+  ],
+  "Your blocks show 41.": [
+    "audio/session1/blocks_41.mp3"
+  ],
+  "Your blocks show 42.": [
+    "audio/session1/blocks_42.mp3"
+  ],
+  "Your blocks show 43.": [
+    "audio/session1/blocks_43.mp3"
+  ],
+  "Your blocks show 44.": [
+    "audio/session1/blocks_44.mp3"
+  ],
+  "Your blocks show 45.": [
+    "audio/session1/blocks_45.mp3"
+  ],
+  "Your blocks show 46.": [
+    "audio/session1/blocks_46.mp3"
+  ],
+  "Your blocks show 47.": [
+    "audio/session1/blocks_47.mp3"
+  ],
+  "Your blocks show 48.": [
+    "audio/session1/blocks_48.mp3"
+  ],
+  "Your blocks show 49.": [
+    "audio/session1/blocks_49.mp3"
+  ],
+  "Your blocks show 50.": [
+    "audio/session1/blocks_50.mp3"
+  ],
+  "Your blocks show 51.": [
+    "audio/session1/blocks_51.mp3"
+  ],
+  "Your blocks show 52.": [
+    "audio/session1/blocks_52.mp3"
+  ],
+  "Your blocks show 53.": [
+    "audio/session1/blocks_53.mp3"
+  ],
+  "Your blocks show 54.": [
+    "audio/session1/blocks_54.mp3"
+  ],
+  "Your blocks show 55.": [
+    "audio/session1/blocks_55.mp3"
+  ],
+  "Your blocks show 56.": [
+    "audio/session1/blocks_56.mp3"
+  ],
+  "Your blocks show 57.": [
+    "audio/session1/blocks_57.mp3"
+  ],
+  "Your blocks show 58.": [
+    "audio/session1/blocks_58.mp3"
+  ],
+  "Your blocks show 59.": [
+    "audio/session1/blocks_59.mp3"
+  ],
+  "Your blocks show 60.": [
+    "audio/session1/blocks_60.mp3"
+  ],
+  "Your blocks show 61.": [
+    "audio/session1/blocks_61.mp3"
+  ],
+  "Your blocks show 62.": [
+    "audio/session1/blocks_62.mp3"
+  ],
+  "Your blocks show 63.": [
+    "audio/session1/blocks_63.mp3"
+  ],
+  "Your blocks show 64.": [
+    "audio/session1/blocks_64.mp3"
+  ],
+  "Your blocks show 65.": [
+    "audio/session1/blocks_65.mp3"
+  ],
+  "Your blocks show 66.": [
+    "audio/session1/blocks_66.mp3"
+  ],
+  "Your blocks show 67.": [
+    "audio/session1/blocks_67.mp3"
+  ],
+  "Your blocks show 68.": [
+    "audio/session1/blocks_68.mp3"
+  ],
+  "Your blocks show 69.": [
+    "audio/session1/blocks_69.mp3"
+  ],
+  "Your blocks show 70.": [
+    "audio/session1/blocks_70.mp3"
+  ],
+  "Your blocks show 71.": [
+    "audio/session1/blocks_71.mp3"
+  ],
+  "Your blocks show 72.": [
+    "audio/session1/blocks_72.mp3"
+  ],
+  "Your blocks show 73.": [
+    "audio/session1/blocks_73.mp3"
+  ],
+  "Your blocks show 74.": [
+    "audio/session1/blocks_74.mp3"
+  ],
+  "Your blocks show 75.": [
+    "audio/session1/blocks_75.mp3"
+  ],
+  "Your blocks show 76.": [
+    "audio/session1/blocks_76.mp3"
+  ],
+  "Your blocks show 77.": [
+    "audio/session1/blocks_77.mp3"
+  ],
+  "Your blocks show 78.": [
+    "audio/session1/blocks_78.mp3"
+  ],
+  "Your blocks show 79.": [
+    "audio/session1/blocks_79.mp3"
+  ],
+  "Your blocks show 80.": [
+    "audio/session1/blocks_80.mp3"
+  ],
+  "Your blocks show 81.": [
+    "audio/session1/blocks_81.mp3"
+  ],
+  "Your blocks show 82.": [
+    "audio/session1/blocks_82.mp3"
+  ],
+  "Your blocks show 83.": [
+    "audio/session1/blocks_83.mp3"
+  ],
+  "Your blocks show 84.": [
+    "audio/session1/blocks_84.mp3"
+  ],
+  "Your blocks show 85.": [
+    "audio/session1/blocks_85.mp3"
+  ],
+  "Your blocks show 86.": [
+    "audio/session1/blocks_86.mp3"
+  ],
+  "Your blocks show 87.": [
+    "audio/session1/blocks_87.mp3"
+  ],
+  "Your blocks show 88.": [
+    "audio/session1/blocks_88.mp3"
+  ],
+  "Your blocks show 89.": [
+    "audio/session1/blocks_89.mp3"
+  ],
+  "Your blocks show 90.": [
+    "audio/session1/blocks_90.mp3"
+  ],
+  "Your blocks show 91.": [
+    "audio/session1/blocks_91.mp3"
+  ],
+  "Your blocks show 92.": [
+    "audio/session1/blocks_92.mp3"
+  ],
+  "Your blocks show 93.": [
+    "audio/session1/blocks_93.mp3"
+  ],
+  "Your blocks show 94.": [
+    "audio/session1/blocks_94.mp3"
+  ],
+  "Your blocks show 95.": [
+    "audio/session1/blocks_95.mp3"
+  ],
+  "Your blocks show 96.": [
+    "audio/session1/blocks_96.mp3"
+  ],
+  "Your blocks show 97.": [
+    "audio/session1/blocks_97.mp3"
+  ],
+  "Your blocks show 98.": [
+    "audio/session1/blocks_98.mp3"
+  ],
+  "Your blocks show 99.": [
+    "audio/session1/blocks_99.mp3"
+  ],
+  "Now take away 7 ones.": [
+    "audio/session2/remove_0.mp3"
+  ],
+  "Tap the blue cubes: 0 of 7 removed.": [
+    "audio/session2/remove_0_02.mp3"
+  ],
+  "Now take away 7 ones. Tap the blue cubes: 0 of 7 removed.": [
+    "audio/session2/remove_0.mp3",
+    "audio/session2/remove_0_02.mp3"
+  ],
+  "Take away 8 ones.": [
+    "audio/session3/remove_0.mp3"
+  ],
+  "Tap the blue cubes: 0 / 8 removed.": [
+    "audio/session3/remove_0_02.mp3"
+  ],
+  "Take away 8 ones. Tap the blue cubes: 0 / 8 removed.": [
+    "audio/session3/remove_0.mp3",
+    "audio/session3/remove_0_02.mp3"
+  ],
+  "Tap the blue cubes: 1 of 7 removed.": [
+    "audio/session2/remove_1_02.mp3"
+  ],
+  "Now take away 7 ones. Tap the blue cubes: 1 of 7 removed.": [
+    "audio/session2/remove_0.mp3",
+    "audio/session2/remove_1_02.mp3"
+  ],
+  "Tap the blue cubes: 1 / 8 removed.": [
+    "audio/session3/remove_1_02.mp3"
+  ],
+  "Take away 8 ones. Tap the blue cubes: 1 / 8 removed.": [
+    "audio/session3/remove_0.mp3",
+    "audio/session3/remove_1_02.mp3"
+  ],
+  "Tap the blue cubes: 2 of 7 removed.": [
+    "audio/session2/remove_2_02.mp3"
+  ],
+  "Now take away 7 ones. Tap the blue cubes: 2 of 7 removed.": [
+    "audio/session2/remove_0.mp3",
+    "audio/session2/remove_2_02.mp3"
+  ],
+  "Tap the blue cubes: 2 / 8 removed.": [
+    "audio/session3/remove_2_02.mp3"
+  ],
+  "Take away 8 ones. Tap the blue cubes: 2 / 8 removed.": [
+    "audio/session3/remove_0.mp3",
+    "audio/session3/remove_2_02.mp3"
+  ],
+  "Tap the blue cubes: 3 of 7 removed.": [
+    "audio/session2/remove_3_02.mp3"
+  ],
+  "Now take away 7 ones. Tap the blue cubes: 3 of 7 removed.": [
+    "audio/session2/remove_0.mp3",
+    "audio/session2/remove_3_02.mp3"
+  ],
+  "Tap the blue cubes: 3 / 8 removed.": [
+    "audio/session3/remove_3_02.mp3"
+  ],
+  "Take away 8 ones. Tap the blue cubes: 3 / 8 removed.": [
+    "audio/session3/remove_0.mp3",
+    "audio/session3/remove_3_02.mp3"
+  ],
+  "Tap the blue cubes: 4 of 7 removed.": [
+    "audio/session2/remove_4_02.mp3"
+  ],
+  "Now take away 7 ones. Tap the blue cubes: 4 of 7 removed.": [
+    "audio/session2/remove_0.mp3",
+    "audio/session2/remove_4_02.mp3"
+  ],
+  "Tap the blue cubes: 4 / 8 removed.": [
+    "audio/session3/remove_4_02.mp3"
+  ],
+  "Take away 8 ones. Tap the blue cubes: 4 / 8 removed.": [
+    "audio/session3/remove_0.mp3",
+    "audio/session3/remove_4_02.mp3"
+  ],
+  "Tap the blue cubes: 5 of 7 removed.": [
+    "audio/session2/remove_5_02.mp3"
+  ],
+  "Now take away 7 ones. Tap the blue cubes: 5 of 7 removed.": [
+    "audio/session2/remove_0.mp3",
+    "audio/session2/remove_5_02.mp3"
+  ],
+  "Tap the blue cubes: 5 / 8 removed.": [
+    "audio/session3/remove_5_02.mp3"
+  ],
+  "Take away 8 ones. Tap the blue cubes: 5 / 8 removed.": [
+    "audio/session3/remove_0.mp3",
+    "audio/session3/remove_5_02.mp3"
+  ],
+  "Tap the blue cubes: 6 of 7 removed.": [
+    "audio/session2/remove_6_02.mp3"
+  ],
+  "Now take away 7 ones. Tap the blue cubes: 6 of 7 removed.": [
+    "audio/session2/remove_0.mp3",
+    "audio/session2/remove_6_02.mp3"
+  ],
+  "Tap the blue cubes: 6 / 8 removed.": [
+    "audio/session3/remove_6_02.mp3"
+  ],
+  "Take away 8 ones. Tap the blue cubes: 6 / 8 removed.": [
+    "audio/session3/remove_0.mp3",
+    "audio/session3/remove_6_02.mp3"
+  ],
+  "Tap the blue cubes: 7 of 7 removed.": [
+    "audio/session2/remove_7_02.mp3"
+  ],
+  "Now take away 7 ones. Tap the blue cubes: 7 of 7 removed.": [
+    "audio/session2/remove_0.mp3",
+    "audio/session2/remove_7_02.mp3"
+  ],
+  "Tap the blue cubes: 7 / 8 removed.": [
+    "audio/session3/remove_7_02.mp3"
+  ],
+  "Take away 8 ones. Tap the blue cubes: 7 / 8 removed.": [
+    "audio/session3/remove_0.mp3",
+    "audio/session3/remove_7_02.mp3"
+  ],
+  "Tap the blue cubes: 8 of 7 removed.": [
+    "audio/session2/remove_8_02.mp3"
+  ],
+  "Now take away 7 ones. Tap the blue cubes: 8 of 7 removed.": [
+    "audio/session2/remove_0.mp3",
+    "audio/session2/remove_8_02.mp3"
+  ],
+  "Tap the blue cubes: 8 / 8 removed.": [
+    "audio/session3/remove_8_02.mp3"
+  ],
+  "Take away 8 ones. Tap the blue cubes: 8 / 8 removed.": [
+    "audio/session3/remove_0.mp3",
+    "audio/session3/remove_8_02.mp3"
+  ],
+  "0 / 30 stars.": [
+    "audio/session1/total_0.mp3"
+  ],
+  "You completed Regrouping with 0 out of 30 stars.": [
+    "audio/session2/total_0.mp3"
+  ],
+  "You completed Build and Regroup One with 0 out of 30 stars.": [
+    "audio/session3/total_0.mp3"
+  ],
+  "1 / 30 stars.": [
+    "audio/session1/total_1.mp3"
+  ],
+  "You completed Regrouping with 1 out of 30 stars.": [
+    "audio/session2/total_1.mp3"
+  ],
+  "You completed Build and Regroup One with 1 out of 30 stars.": [
+    "audio/session3/total_1.mp3"
+  ],
+  "2 / 30 stars.": [
+    "audio/session1/total_2.mp3"
+  ],
+  "You completed Regrouping with 2 out of 30 stars.": [
+    "audio/session2/total_2.mp3"
+  ],
+  "You completed Build and Regroup One with 2 out of 30 stars.": [
+    "audio/session3/total_2.mp3"
+  ],
+  "3 / 30 stars.": [
+    "audio/session1/total_3.mp3"
+  ],
+  "You completed Regrouping with 3 out of 30 stars.": [
+    "audio/session2/total_3.mp3"
+  ],
+  "You completed Build and Regroup One with 3 out of 30 stars.": [
+    "audio/session3/total_3.mp3"
+  ],
+  "4 / 30 stars.": [
+    "audio/session1/total_4.mp3"
+  ],
+  "You completed Regrouping with 4 out of 30 stars.": [
+    "audio/session2/total_4.mp3"
+  ],
+  "You completed Build and Regroup One with 4 out of 30 stars.": [
+    "audio/session3/total_4.mp3"
+  ],
+  "5 / 30 stars.": [
+    "audio/session1/total_5.mp3"
+  ],
+  "You completed Regrouping with 5 out of 30 stars.": [
+    "audio/session2/total_5.mp3"
+  ],
+  "You completed Build and Regroup One with 5 out of 30 stars.": [
+    "audio/session3/total_5.mp3"
+  ],
+  "6 / 30 stars.": [
+    "audio/session1/total_6.mp3"
+  ],
+  "You completed Regrouping with 6 out of 30 stars.": [
+    "audio/session2/total_6.mp3"
+  ],
+  "You completed Build and Regroup One with 6 out of 30 stars.": [
+    "audio/session3/total_6.mp3"
+  ],
+  "7 / 30 stars.": [
+    "audio/session1/total_7.mp3"
+  ],
+  "You completed Regrouping with 7 out of 30 stars.": [
+    "audio/session2/total_7.mp3"
+  ],
+  "You completed Build and Regroup One with 7 out of 30 stars.": [
+    "audio/session3/total_7.mp3"
+  ],
+  "8 / 30 stars.": [
+    "audio/session1/total_8.mp3"
+  ],
+  "You completed Regrouping with 8 out of 30 stars.": [
+    "audio/session2/total_8.mp3"
+  ],
+  "You completed Build and Regroup One with 8 out of 30 stars.": [
+    "audio/session3/total_8.mp3"
+  ],
+  "9 / 30 stars.": [
+    "audio/session1/total_9.mp3"
+  ],
+  "You completed Regrouping with 9 out of 30 stars.": [
+    "audio/session2/total_9.mp3"
+  ],
+  "You completed Build and Regroup One with 9 out of 30 stars.": [
+    "audio/session3/total_9.mp3"
+  ],
+  "10 / 30 stars.": [
+    "audio/session1/total_10.mp3"
+  ],
+  "You completed Regrouping with 10 out of 30 stars.": [
+    "audio/session2/total_10.mp3"
+  ],
+  "You completed Build and Regroup One with 10 out of 30 stars.": [
+    "audio/session3/total_10.mp3"
+  ],
+  "11 / 30 stars.": [
+    "audio/session1/total_11.mp3"
+  ],
+  "You completed Regrouping with 11 out of 30 stars.": [
+    "audio/session2/total_11.mp3"
+  ],
+  "You completed Build and Regroup One with 11 out of 30 stars.": [
+    "audio/session3/total_11.mp3"
+  ],
+  "12 / 30 stars.": [
+    "audio/session1/total_12.mp3"
+  ],
+  "You completed Regrouping with 12 out of 30 stars.": [
+    "audio/session2/total_12.mp3"
+  ],
+  "You completed Build and Regroup One with 12 out of 30 stars.": [
+    "audio/session3/total_12.mp3"
+  ],
+  "13 / 30 stars.": [
+    "audio/session1/total_13.mp3"
+  ],
+  "You completed Regrouping with 13 out of 30 stars.": [
+    "audio/session2/total_13.mp3"
+  ],
+  "You completed Build and Regroup One with 13 out of 30 stars.": [
+    "audio/session3/total_13.mp3"
+  ],
+  "14 / 30 stars.": [
+    "audio/session1/total_14.mp3"
+  ],
+  "You completed Regrouping with 14 out of 30 stars.": [
+    "audio/session2/total_14.mp3"
+  ],
+  "You completed Build and Regroup One with 14 out of 30 stars.": [
+    "audio/session3/total_14.mp3"
+  ],
+  "15 / 30 stars.": [
+    "audio/session1/total_15.mp3"
+  ],
+  "You completed Regrouping with 15 out of 30 stars.": [
+    "audio/session2/total_15.mp3"
+  ],
+  "You completed Build and Regroup One with 15 out of 30 stars.": [
+    "audio/session3/total_15.mp3"
+  ],
+  "16 / 30 stars.": [
+    "audio/session1/total_16.mp3"
+  ],
+  "You completed Regrouping with 16 out of 30 stars.": [
+    "audio/session2/total_16.mp3"
+  ],
+  "You completed Build and Regroup One with 16 out of 30 stars.": [
+    "audio/session3/total_16.mp3"
+  ],
+  "17 / 30 stars.": [
+    "audio/session1/total_17.mp3"
+  ],
+  "You completed Regrouping with 17 out of 30 stars.": [
+    "audio/session2/total_17.mp3"
+  ],
+  "You completed Build and Regroup One with 17 out of 30 stars.": [
+    "audio/session3/total_17.mp3"
+  ],
+  "18 / 30 stars.": [
+    "audio/session1/total_18.mp3"
+  ],
+  "You completed Regrouping with 18 out of 30 stars.": [
+    "audio/session2/total_18.mp3"
+  ],
+  "You completed Build and Regroup One with 18 out of 30 stars.": [
+    "audio/session3/total_18.mp3"
+  ],
+  "19 / 30 stars.": [
+    "audio/session1/total_19.mp3"
+  ],
+  "You completed Regrouping with 19 out of 30 stars.": [
+    "audio/session2/total_19.mp3"
+  ],
+  "You completed Build and Regroup One with 19 out of 30 stars.": [
+    "audio/session3/total_19.mp3"
+  ],
+  "20 / 30 stars.": [
+    "audio/session1/total_20.mp3"
+  ],
+  "You completed Regrouping with 20 out of 30 stars.": [
+    "audio/session2/total_20.mp3"
+  ],
+  "You completed Build and Regroup One with 20 out of 30 stars.": [
+    "audio/session3/total_20.mp3"
+  ],
+  "21 / 30 stars.": [
+    "audio/session1/total_21.mp3"
+  ],
+  "You completed Regrouping with 21 out of 30 stars.": [
+    "audio/session2/total_21.mp3"
+  ],
+  "You completed Build and Regroup One with 21 out of 30 stars.": [
+    "audio/session3/total_21.mp3"
+  ],
+  "22 / 30 stars.": [
+    "audio/session1/total_22.mp3"
+  ],
+  "You completed Regrouping with 22 out of 30 stars.": [
+    "audio/session2/total_22.mp3"
+  ],
+  "You completed Build and Regroup One with 22 out of 30 stars.": [
+    "audio/session3/total_22.mp3"
+  ],
+  "23 / 30 stars.": [
+    "audio/session1/total_23.mp3"
+  ],
+  "You completed Regrouping with 23 out of 30 stars.": [
+    "audio/session2/total_23.mp3"
+  ],
+  "You completed Build and Regroup One with 23 out of 30 stars.": [
+    "audio/session3/total_23.mp3"
+  ],
+  "24 / 30 stars.": [
+    "audio/session1/total_24.mp3"
+  ],
+  "You completed Regrouping with 24 out of 30 stars.": [
+    "audio/session2/total_24.mp3"
+  ],
+  "You completed Build and Regroup One with 24 out of 30 stars.": [
+    "audio/session3/total_24.mp3"
+  ],
+  "25 / 30 stars.": [
+    "audio/session1/total_25.mp3"
+  ],
+  "You completed Regrouping with 25 out of 30 stars.": [
+    "audio/session2/total_25.mp3"
+  ],
+  "You completed Build and Regroup One with 25 out of 30 stars.": [
+    "audio/session3/total_25.mp3"
+  ],
+  "26 / 30 stars.": [
+    "audio/session1/total_26.mp3"
+  ],
+  "You completed Regrouping with 26 out of 30 stars.": [
+    "audio/session2/total_26.mp3"
+  ],
+  "You completed Build and Regroup One with 26 out of 30 stars.": [
+    "audio/session3/total_26.mp3"
+  ],
+  "27 / 30 stars.": [
+    "audio/session1/total_27.mp3"
+  ],
+  "You completed Regrouping with 27 out of 30 stars.": [
+    "audio/session2/total_27.mp3"
+  ],
+  "You completed Build and Regroup One with 27 out of 30 stars.": [
+    "audio/session3/total_27.mp3"
+  ],
+  "28 / 30 stars.": [
+    "audio/session1/total_28.mp3"
+  ],
+  "You completed Regrouping with 28 out of 30 stars.": [
+    "audio/session2/total_28.mp3"
+  ],
+  "You completed Build and Regroup One with 28 out of 30 stars.": [
+    "audio/session3/total_28.mp3"
+  ],
+  "29 / 30 stars.": [
+    "audio/session1/total_29.mp3"
+  ],
+  "You completed Regrouping with 29 out of 30 stars.": [
+    "audio/session2/total_29.mp3"
+  ],
+  "You completed Build and Regroup One with 29 out of 30 stars.": [
+    "audio/session3/total_29.mp3"
+  ],
+  "30 / 30 stars.": [
+    "audio/session1/total_30.mp3"
+  ],
+  "You completed Regrouping with 30 out of 30 stars.": [
+    "audio/session2/total_30.mp3"
+  ],
+  "You completed Build and Regroup One with 30 out of 30 stars.": [
+    "audio/session3/total_30.mp3"
+  ],
+  "Simulate: 0 / 15.": [
+    "audio/session1/simulate_total_0.mp3"
+  ],
+  "Play: 0 / 15.": [
+    "audio/session1/play_total_0.mp3"
+  ],
+  "Simulate: 0 out of 15.": [
+    "audio/session2/simulate_total_0.mp3"
+  ],
+  "Play: 0 out of 15.": [
+    "audio/session2/play_total_0.mp3"
+  ],
+  "Simulate: 1 / 15.": [
+    "audio/session1/simulate_total_1.mp3"
+  ],
+  "Play: 1 / 15.": [
+    "audio/session1/play_total_1.mp3"
+  ],
+  "Simulate: 1 out of 15.": [
+    "audio/session2/simulate_total_1.mp3"
+  ],
+  "Play: 1 out of 15.": [
+    "audio/session2/play_total_1.mp3"
+  ],
+  "Simulate: 2 / 15.": [
+    "audio/session1/simulate_total_2.mp3"
+  ],
+  "Play: 2 / 15.": [
+    "audio/session1/play_total_2.mp3"
+  ],
+  "Simulate: 2 out of 15.": [
+    "audio/session2/simulate_total_2.mp3"
+  ],
+  "Play: 2 out of 15.": [
+    "audio/session2/play_total_2.mp3"
+  ],
+  "Simulate: 3 / 15.": [
+    "audio/session1/simulate_total_3.mp3"
+  ],
+  "Play: 3 / 15.": [
+    "audio/session1/play_total_3.mp3"
+  ],
+  "Simulate: 3 out of 15.": [
+    "audio/session2/simulate_total_3.mp3"
+  ],
+  "Play: 3 out of 15.": [
+    "audio/session2/play_total_3.mp3"
+  ],
+  "Simulate: 4 / 15.": [
+    "audio/session1/simulate_total_4.mp3"
+  ],
+  "Play: 4 / 15.": [
+    "audio/session1/play_total_4.mp3"
+  ],
+  "Simulate: 4 out of 15.": [
+    "audio/session2/simulate_total_4.mp3"
+  ],
+  "Play: 4 out of 15.": [
+    "audio/session2/play_total_4.mp3"
+  ],
+  "Simulate: 5 / 15.": [
+    "audio/session1/simulate_total_5.mp3"
+  ],
+  "Play: 5 / 15.": [
+    "audio/session1/play_total_5.mp3"
+  ],
+  "Simulate: 5 out of 15.": [
+    "audio/session2/simulate_total_5.mp3"
+  ],
+  "Play: 5 out of 15.": [
+    "audio/session2/play_total_5.mp3"
+  ],
+  "Simulate: 6 / 15.": [
+    "audio/session1/simulate_total_6.mp3"
+  ],
+  "Play: 6 / 15.": [
+    "audio/session1/play_total_6.mp3"
+  ],
+  "Simulate: 6 out of 15.": [
+    "audio/session2/simulate_total_6.mp3"
+  ],
+  "Play: 6 out of 15.": [
+    "audio/session2/play_total_6.mp3"
+  ],
+  "Simulate: 7 / 15.": [
+    "audio/session1/simulate_total_7.mp3"
+  ],
+  "Play: 7 / 15.": [
+    "audio/session1/play_total_7.mp3"
+  ],
+  "Simulate: 7 out of 15.": [
+    "audio/session2/simulate_total_7.mp3"
+  ],
+  "Play: 7 out of 15.": [
+    "audio/session2/play_total_7.mp3"
+  ],
+  "Simulate: 8 / 15.": [
+    "audio/session1/simulate_total_8.mp3"
+  ],
+  "Play: 8 / 15.": [
+    "audio/session1/play_total_8.mp3"
+  ],
+  "Simulate: 8 out of 15.": [
+    "audio/session2/simulate_total_8.mp3"
+  ],
+  "Play: 8 out of 15.": [
+    "audio/session2/play_total_8.mp3"
+  ],
+  "Simulate: 9 / 15.": [
+    "audio/session1/simulate_total_9.mp3"
+  ],
+  "Play: 9 / 15.": [
+    "audio/session1/play_total_9.mp3"
+  ],
+  "Simulate: 9 out of 15.": [
+    "audio/session2/simulate_total_9.mp3"
+  ],
+  "Play: 9 out of 15.": [
+    "audio/session2/play_total_9.mp3"
+  ],
+  "Simulate: 10 / 15.": [
+    "audio/session1/simulate_total_10.mp3"
+  ],
+  "Play: 10 / 15.": [
+    "audio/session1/play_total_10.mp3"
+  ],
+  "Simulate: 10 out of 15.": [
+    "audio/session2/simulate_total_10.mp3"
+  ],
+  "Play: 10 out of 15.": [
+    "audio/session2/play_total_10.mp3"
+  ],
+  "Simulate: 11 / 15.": [
+    "audio/session1/simulate_total_11.mp3"
+  ],
+  "Play: 11 / 15.": [
+    "audio/session1/play_total_11.mp3"
+  ],
+  "Simulate: 11 out of 15.": [
+    "audio/session2/simulate_total_11.mp3"
+  ],
+  "Play: 11 out of 15.": [
+    "audio/session2/play_total_11.mp3"
+  ],
+  "Simulate: 12 / 15.": [
+    "audio/session1/simulate_total_12.mp3"
+  ],
+  "Play: 12 / 15.": [
+    "audio/session1/play_total_12.mp3"
+  ],
+  "Simulate: 12 out of 15.": [
+    "audio/session2/simulate_total_12.mp3"
+  ],
+  "Play: 12 out of 15.": [
+    "audio/session2/play_total_12.mp3"
+  ],
+  "Simulate: 13 / 15.": [
+    "audio/session1/simulate_total_13.mp3"
+  ],
+  "Play: 13 / 15.": [
+    "audio/session1/play_total_13.mp3"
+  ],
+  "Simulate: 13 out of 15.": [
+    "audio/session2/simulate_total_13.mp3"
+  ],
+  "Play: 13 out of 15.": [
+    "audio/session2/play_total_13.mp3"
+  ],
+  "Simulate: 14 / 15.": [
+    "audio/session1/simulate_total_14.mp3"
+  ],
+  "Play: 14 / 15.": [
+    "audio/session1/play_total_14.mp3"
+  ],
+  "Simulate: 14 out of 15.": [
+    "audio/session2/simulate_total_14.mp3"
+  ],
+  "Play: 14 out of 15.": [
+    "audio/session2/play_total_14.mp3"
+  ],
+  "Simulate: 15 / 15.": [
+    "audio/session1/simulate_total_15.mp3"
+  ],
+  "Play: 15 / 15.": [
+    "audio/session1/play_total_15.mp3"
+  ],
+  "Simulate: 15 out of 15.": [
+    "audio/session2/simulate_total_15.mp3"
+  ],
+  "Play: 15 out of 15.": [
+    "audio/session2/play_total_15.mp3"
+  ],
+  "You chose Easy: 57 minus 4.": [
+    "audio/session6/explore_easy_selection.mp3"
+  ],
+  "Tap Start Challenge when you are ready.": [
+    "audio/session6/explore_easy_selection_02.mp3"
+  ],
+  "You chose Easy: 57 minus 4. Tap Start Challenge when you are ready.": [
+    "audio/session6/explore_easy_selection.mp3",
+    "audio/session6/explore_easy_selection_02.mp3"
+  ],
+  "Let us try the Easy challenge: 57 minus 4.": [
+    "audio/session6/explore_easy_intro.mp3"
+  ],
+  "You have five tens and seven ones.": [
+    "audio/session6/explore_easy_intro_02.mp3"
+  ],
+  "Take away four ones, then count what remains.": [
+    "audio/session6/explore_easy_intro_03.mp3"
+  ],
+  "Let us try the Easy challenge: 57 minus 4. You have five tens and seven ones. Take away four ones, then count what remains.": [
+    "audio/session6/explore_easy_intro.mp3",
+    "audio/session6/explore_easy_intro_02.mp3",
+    "audio/session6/explore_easy_intro_03.mp3"
+  ],
+  "Keep the five tens.": [
+    "audio/session6/explore_easy_hint.mp3"
+  ],
+  "Take away four of the seven ones.": [
+    "audio/session6/explore_easy_hint_02.mp3"
+  ],
+  "Count the ones left.": [
+    "audio/session6/explore_easy_hint_03.mp3"
+  ],
+  "Keep the five tens. Take away four of the seven ones. Count the ones left.": [
+    "audio/session6/explore_easy_hint.mp3",
+    "audio/session6/explore_easy_hint_02.mp3",
+    "audio/session6/explore_easy_hint_03.mp3"
+  ],
+  "Look at the seven ones again.": [
+    "audio/session6/explore_easy_retry_02.mp3"
+  ],
+  "Take away four ones, then check your tens and ones.": [
+    "audio/session6/explore_easy_retry_03.mp3"
+  ],
+  "Good try! Look at the seven ones again. Take away four ones, then check your tens and ones.": [
+    "audio/session6/explore_easy_retry.mp3",
+    "audio/session6/explore_easy_retry_02.mp3",
+    "audio/session6/explore_easy_retry_03.mp3"
+  ],
+  "Great job!": [
+    "audio/session6/explore_easy_correct.mp3"
+  ],
+  "So, 57 minus 4 equals 53.": [
+    "audio/session6/explore_easy_correct_03.mp3"
+  ],
+  "Great job! Five tens and three ones make 53. So, 57 minus 4 equals 53.": [
+    "audio/session6/explore_easy_correct.mp3",
+    "audio/session6/explore_easy_correct_02.mp3",
+    "audio/session6/explore_easy_correct_03.mp3"
+  ],
+  "You chose Medium: 68 minus 32.": [
+    "audio/session6/explore_medium_selection.mp3"
+  ],
+  "You chose Medium: 68 minus 32. Tap Start Challenge when you are ready.": [
+    "audio/session6/explore_medium_selection.mp3",
+    "audio/session6/explore_easy_selection_02.mp3"
+  ],
+  "Let us try the Medium challenge: 68 minus 32.": [
+    "audio/session6/explore_medium_intro.mp3"
+  ],
+  "Line up the tens and ones.": [
+    "audio/session6/explore_medium_intro_02.mp3"
+  ],
+  "Take away two ones first, then take away three tens.": [
+    "audio/session6/explore_medium_intro_03.mp3"
+  ],
+  "Let us try the Medium challenge: 68 minus 32. Line up the tens and ones. Take away two ones first, then take away three tens.": [
+    "audio/session6/explore_medium_intro.mp3",
+    "audio/session6/explore_medium_intro_02.mp3",
+    "audio/session6/explore_medium_intro_03.mp3"
+  ],
+  "Eight ones are enough to take away two ones.": [
+    "audio/session6/explore_medium_hint.mp3"
+  ],
+  "Then subtract three tens from six tens.": [
+    "audio/session6/explore_medium_hint_03.mp3"
+  ],
+  "Eight ones are enough to take away two ones. No regrouping is needed. Then subtract three tens from six tens.": [
+    "audio/session6/explore_medium_hint.mp3",
+    "audio/session6/simulate_1_explanation.mp3",
+    "audio/session6/explore_medium_hint_03.mp3"
+  ],
+  "Check each place.": [
+    "audio/session6/explore_medium_retry_02.mp3"
+  ],
+  "Subtract two ones from eight ones, then subtract three tens from six tens.": [
+    "audio/session6/explore_medium_retry_03.mp3"
+  ],
+  "Good try! Check each place. Subtract two ones from eight ones, then subtract three tens from six tens.": [
+    "audio/session6/explore_easy_retry.mp3",
+    "audio/session6/explore_medium_retry_02.mp3",
+    "audio/session6/explore_medium_retry_03.mp3"
+  ],
+  "Three tens and six ones make 36.": [
+    "audio/session6/explore_medium_correct_02.mp3"
+  ],
+  "So, 68 minus 32 equals 36.": [
+    "audio/session6/explore_medium_correct_03.mp3"
+  ],
+  "Well done! Three tens and six ones make 36. So, 68 minus 32 equals 36.": [
+    "audio/session6/explore_medium_correct.mp3",
+    "audio/session6/explore_medium_correct_02.mp3",
+    "audio/session6/explore_medium_correct_03.mp3"
+  ],
+  "You chose Challenge: 42 minus 19.": [
+    "audio/session6/explore_challenge_selection.mp3"
+  ],
+  "You chose Challenge: 42 minus 19. Tap Start Challenge when you are ready.": [
+    "audio/session6/explore_challenge_selection.mp3",
+    "audio/session6/explore_easy_selection_02.mp3"
+  ],
+  "Let us try the Challenge: 42 minus 19.": [
+    "audio/session6/explore_challenge_intro.mp3"
+  ],
+  "Two ones are not enough to take away nine ones.": [
+    "audio/session6/explore_challenge_intro_02.mp3"
+  ],
+  "Exchange one ten for ten ones first.": [
+    "audio/session6/explore_challenge_intro_03.mp3"
+  ],
+  "Let us try the Challenge: 42 minus 19. Two ones are not enough to take away nine ones. Exchange one ten for ten ones first.": [
+    "audio/session6/explore_challenge_intro.mp3",
+    "audio/session6/explore_challenge_intro_02.mp3",
+    "audio/session6/explore_challenge_intro_03.mp3"
+  ],
+  "Now you have three tens and twelve ones.": [
+    "audio/session6/explore_challenge_hint_02.mp3"
+  ],
+  "Take away nine ones, then take away one ten.": [
+    "audio/session6/explore_challenge_hint_03.mp3"
+  ],
+  "Exchange one ten. Now you have three tens and twelve ones. Take away nine ones, then take away one ten.": [
+    "audio/session6/explore_challenge_hint.mp3",
+    "audio/session6/explore_challenge_hint_02.mp3",
+    "audio/session6/explore_challenge_hint_03.mp3"
+  ],
+  "Keep trying!": [
+    "audio/session6/explore_challenge_retry.mp3"
+  ],
+  "Check the exchange first.": [
+    "audio/session6/explore_challenge_retry_02.mp3"
+  ],
+  "Subtract nine ones from twelve ones, then subtract one ten from three tens.": [
+    "audio/session6/explore_challenge_retry_03.mp3"
+  ],
+  "Keep trying! Check the exchange first. Subtract nine ones from twelve ones, then subtract one ten from three tens.": [
+    "audio/session6/explore_challenge_retry.mp3",
+    "audio/session6/explore_challenge_retry_02.mp3",
+    "audio/session6/explore_challenge_retry_03.mp3"
+  ],
+  "Two tens and three ones make 23.": [
+    "audio/session6/explore_challenge_correct_02.mp3"
+  ],
+  "So, 42 minus 19 equals 23.": [
+    "audio/session6/explore_challenge_correct_03.mp3"
+  ],
+  "Wonderful work! Two tens and three ones make 23. So, 42 minus 19 equals 23.": [
+    "audio/session6/explore_challenge_correct.mp3",
+    "audio/session6/explore_challenge_correct_02.mp3",
+    "audio/session6/explore_challenge_correct_03.mp3"
+  ],
+  "You exchanged one ten for ten ones.": [
+    "audio/session6/explore_exchanged.mp3"
+  ],
+  "Now 42 has three tens and twelve ones.": [
+    "audio/session6/explore_exchanged_02.mp3"
+  ],
+  "Take away nine ones.": [
+    "audio/session6/explore_exchanged_03.mp3"
+  ],
+  "You exchanged one ten for ten ones. Now 42 has three tens and twelve ones. Take away nine ones.": [
+    "audio/session6/explore_exchanged.mp3",
+    "audio/session6/explore_exchanged_02.mp3",
+    "audio/session6/explore_exchanged_03.mp3"
+  ],
+  "You have taken away two ones.": [
+    "audio/session6/explore_medium_tens.mp3"
+  ],
+  "Now take away three tens.": [
+    "audio/session6/explore_medium_tens_02.mp3"
+  ],
+  "You have taken away two ones. Now take away three tens.": [
+    "audio/session6/explore_medium_tens.mp3",
+    "audio/session6/explore_medium_tens_02.mp3"
+  ],
+  "You have taken away nine ones.": [
+    "audio/session6/explore_challenge_tens.mp3"
+  ],
+  "Now take away one ten.": [
+    "audio/session6/explore_challenge_tens_02.mp3"
+  ],
+  "You have taken away nine ones. Now take away one ten.": [
+    "audio/session6/explore_challenge_tens.mp3",
+    "audio/session6/explore_challenge_tens_02.mp3"
+  ],
+  "Count the tens and ones left.": [
+    "audio/session6/explore_count.mp3"
+  ],
+  "Enter your answer, or tap Check Answer to check your blocks.": [
+    "audio/session6/explore_count_02.mp3"
+  ],
+  "Count the tens and ones left. Enter your answer, or tap Check Answer to check your blocks.": [
+    "audio/session6/explore_count.mp3",
+    "audio/session6/explore_count_02.mp3"
+  ],
+  "Enter one digit for tens and one digit for ones, or finish taking away the blocks first.": [
+    "audio/session6/explore_answer_needed.mp3"
+  ],
+  "Then subtract the tens.": [
+    "audio/session6/explore_ones_first_02.mp3"
+  ],
+  "Subtract the ones first. Then subtract the tens.": [
+    "audio/session6/explore_ones_first.mp3",
+    "audio/session6/explore_ones_first_02.mp3"
+  ],
+  "Exchange one ten first. Two ones are not enough to take away nine ones.": [
+    "audio/session6/explore_exchange_first.mp3",
+    "audio/session6/explore_challenge_intro_02.mp3"
+  ],
+  "You have taken away enough ones.": [
+    "audio/session6/explore_enough_ones.mp3"
+  ],
+  "Now check the tens.": [
+    "audio/session6/explore_enough_ones_02.mp3"
+  ],
+  "You have taken away enough ones. Now check the tens.": [
+    "audio/session6/explore_enough_ones.mp3",
+    "audio/session6/explore_enough_ones_02.mp3"
+  ],
+  "Keep the remaining tens.": [
+    "audio/session6/explore_keep_tens.mp3"
+  ],
+  "Count your answer.": [
+    "audio/session6/explore_keep_tens_02.mp3"
+  ],
+  "Keep the remaining tens. Count your answer.": [
+    "audio/session6/explore_keep_tens.mp3",
+    "audio/session6/explore_keep_tens_02.mp3"
+  ],
+  "Try an answer first.": [
+    "audio/session6/explore_try_first.mp3"
+  ],
+  "Then you can listen to the explanation.": [
+    "audio/session6/explore_try_first_02.mp3"
+  ],
+  "Try an answer first. Then you can listen to the explanation.": [
+    "audio/session6/explore_try_first.mp3",
+    "audio/session6/explore_try_first_02.mp3"
+  ],
+  "Complete 46 minus the missing number equals 21.": [
+    "audio/session7/practice2_missing_simulate.mp3"
+  ],
+  "What number goes in the box?": [
+    "audio/session7/practice2_missing_simulate_02.mp3"
+  ],
+  "Complete 46 minus the missing number equals 21. What number goes in the box?": [
+    "audio/session7/practice2_missing_simulate.mp3",
+    "audio/session7/practice2_missing_simulate_02.mp3"
+  ],
+  "44 minus the missing number equals 19.": [
+    "audio/session7/practice2_missing_play.mp3"
+  ],
+  "44 minus the missing number equals 19. What number goes in the box?": [
+    "audio/session7/practice2_missing_play.mp3",
+    "audio/session7/practice2_missing_simulate_02.mp3"
+  ],
+  "Choose one solution, then tap Check My Choice.": [
+    "audio/session7/practice2_select_first.mp3"
+  ],
+  "Good thinking!": [
+    "audio/session7/practice2_explore_correct.mp3"
+  ],
+  "The first solution contains an error.": [
+    "audio/session7/practice2_explore_correct_02.mp3"
+  ],
+  "Tap Show Correction to review the steps.": [
+    "audio/session7/practice2_explore_correct_03.mp3"
+  ],
+  "Good thinking! The first solution contains an error. Tap Show Correction to review the steps.": [
+    "audio/session7/practice2_explore_correct.mp3",
+    "audio/session7/practice2_explore_correct_02.mp3",
+    "audio/session7/practice2_explore_correct_03.mp3"
+  ],
+  "That solution is correct.": [
+    "audio/session7/practice2_explore_retry.mp3"
+  ],
+  "Look at the other cards, or tap Show Correction to review the error.": [
+    "audio/session7/practice2_explore_retry_02.mp3"
+  ],
+  "That solution is correct. Look at the other cards, or tap Show Correction to review the error.": [
+    "audio/session7/practice2_explore_retry.mp3",
+    "audio/session7/practice2_explore_retry_02.mp3"
+  ],
+  "Try the problem on your own first.": [
+    "audio/session7/practice2_play_locked.mp3"
+  ],
+  "You can review an explanation after answering.": [
+    "audio/session7/practice2_play_locked_02.mp3"
+  ],
+  "Try the problem on your own first. You can review an explanation after answering.": [
+    "audio/session7/practice2_play_locked.mp3",
+    "audio/session7/practice2_play_locked_02.mp3"
+  ],
+  "Enter two digits before you check your answer.": [
+    "audio/session7/practice2_input_needed.mp3"
+  ],
+  "Exchange one ten: 53 becomes 4 tens and 13 ones.": [
+    "audio/session8/guided_worked_1.mp3"
+  ],
+  "Thirteen minus 7 is 6.": [
+    "audio/session8/guided_worked_1_02.mp3"
+  ],
+  "Four tens minus 2 tens is 2 tens.": [
+    "audio/session8/guided_worked_1_03.mp3"
+  ],
+  "There are 26 books remaining.": [
+    "audio/session8/guided_worked_1_04.mp3"
+  ],
+  "Exchange one ten: 53 becomes 4 tens and 13 ones. Thirteen minus 7 is 6. Four tens minus 2 tens is 2 tens. There are 26 books remaining.": [
+    "audio/session8/guided_worked_1.mp3",
+    "audio/session8/guided_worked_1_02.mp3",
+    "audio/session8/guided_worked_1_03.mp3",
+    "audio/session8/guided_worked_1_04.mp3"
+  ],
+  "Exchange one ten: 56 becomes 4 tens and 16 ones.": [
+    "audio/session8/challenge_worked_1.mp3"
+  ],
+  "Sixteen minus 8 is 8.": [
+    "audio/session8/challenge_worked_1_02.mp3"
+  ],
+  "Four tens minus 1 ten is 3 tens.": [
+    "audio/session8/challenge_worked_1_03.mp3"
+  ],
+  "Ana has 38 stickers remaining.": [
+    "audio/session8/challenge_worked_1_04.mp3"
+  ],
+  "Exchange one ten: 56 becomes 4 tens and 16 ones. Sixteen minus 8 is 8. Four tens minus 1 ten is 3 tens. Ana has 38 stickers remaining.": [
+    "audio/session8/challenge_worked_1.mp3",
+    "audio/session8/challenge_worked_1_02.mp3",
+    "audio/session8/challenge_worked_1_03.mp3",
+    "audio/session8/challenge_worked_1_04.mp3"
+  ],
+  "Exchange one ten: 35 becomes 2 tens and 15 ones.": [
+    "audio/session8/guided_worked_2.mp3"
+  ],
+  "Fifteen minus 8 is 7.": [
+    "audio/session8/guided_worked_2_02.mp3"
+  ],
+  "Two tens remain, so Ben has 27 pesos left.": [
+    "audio/session8/guided_worked_2_03.mp3"
+  ],
+  "Exchange one ten: 35 becomes 2 tens and 15 ones. Fifteen minus 8 is 7. Two tens remain, so Ben has 27 pesos left.": [
+    "audio/session8/guided_worked_2.mp3",
+    "audio/session8/guided_worked_2_02.mp3",
+    "audio/session8/guided_worked_2_03.mp3"
+  ],
+  "Exchange one ten: 82 becomes 7 tens and 12 ones.": [
+    "audio/session8/challenge_worked_2.mp3"
+  ],
+  "Twelve minus 5 is 7.": [
+    "audio/session8/challenge_worked_2_02.mp3"
+  ],
+  "Seven tens minus 3 tens is 4 tens.": [
+    "audio/session8/challenge_worked_2_03.mp3"
+  ],
+  "There are 47 books remaining in the library.": [
+    "audio/session8/challenge_worked_2_04.mp3"
+  ],
+  "Exchange one ten: 82 becomes 7 tens and 12 ones. Twelve minus 5 is 7. Seven tens minus 3 tens is 4 tens. There are 47 books remaining in the library.": [
+    "audio/session8/challenge_worked_2.mp3",
+    "audio/session8/challenge_worked_2_02.mp3",
+    "audio/session8/challenge_worked_2_03.mp3",
+    "audio/session8/challenge_worked_2_04.mp3"
+  ],
+  "Exchange one ten: 62 becomes 5 tens and 12 ones.": [
+    "audio/session8/guided_worked_3.mp3"
+  ],
+  "Twelve minus 8 is 4.": [
+    "audio/session8/guided_worked_3_02.mp3"
+  ],
+  "Five tens minus 2 tens is 3 tens.": [
+    "audio/session8/guided_worked_3_03.mp3"
+  ],
+  "There are 34 sheets remaining.": [
+    "audio/session8/guided_worked_3_04.mp3"
+  ],
+  "Exchange one ten: 62 becomes 5 tens and 12 ones. Twelve minus 8 is 4. Five tens minus 2 tens is 3 tens. There are 34 sheets remaining.": [
+    "audio/session8/guided_worked_3.mp3",
+    "audio/session8/guided_worked_3_02.mp3",
+    "audio/session8/guided_worked_3_03.mp3",
+    "audio/session8/guided_worked_3_04.mp3"
+  ],
+  "Exchange one ten: 43 becomes 3 tens and 13 ones.": [
+    "audio/session8/challenge_worked_3.mp3"
+  ],
+  "Three tens remain, so Carlo has 36 pesos left.": [
+    "audio/session8/challenge_worked_3_03.mp3"
+  ],
+  "Exchange one ten: 43 becomes 3 tens and 13 ones. Thirteen minus 7 is 6. Three tens remain, so Carlo has 36 pesos left.": [
+    "audio/session8/challenge_worked_3.mp3",
+    "audio/session8/guided_worked_1_02.mp3",
+    "audio/session8/challenge_worked_3_03.mp3"
+  ],
+  "Subtract the ones: 8 minus 5 is 3.": [
+    "audio/session8/guided_worked_4.mp3"
+  ],
+  "Subtract the tens: 4 minus 1 is 3.": [
+    "audio/session8/guided_worked_4_02.mp3"
+  ],
+  "There are 33 stickers remaining.": [
+    "audio/session8/guided_worked_4_03.mp3"
+  ],
+  "Subtract the ones: 8 minus 5 is 3. Subtract the tens: 4 minus 1 is 3. There are 33 stickers remaining.": [
+    "audio/session8/guided_worked_4.mp3",
+    "audio/session8/guided_worked_4_02.mp3",
+    "audio/session8/guided_worked_4_03.mp3"
+  ],
+  "Exchange one ten: 91 becomes 8 tens and 11 ones.": [
+    "audio/session8/challenge_worked_4.mp3"
+  ],
+  "Eleven minus 6 is 5.": [
+    "audio/session8/challenge_worked_4_02.mp3"
+  ],
+  "Eight tens minus 4 tens is 4 tens.": [
+    "audio/session8/challenge_worked_4_03.mp3"
+  ],
+  "The farmer has 45 mangoes remaining.": [
+    "audio/session8/challenge_worked_4_04.mp3"
+  ],
+  "Exchange one ten: 91 becomes 8 tens and 11 ones. Eleven minus 6 is 5. Eight tens minus 4 tens is 4 tens. The farmer has 45 mangoes remaining.": [
+    "audio/session8/challenge_worked_4.mp3",
+    "audio/session8/challenge_worked_4_02.mp3",
+    "audio/session8/challenge_worked_4_03.mp3",
+    "audio/session8/challenge_worked_4_04.mp3"
+  ],
+  "Exchange one ten: 74 becomes 6 tens and 14 ones.": [
+    "audio/session8/guided_worked_5.mp3"
+  ],
+  "Fourteen minus 6 is 8.": [
+    "audio/session8/guided_worked_5_02.mp3"
+  ],
+  "Six tens minus 3 tens is 3 tens.": [
+    "audio/session8/guided_worked_5_03.mp3"
+  ],
+  "There are 38 mangoes remaining.": [
+    "audio/session8/guided_worked_5_04.mp3"
+  ],
+  "Exchange one ten: 74 becomes 6 tens and 14 ones. Fourteen minus 6 is 8. Six tens minus 3 tens is 3 tens. There are 38 mangoes remaining.": [
+    "audio/session8/guided_worked_5.mp3",
+    "audio/session8/guided_worked_5_02.mp3",
+    "audio/session8/guided_worked_5_03.mp3",
+    "audio/session8/guided_worked_5_04.mp3"
+  ],
+  "Exchange one ten: 65 becomes 5 tens and 15 ones.": [
+    "audio/session8/challenge_worked_5.mp3"
+  ],
+  "Fifteen minus 7 is 8.": [
+    "audio/session8/challenge_worked_5_02.mp3"
+  ],
+  "The teacher has 38 pencils remaining.": [
+    "audio/session8/challenge_worked_5_04.mp3"
+  ],
+  "Exchange one ten: 65 becomes 5 tens and 15 ones. Fifteen minus 7 is 8. Five tens minus 2 tens is 3 tens. The teacher has 38 pencils remaining.": [
+    "audio/session8/challenge_worked_5.mp3",
+    "audio/session8/challenge_worked_5_02.mp3",
+    "audio/session8/guided_worked_3_03.mp3",
+    "audio/session8/challenge_worked_5_04.mp3"
+  ]
+}

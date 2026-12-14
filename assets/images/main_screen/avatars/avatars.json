@@ -1,0 +1,146 @@
+﻿[
+    {
+        "name":  "Liam",
+        "file":  "liam.png",
+        "description":  "Boy with green cap",
+        "sheet":  1,
+        "crop":  [
+                     31,
+                     28,
+                     564,
+                     572
+                 ]
+    },
+    {
+        "name":  "Mia",
+        "file":  "mia.png",
+        "description":  "Girl with pink bow",
+        "sheet":  1,
+        "crop":  [
+                     644,
+                     28,
+                     572,
+                     575
+                 ]
+    },
+    {
+        "name":  "Noah",
+        "file":  "noah.png",
+        "description":  "Boy with blue glasses",
+        "sheet":  1,
+        "crop":  [
+                     31,
+                     645,
+                     566,
+                     578
+                 ]
+    },
+    {
+        "name":  "Luna",
+        "file":  "luna.png",
+        "description":  "Girl with yellow butterfly clips",
+        "sheet":  1,
+        "crop":  [
+                     643,
+                     645,
+                     565,
+                     577
+                 ]
+    },
+    {
+        "name":  "Leo",
+        "file":  "leo.png",
+        "description":  "Boy with red headband",
+        "sheet":  2,
+        "crop":  [
+                     38,
+                     26,
+                     548,
+                     559
+                 ]
+    },
+    {
+        "name":  "Ava",
+        "file":  "ava.png",
+        "description":  "Girl with purple star clip",
+        "sheet":  2,
+        "crop":  [
+                     663,
+                     26,
+                     550,
+                     559
+                 ]
+    },
+    {
+        "name":  "Ethan",
+        "file":  "ethan.png",
+        "description":  "Boy with orange headphones",
+        "sheet":  2,
+        "crop":  [
+                     38,
+                     654,
+                     548,
+                     559
+                 ]
+    },
+    {
+        "name":  "Zoe",
+        "file":  "zoe.png",
+        "description":  "Girl with two curly buns",
+        "sheet":  2,
+        "crop":  [
+                     661,
+                     654,
+                     552,
+                     560
+                 ]
+    },
+    {
+        "name":  "Lucas",
+        "file":  "lucas.png",
+        "description":  "Boy with blue scarf",
+        "sheet":  3,
+        "crop":  [
+                     30,
+                     31,
+                     564,
+                     568
+                 ]
+    },
+    {
+        "name":  "Chloe",
+        "file":  "chloe.png",
+        "description":  "Girl with orange glasses",
+        "sheet":  3,
+        "crop":  [
+                     650,
+                     33,
+                     569,
+                     567
+                 ]
+    },
+    {
+        "name":  "Oliver",
+        "file":  "oliver.png",
+        "description":  "Boy with explorer hat",
+        "sheet":  3,
+        "crop":  [
+                     28,
+                     648,
+                     565,
+                     573
+                 ]
+    },
+    {
+        "name":  "Sofia",
+        "file":  "sofia.png",
+        "description":  "Girl with teal bow",
+        "sheet":  3,
+        "crop":  [
+                     648,
+                     647,
+                     566,
+                     574
+                 ]
+    }
+]

@@ -1,0 +1,3317 @@
+[
+  {
+    "session": "session1",
+    "name": "learn_1",
+    "text": "Hello, Math Explorer! Before we learn subtraction, let us discover how numbers are made."
+  },
+  {
+    "session": "session1",
+    "name": "learn_2",
+    "text": "A digit is a symbol we use to write a number. For example, 4 and 7 are digits in the number 47."
+  },
+  {
+    "session": "session1",
+    "name": "learn_3",
+    "text": "Ones tell us how many individual units we have. Tens tell us how many groups of ten we have. When we group ten ones together, we get one ten."
+  },
+  {
+    "session": "session1",
+    "name": "learn_4",
+    "text": "In a two-digit number, the digit on the left represents tens, and the digit on the right represents ones. Let us look at 47!"
+  },
+  {
+    "session": "session1",
+    "name": "learn_5",
+    "text": "The digit 4 is in the tens place, so its value is 40. The digit 7 is in the ones place, so its value is 7. Therefore, 47 means 4 tens and 7 ones. Forty plus seven equals 47."
+  },
+  {
+    "session": "session1",
+    "name": "explore_1",
+    "text": "Let us build the number 63. A tens rod represents 10, and a small cube represents 1. Drag six tens rods into the Tens column and three ones cubes into the Ones column. Six tens are 60, and three ones are 3. Together, 60 plus 3 equals 63. Now try building 25 and 81."
+  },
+  {
+    "session": "session1",
+    "name": "simulate_instruction",
+    "text": "Let us practise together. Think about the place of each digit before you answer. You can take your time."
+  },
+  {
+    "session": "session1",
+    "name": "play_instruction",
+    "text": "It is time for the Build It Right challenge! Answer each question by choosing the correct answer or building the number. Check your tens and ones carefully."
+  },
+  {
+    "session": "session1",
+    "name": "simulate_1",
+    "text": "In 47, how many tens are there?"
+  },
+  {
+    "session": "session1",
+    "name": "simulate_1_explanation",
+    "text": "4 tens. Count the tens and ones carefully."
+  },
+  {
+    "session": "session1",
+    "name": "simulate_2",
+    "text": "In 47, how many ones are there?"
+  },
+  {
+    "session": "session1",
+    "name": "simulate_2_explanation",
+    "text": "7 ones. Count the tens and ones carefully."
+  },
+  {
+    "session": "session1",
+    "name": "simulate_3",
+    "text": "What is the value of 6 in 63?"
+  },
+  {
+    "session": "session1",
+    "name": "simulate_3_explanation",
+    "text": "A digit in the tens place is worth ten times the digit; a digit in the ones place is worth the digit itself. Here the value is 60."
+  },
+  {
+    "session": "session1",
+    "name": "simulate_4",
+    "text": "What is the value of 3 in 63?"
+  },
+  {
+    "session": "session1",
+    "name": "simulate_4_explanation",
+    "text": "A digit in the tens place is worth ten times the digit; a digit in the ones place is worth the digit itself. Here the value is 3."
+  },
+  {
+    "session": "session1",
+    "name": "simulate_5",
+    "text": "What number is made by 5 tens and 2 ones?"
+  },
+  {
+    "session": "session1",
+    "name": "simulate_5_explanation",
+    "text": "52. Count the tens and ones carefully."
+  },
+  {
+    "session": "session1",
+    "name": "play_1",
+    "text": "Represent 34 using tens and ones."
+  },
+  {
+    "session": "session1",
+    "name": "play_1_explanation",
+    "text": "The left digit counts tens; the right digit counts ones. The correct representation is 3 tens and 4 ones."
+  },
+  {
+    "session": "session1",
+    "name": "play_2",
+    "text": "How many tens are in 58?"
+  },
+  {
+    "session": "session1",
+    "name": "play_2_explanation",
+    "text": "5 tens. Count the tens and ones carefully."
+  },
+  {
+    "session": "session1",
+    "name": "play_3",
+    "text": "What number is made by 7 tens and 4 ones?"
+  },
+  {
+    "session": "session1",
+    "name": "play_3_explanation",
+    "text": "74. Count the tens and ones carefully."
+  },
+  {
+    "session": "session1",
+    "name": "play_4",
+    "text": "What is the value of 6 in 69?"
+  },
+  {
+    "session": "session1",
+    "name": "play_4_explanation",
+    "text": "A digit in the tens place is worth ten times the digit; a digit in the ones place is worth the digit itself. Here the value is 60."
+  },
+  {
+    "session": "session1",
+    "name": "play_5",
+    "text": "Which representation shows 82 correctly?"
+  },
+  {
+    "session": "session1",
+    "name": "play_5_explanation",
+    "text": "The left digit counts tens; the right digit counts ones. The correct representation is 8 tens and 2 ones."
+  },
+  {
+    "session": "session1",
+    "name": "completion",
+    "text": "Well done, Math Explorer! You completed Place Value. Keep practicing and checking your answers."
+  },
+  {
+    "session": "session2",
+    "name": "learn_1",
+    "text": "Sometimes, we do not have enough ones to subtract the number we need. We can exchange one ten for ten ones. This is called regrouping."
+  },
+  {
+    "session": "session2",
+    "name": "learn_2",
+    "text": "One ten is equal to ten ones. Regrouping changes how the number is shown, but it does not change its total value."
+  },
+  {
+    "session": "session2",
+    "name": "learn_3",
+    "text": "Let us solve 32 minus 7. The number 32 has 3 tens and 2 ones. We cannot take away 7 ones from only 2 ones."
+  },
+  {
+    "session": "session2",
+    "name": "learn_4",
+    "text": "Exchange one ten for ten ones. Now 32 is shown as 2 tens and 12 ones. The total is still 32."
+  },
+  {
+    "session": "session2",
+    "name": "learn_5",
+    "text": "Subtract the ones: 12 minus 7 equals 5. Two tens remain, so the answer is 25. Therefore, 32 minus 7 equals 25."
+  },
+  {
+    "session": "session2",
+    "name": "explore_1",
+    "text": "Look at 42. It has 4 tens and 2 ones. Tap one tens rod to exchange it for ten ones. Now you have 3 tens and 12 ones. Take away 7 ones. Count what remains: 3 tens and 5 ones, which makes 35."
+  },
+  {
+    "session": "session2",
+    "name": "simulate_instruction",
+    "text": "Let us check what you know about regrouping. Listen to each question and think about what happens when one ten is exchanged."
+  },
+  {
+    "session": "session2",
+    "name": "play_instruction",
+    "text": "Look at the ones digits. Decide whether you need to regroup. Choose “Regroup” or “No regrouping” for each subtraction problem."
+  },
+  {
+    "session": "session2",
+    "name": "simulate_1",
+    "text": "How many ones are in one ten?"
+  },
+  {
+    "session": "session2",
+    "name": "simulate_1_explanation",
+    "text": "One ten is equal to 10 ones."
+  },
+  {
+    "session": "session2",
+    "name": "simulate_2",
+    "text": "In 42, how many tens and ones are there before regrouping?"
+  },
+  {
+    "session": "session2",
+    "name": "simulate_2_explanation",
+    "text": "The left digit counts tens; the right digit counts ones. The correct representation is 4 tens and 2 ones."
+  },
+  {
+    "session": "session2",
+    "name": "simulate_3",
+    "text": "After exchanging one ten, how many tens remain?"
+  },
+  {
+    "session": "session2",
+    "name": "simulate_3_explanation",
+    "text": "One ten was exchanged, so 4 tens became 3 tens."
+  },
+  {
+    "session": "session2",
+    "name": "simulate_4",
+    "text": "After exchanging one ten, how many ones do we have?"
+  },
+  {
+    "session": "session2",
+    "name": "simulate_4_explanation",
+    "text": "The 2 ones and 10 exchanged ones make 12 ones."
+  },
+  {
+    "session": "session2",
+    "name": "simulate_5",
+    "text": "What is 42 − 7?"
+  },
+  {
+    "session": "session2",
+    "name": "simulate_5_explanation",
+    "text": "Exchange 1 ten: 42 becomes 3 tens and 12 ones. 12 − 7 = 5 ones; 3 − 0 = 3 tens. 42 − 7 = 35."
+  },
+  {
+    "session": "session2",
+    "name": "play_1",
+    "text": "Does 35 − 4 need regrouping?"
+  },
+  {
+    "session": "session2",
+    "name": "play_1_explanation",
+    "text": "No regrouping is needed. 5 − 4 = 1 one; 3 − 0 = 3 tens. 35 − 4 = 31."
+  },
+  {
+    "session": "session2",
+    "name": "play_2",
+    "text": "Does 42 − 7 need regrouping?"
+  },
+  {
+    "session": "session2",
+    "name": "play_2_explanation",
+    "text": "Exchange 1 ten: 42 becomes 3 tens and 12 ones. 12 − 7 = 5 ones; 3 − 0 = 3 tens. 42 − 7 = 35."
+  },
+  {
+    "session": "session2",
+    "name": "play_3",
+    "text": "Does 56 − 3 need regrouping?"
+  },
+  {
+    "session": "session2",
+    "name": "play_3_explanation",
+    "text": "No regrouping is needed. 6 − 3 = 3 ones; 5 − 0 = 5 tens. 56 − 3 = 53."
+  },
+  {
+    "session": "session2",
+    "name": "play_4",
+    "text": "Does 61 − 8 need regrouping?"
+  },
+  {
+    "session": "session2",
+    "name": "play_4_explanation",
+    "text": "Exchange 1 ten: 61 becomes 5 tens and 11 ones. 11 − 8 = 3 ones; 5 − 0 = 5 tens. 61 − 8 = 53."
+  },
+  {
+    "session": "session2",
+    "name": "play_5",
+    "text": "Does 74 − 2 need regrouping?"
+  },
+  {
+    "session": "session2",
+    "name": "play_5_explanation",
+    "text": "No regrouping is needed. 4 − 2 = 2 ones; 7 − 0 = 7 tens. 74 − 2 = 72."
+  },
+  {
+    "session": "session2",
+    "name": "completion",
+    "text": "Well done, Math Explorer! You completed Regrouping. Keep practicing and checking your answers."
+  },
+  {
+    "session": "session3",
+    "name": "learn_1",
+    "text": "When subtracting a one-digit number from a two-digit number, begin with the ones place. If there are not enough ones, exchange one ten for ten ones. Then subtract the ones and count the remaining tens."
+  },
+  {
+    "session": "session3",
+    "name": "learn_2",
+    "text": "Let us solve 42 minus 7. The number 42 has 4 tens and 2 ones. Two ones are not enough to take away seven ones, so we exchange one ten."
+  },
+  {
+    "session": "session3",
+    "name": "learn_3",
+    "text": "Now 42 is represented by 3 tens and 12 ones. Twelve minus 7 equals 5. Three tens remain, so 42 minus 7 equals 35."
+  },
+  {
+    "session": "session3",
+    "name": "learn_4",
+    "text": "Now consider 53 minus 6. Exchange one ten to show 53 as 4 tens and 13 ones. Thirteen minus 6 equals 7. Four tens remain, so 53 minus 6 equals 47."
+  },
+  {
+    "session": "session3",
+    "name": "explore_1",
+    "text": "Let us solve 61 minus 8 using blocks. Build 61 with six tens and one one. Exchange one ten for ten ones. Now there are five tens and eleven ones. Take away eight ones. Three ones remain with five tens, so the answer is 53."
+  },
+  {
+    "session": "session3",
+    "name": "simulate_instruction",
+    "text": "Let us practise. Remember to exchange one ten whenever the ones you have are not enough to subtract the ones you need."
+  },
+  {
+    "session": "session3",
+    "name": "play_instruction",
+    "text": "You are ready for the one-digit subtraction challenge! Solve each problem. Remember to regroup when necessary."
+  },
+  {
+    "session": "session3",
+    "name": "simulate_1",
+    "text": "What is 42 − 7?"
+  },
+  {
+    "session": "session3",
+    "name": "simulate_1_explanation",
+    "text": "Exchange 1 ten: 42 becomes 3 tens and 12 ones. 12 − 7 = 5 ones; 3 − 0 = 3 tens. 42 − 7 = 35."
+  },
+  {
+    "session": "session3",
+    "name": "simulate_2",
+    "text": "What do we exchange when 2 ones are not enough to subtract 7?"
+  },
+  {
+    "session": "session3",
+    "name": "simulate_2_explanation",
+    "text": "Exchange one ten for ten ones. The total value stays the same."
+  },
+  {
+    "session": "session3",
+    "name": "simulate_3",
+    "text": "After regrouping 53, how many ones do we have?"
+  },
+  {
+    "session": "session3",
+    "name": "simulate_3_explanation",
+    "text": "The 3 ones and the 10 exchanged ones make 13 ones. The total is still 53."
+  },
+  {
+    "session": "session3",
+    "name": "simulate_4",
+    "text": "What is 53 − 6?"
+  },
+  {
+    "session": "session3",
+    "name": "simulate_4_explanation",
+    "text": "Exchange 1 ten: 53 becomes 4 tens and 13 ones. 13 − 6 = 7 ones; 4 − 0 = 4 tens. 53 − 6 = 47."
+  },
+  {
+    "session": "session3",
+    "name": "simulate_5",
+    "text": "What is 61 − 8?"
+  },
+  {
+    "session": "session3",
+    "name": "simulate_5_explanation",
+    "text": "Exchange 1 ten: 61 becomes 5 tens and 11 ones. 11 − 8 = 3 ones; 5 − 0 = 5 tens. 61 − 8 = 53."
+  },
+  {
+    "session": "session3",
+    "name": "play_1",
+    "text": "32 − 5"
+  },
+  {
+    "session": "session3",
+    "name": "play_1_explanation",
+    "text": "Exchange 1 ten: 32 becomes 2 tens and 12 ones. 12 − 5 = 7 ones; 2 − 0 = 2 tens. 32 − 5 = 27."
+  },
+  {
+    "session": "session3",
+    "name": "play_2",
+    "text": "41 − 6"
+  },
+  {
+    "session": "session3",
+    "name": "play_2_explanation",
+    "text": "Exchange 1 ten: 41 becomes 3 tens and 11 ones. 11 − 6 = 5 ones; 3 − 0 = 3 tens. 41 − 6 = 35."
+  },
+  {
+    "session": "session3",
+    "name": "play_3",
+    "text": "54 − 8"
+  },
+  {
+    "session": "session3",
+    "name": "play_3_explanation",
+    "text": "Exchange 1 ten: 54 becomes 4 tens and 14 ones. 14 − 8 = 6 ones; 4 − 0 = 4 tens. 54 − 8 = 46."
+  },
+  {
+    "session": "session3",
+    "name": "play_4",
+    "text": "63 − 7"
+  },
+  {
+    "session": "session3",
+    "name": "play_4_explanation",
+    "text": "Exchange 1 ten: 63 becomes 5 tens and 13 ones. 13 − 7 = 6 ones; 5 − 0 = 5 tens. 63 − 7 = 56."
+  },
+  {
+    "session": "session3",
+    "name": "play_5",
+    "text": "72 − 9"
+  },
+  {
+    "session": "session3",
+    "name": "play_5_explanation",
+    "text": "Exchange 1 ten: 72 becomes 6 tens and 12 ones. 12 − 9 = 3 ones; 6 − 0 = 6 tens. 72 − 9 = 63."
+  },
+  {
+    "session": "session3",
+    "name": "completion",
+    "text": "Well done, Math Explorer! You completed Build & Regroup I. Keep practicing and checking your answers."
+  },
+  {
+    "session": "session4",
+    "name": "authored_learn_1",
+    "text": "When subtracting two-digit numbers, line up the tens and ones. Tens must be under tens, and ones must be under ones. Subtract the ones first."
+  },
+  {
+    "session": "session4",
+    "name": "authored_learn_2",
+    "text": "Let us solve 52 minus 27. Two ones cannot subtract seven ones, so we exchange one ten. The number 52 becomes 4 tens and 12 ones."
+  },
+  {
+    "session": "session4",
+    "name": "authored_learn_3",
+    "text": "Now subtract the ones: 12 minus 7 equals 5. Then subtract the tens: 4 tens minus 2 tens equals 2 tens. The answer is 25."
+  },
+  {
+    "session": "session4",
+    "name": "authored_learn_4",
+    "text": "Try another example: 64 minus 28. Exchange one ten, so 64 becomes 5 tens and 14 ones. Fourteen minus 8 equals 6, and 5 tens minus 2 tens equals 3 tens. The answer is 36."
+  },
+  {
+    "session": "session4",
+    "name": "authored_explore_1",
+    "text": "Build 43 using four tens rods and three ones cubes. Now build 18 in a different colour. Do we have enough ones to subtract eight ones? No. Exchange one ten from 43 to make 3 tens and 13 ones. Remove eight ones and one ten. Two tens and five ones remain, so 43 minus 18 equals 25."
+  },
+  {
+    "session": "session4",
+    "name": "authored_simulate_instruction",
+    "text": "Let us practise two-digit subtraction. Keep the place values aligned and remember to regroup if the top ones digit is smaller than the bottom ones digit."
+  },
+  {
+    "session": "session4",
+    "name": "authored_play_instruction",
+    "text": "Solve each problem by aligning the tens and ones. Check whether regrouping is necessary before subtracting."
+  },
+  {
+    "session": "session4",
+    "name": "authored_simulate_1",
+    "text": "What is 52 − 27?"
+  },
+  {
+    "session": "session4",
+    "name": "authored_simulate_1_explanation",
+    "text": "Exchange 1 ten: 52 becomes 4 tens and 12 ones. 12 − 7 = 5 ones; 4 − 2 = 2 tens. 52 − 27 = 25."
+  },
+  {
+    "session": "session4",
+    "name": "authored_simulate_2",
+    "text": "In 64 − 28, how many ones do we have after regrouping?"
+  },
+  {
+    "session": "session4",
+    "name": "authored_simulate_2_explanation",
+    "text": "Exchange 1 ten: 64 becomes 5 tens and 14 ones. 14 − 8 = 6 ones; 5 − 2 = 3 tens. 64 − 28 = 36."
+  },
+  {
+    "session": "session4",
+    "name": "authored_simulate_3",
+    "text": "What is 64 − 28?"
+  },
+  {
+    "session": "session4",
+    "name": "authored_simulate_3_explanation",
+    "text": "Exchange 1 ten: 64 becomes 5 tens and 14 ones. 14 − 8 = 6 ones; 5 − 2 = 3 tens. 64 − 28 = 36."
+  },
+  {
+    "session": "session4",
+    "name": "authored_simulate_4",
+    "text": "In 43 − 18, how many tens remain immediately after exchanging one ten?"
+  },
+  {
+    "session": "session4",
+    "name": "authored_simulate_4_explanation",
+    "text": "Exchange 1 ten: 43 becomes 3 tens and 13 ones. 13 − 8 = 5 ones; 3 − 1 = 2 tens. 43 − 18 = 25."
+  },
+  {
+    "session": "session4",
+    "name": "authored_simulate_5",
+    "text": "What is 43 − 18?"
+  },
+  {
+    "session": "session4",
+    "name": "authored_simulate_5_explanation",
+    "text": "Exchange 1 ten: 43 becomes 3 tens and 13 ones. 13 − 8 = 5 ones; 3 − 1 = 2 tens. 43 − 18 = 25."
+  },
+  {
+    "session": "session4",
+    "name": "authored_play_1",
+    "text": "42 − 17"
+  },
+  {
+    "session": "session4",
+    "name": "authored_play_1_explanation",
+    "text": "Exchange 1 ten: 42 becomes 3 tens and 12 ones. 12 − 7 = 5 ones; 3 − 1 = 2 tens. 42 − 17 = 25."
+  },
+  {
+    "session": "session4",
+    "name": "authored_play_2",
+    "text": "53 − 26"
+  },
+  {
+    "session": "session4",
+    "name": "authored_play_2_explanation",
+    "text": "Exchange 1 ten: 53 becomes 4 tens and 13 ones. 13 − 6 = 7 ones; 4 − 2 = 2 tens. 53 − 26 = 27."
+  },
+  {
+    "session": "session4",
+    "name": "authored_play_3",
+    "text": "61 − 34"
+  },
+  {
+    "session": "session4",
+    "name": "authored_play_3_explanation",
+    "text": "Exchange 1 ten: 61 becomes 5 tens and 11 ones. 11 − 4 = 7 ones; 5 − 3 = 2 tens. 61 − 34 = 27."
+  },
+  {
+    "session": "session4",
+    "name": "authored_play_4",
+    "text": "72 − 45"
+  },
+  {
+    "session": "session4",
+    "name": "authored_play_4_explanation",
+    "text": "Exchange 1 ten: 72 becomes 6 tens and 12 ones. 12 − 5 = 7 ones; 6 − 4 = 2 tens. 72 − 45 = 27."
+  },
+  {
+    "session": "session4",
+    "name": "authored_play_5",
+    "text": "84 − 37"
+  },
+  {
+    "session": "session4",
+    "name": "authored_play_5_explanation",
+    "text": "Exchange 1 ten: 84 becomes 7 tens and 14 ones. 14 − 7 = 7 ones; 7 − 3 = 4 tens. 84 − 37 = 47."
+  },
+  {
+    "session": "session4",
+    "name": "authored_completion",
+    "text": "Well done, Math Explorer! You completed Build & Regroup II. Keep practicing and checking your answers."
+  },
+  {
+    "session": "session5",
+    "name": "learn_1",
+    "text": "Before subtracting, look at the ones digits. If the top ones digit is equal to or greater than the bottom ones digit, you can subtract without regrouping. If the top ones digit is smaller, exchange one ten for ten ones."
+  },
+  {
+    "session": "session5",
+    "name": "learn_2",
+    "text": "Let us solve 46 minus 23. Six ones minus three ones equals three ones. Four tens minus two tens equals two tens. The answer is 23. We did not need to regroup."
+  },
+  {
+    "session": "session5",
+    "name": "learn_3",
+    "text": "Now solve 46 minus 28. Six ones are not enough to subtract eight ones, so exchange one ten. We now have 3 tens and 16 ones. Sixteen minus 8 equals 8, and 3 tens minus 2 tens equals 1 ten. The answer is 18."
+  },
+  {
+    "session": "session5",
+    "name": "learn_4",
+    "text": "Remember: look at the ones digits, decide whether regrouping is needed, subtract the ones, subtract the tens if needed, and check your answer."
+  },
+  {
+    "session": "session5",
+    "name": "explore_1",
+    "text": "Look at these two problems: 64 minus 22 and 64 minus 28. In the first problem, four ones minus two ones is possible, so no regrouping is needed. In the second, four ones are not enough to subtract eight ones, so we regroup. Choose the correct method for each card."
+  },
+  {
+    "session": "session5",
+    "name": "simulate_instruction",
+    "text": "Let us practise choosing a strategy and solving the problem. Listen carefully and look at the ones digits."
+  },
+  {
+    "session": "session5",
+    "name": "play_instruction",
+    "text": "You have eight quick subtraction challenges. Work carefully and choose or enter the correct answer. You can take your time."
+  },
+  {
+    "session": "session5",
+    "name": "simulate_1",
+    "text": "Does 48 − 6 require regrouping?"
+  },
+  {
+    "session": "session5",
+    "name": "simulate_1_explanation",
+    "text": "No regrouping is needed. 8 − 6 = 2 ones; 4 − 0 = 4 tens. 48 − 6 = 42."
+  },
+  {
+    "session": "session5",
+    "name": "simulate_2",
+    "text": "Does 67 − 25 require regrouping?"
+  },
+  {
+    "session": "session5",
+    "name": "simulate_2_explanation",
+    "text": "No regrouping is needed. 7 − 5 = 2 ones; 6 − 2 = 4 tens. 67 − 25 = 42."
+  },
+  {
+    "session": "session5",
+    "name": "simulate_3",
+    "text": "What is 53 − 28?"
+  },
+  {
+    "session": "session5",
+    "name": "simulate_3_explanation",
+    "text": "Exchange 1 ten: 53 becomes 4 tens and 13 ones. 13 − 8 = 5 ones; 4 − 2 = 2 tens. 53 − 28 = 25."
+  },
+  {
+    "session": "session5",
+    "name": "simulate_4",
+    "text": "What is 76 − 42?"
+  },
+  {
+    "session": "session5",
+    "name": "simulate_4_explanation",
+    "text": "No regrouping is needed. 6 − 2 = 4 ones; 7 − 4 = 3 tens. 76 − 42 = 34."
+  },
+  {
+    "session": "session5",
+    "name": "simulate_5",
+    "text": "What is 82 − 37?"
+  },
+  {
+    "session": "session5",
+    "name": "simulate_5_explanation",
+    "text": "Exchange 1 ten: 82 becomes 7 tens and 12 ones. 12 − 7 = 5 ones; 7 − 3 = 4 tens. 82 − 37 = 45."
+  },
+  {
+    "session": "session5",
+    "name": "simulate_6",
+    "text": "What is 35 − 9?"
+  },
+  {
+    "session": "session5",
+    "name": "simulate_6_explanation",
+    "text": "Exchange 1 ten: 35 becomes 2 tens and 15 ones. 15 − 9 = 6 ones; 2 − 0 = 2 tens. 35 − 9 = 26."
+  },
+  {
+    "session": "session5",
+    "name": "play_1",
+    "text": "48 − 6"
+  },
+  {
+    "session": "session5",
+    "name": "play_1_explanation",
+    "text": "No regrouping is needed. 8 − 6 = 2 ones; 4 − 0 = 4 tens. 48 − 6 = 42."
+  },
+  {
+    "session": "session5",
+    "name": "play_2",
+    "text": "67 − 25"
+  },
+  {
+    "session": "session5",
+    "name": "play_2_explanation",
+    "text": "No regrouping is needed. 7 − 5 = 2 ones; 6 − 2 = 4 tens. 67 − 25 = 42."
+  },
+  {
+    "session": "session5",
+    "name": "play_3",
+    "text": "53 − 28"
+  },
+  {
+    "session": "session5",
+    "name": "play_3_explanation",
+    "text": "Exchange 1 ten: 53 becomes 4 tens and 13 ones. 13 − 8 = 5 ones; 4 − 2 = 2 tens. 53 − 28 = 25."
+  },
+  {
+    "session": "session5",
+    "name": "play_4",
+    "text": "76 − 42"
+  },
+  {
+    "session": "session5",
+    "name": "play_4_explanation",
+    "text": "No regrouping is needed. 6 − 2 = 4 ones; 7 − 4 = 3 tens. 76 − 42 = 34."
+  },
+  {
+    "session": "session5",
+    "name": "play_5",
+    "text": "82 − 37"
+  },
+  {
+    "session": "session5",
+    "name": "play_5_explanation",
+    "text": "Exchange 1 ten: 82 becomes 7 tens and 12 ones. 12 − 7 = 5 ones; 7 − 3 = 4 tens. 82 − 37 = 45."
+  },
+  {
+    "session": "session5",
+    "name": "play_6",
+    "text": "35 − 9"
+  },
+  {
+    "session": "session5",
+    "name": "play_6_explanation",
+    "text": "Exchange 1 ten: 35 becomes 2 tens and 15 ones. 15 − 9 = 6 ones; 2 − 0 = 2 tens. 35 − 9 = 26."
+  },
+  {
+    "session": "session5",
+    "name": "play_7",
+    "text": "91 − 46"
+  },
+  {
+    "session": "session5",
+    "name": "play_7_explanation",
+    "text": "Exchange 1 ten: 91 becomes 8 tens and 11 ones. 11 − 6 = 5 ones; 8 − 4 = 4 tens. 91 − 46 = 45."
+  },
+  {
+    "session": "session5",
+    "name": "play_8",
+    "text": "64 − 31"
+  },
+  {
+    "session": "session5",
+    "name": "play_8_explanation",
+    "text": "No regrouping is needed. 4 − 1 = 3 ones; 6 − 3 = 3 tens. 64 − 31 = 33."
+  },
+  {
+    "session": "session5",
+    "name": "completion",
+    "text": "Well done, Math Explorer! You completed Quick Subtract. Keep practicing and checking your answers."
+  },
+  {
+    "session": "session6",
+    "name": "learn_1",
+    "text": "Let us review what we have learned. First, identify the numbers. Next, look at the ones place and decide whether regrouping is needed. Subtract the ones, then subtract the tens. Finally, check whether your answer makes sense."
+  },
+  {
+    "session": "session6",
+    "name": "learn_2",
+    "text": "Let us solve 73 minus 28. Three ones are not enough to subtract eight ones, so exchange one ten. Now 73 is 6 tens and 13 ones. Thirteen minus 8 equals 5, and 6 tens minus 2 tens equals 4 tens. The answer is 45."
+  },
+  {
+    "session": "session6",
+    "name": "explore_1",
+    "text": "Choose a challenge card. For 57 minus 4, look at the ones and use blocks or a number line. For 68 minus 32, line up the tens and ones. For 42 minus 19, check whether you need to exchange a ten. Try each problem before revealing the solution."
+  },
+  {
+    "session": "session6",
+    "name": "simulate_instruction",
+    "text": "Let us solve mixed problems together. Choose a strategy, and use the hint only if you need help."
+  },
+  {
+    "session": "session6",
+    "name": "play_instruction",
+    "text": "Complete the six-question mission. Try to solve each problem on your own. If you make a mistake, review the feedback and try again."
+  },
+  {
+    "session": "session6",
+    "name": "simulate_1",
+    "text": "What is 57 − 4?"
+  },
+  {
+    "session": "session6",
+    "name": "simulate_1_explanation",
+    "text": "No regrouping is needed. 7 − 4 = 3 ones; 5 − 0 = 5 tens. 57 − 4 = 53."
+  },
+  {
+    "session": "session6",
+    "name": "simulate_2",
+    "text": "What is 68 − 32?"
+  },
+  {
+    "session": "session6",
+    "name": "simulate_2_explanation",
+    "text": "No regrouping is needed. 8 − 2 = 6 ones; 6 − 3 = 3 tens. 68 − 32 = 36."
+  },
+  {
+    "session": "session6",
+    "name": "simulate_3",
+    "text": "What is 42 − 19?"
+  },
+  {
+    "session": "session6",
+    "name": "simulate_3_explanation",
+    "text": "Exchange 1 ten: 42 becomes 3 tens and 12 ones. 12 − 9 = 3 ones; 3 − 1 = 2 tens. 42 − 19 = 23."
+  },
+  {
+    "session": "session6",
+    "name": "simulate_4",
+    "text": "What is 75 − 27?"
+  },
+  {
+    "session": "session6",
+    "name": "simulate_4_explanation",
+    "text": "Exchange 1 ten: 75 becomes 6 tens and 15 ones. 15 − 7 = 8 ones; 6 − 2 = 4 tens. 75 − 27 = 48."
+  },
+  {
+    "session": "session6",
+    "name": "simulate_5",
+    "text": "What is 86 − 43?"
+  },
+  {
+    "session": "session6",
+    "name": "simulate_5_explanation",
+    "text": "No regrouping is needed. 6 − 3 = 3 ones; 8 − 4 = 4 tens. 86 − 43 = 43."
+  },
+  {
+    "session": "session6",
+    "name": "simulate_6",
+    "text": "What is 63 − 8?"
+  },
+  {
+    "session": "session6",
+    "name": "simulate_6_explanation",
+    "text": "Exchange 1 ten: 63 becomes 5 tens and 13 ones. 13 − 8 = 5 ones; 5 − 0 = 5 tens. 63 − 8 = 55."
+  },
+  {
+    "session": "session6",
+    "name": "play_1",
+    "text": "57 − 4"
+  },
+  {
+    "session": "session6",
+    "name": "play_1_explanation",
+    "text": "No regrouping is needed. 7 − 4 = 3 ones; 5 − 0 = 5 tens. 57 − 4 = 53."
+  },
+  {
+    "session": "session6",
+    "name": "play_2",
+    "text": "68 − 32"
+  },
+  {
+    "session": "session6",
+    "name": "play_2_explanation",
+    "text": "No regrouping is needed. 8 − 2 = 6 ones; 6 − 3 = 3 tens. 68 − 32 = 36."
+  },
+  {
+    "session": "session6",
+    "name": "play_3",
+    "text": "42 − 19"
+  },
+  {
+    "session": "session6",
+    "name": "play_3_explanation",
+    "text": "Exchange 1 ten: 42 becomes 3 tens and 12 ones. 12 − 9 = 3 ones; 3 − 1 = 2 tens. 42 − 19 = 23."
+  },
+  {
+    "session": "session6",
+    "name": "play_4",
+    "text": "75 − 27"
+  },
+  {
+    "session": "session6",
+    "name": "play_4_explanation",
+    "text": "Exchange 1 ten: 75 becomes 6 tens and 15 ones. 15 − 7 = 8 ones; 6 − 2 = 4 tens. 75 − 27 = 48."
+  },
+  {
+    "session": "session6",
+    "name": "play_5",
+    "text": "86 − 43"
+  },
+  {
+    "session": "session6",
+    "name": "play_5_explanation",
+    "text": "No regrouping is needed. 6 − 3 = 3 ones; 8 − 4 = 4 tens. 86 − 43 = 43."
+  },
+  {
+    "session": "session6",
+    "name": "play_6",
+    "text": "63 − 8"
+  },
+  {
+    "session": "session6",
+    "name": "play_6_explanation",
+    "text": "Exchange 1 ten: 63 becomes 5 tens and 13 ones. 13 − 8 = 5 ones; 5 − 0 = 5 tens. 63 − 8 = 55."
+  },
+  {
+    "session": "session6",
+    "name": "completion",
+    "text": "Well done, Math Explorer! You completed Practice Zone I. Keep practicing and checking your answers."
+  },
+  {
+    "session": "session7",
+    "name": "learn_1",
+    "text": "Mathematicians check their answers to make sure they are correct. We can check subtraction by adding the difference to the number we subtracted. The result should equal the starting number."
+  },
+  {
+    "session": "session7",
+    "name": "learn_2",
+    "text": "Let us check 52 minus 27 equals 25. Add 25 plus 27. The result is 52, which is the starting number, so our subtraction answer is correct."
+  },
+  {
+    "session": "session7",
+    "name": "learn_3",
+    "text": "Now look at this incorrect answer: 52 minus 27 equals 35. This is not correct. We must regroup 52 as 4 tens and 12 ones. Twelve minus 7 equals 5, and 4 tens minus 2 tens equals 2 tens. The correct answer is 25."
+  },
+  {
+    "session": "session7",
+    "name": "learn_4",
+    "text": "When you make a mistake, do not give up. Find the step that needs fixing, correct it, and check the answer again."
+  },
+  {
+    "session": "session7",
+    "name": "explore_1",
+    "text": "Some subtraction solutions contain mistakes. Look carefully at each example and tap the solution that is incorrect. The first example says 42 minus 17 equals 35. Regroup 42 as 3 tens and 12 ones. Twelve minus 7 is 5, and 3 tens minus 1 ten is 2 tens. The correct answer is 25. The other examples, 64 minus 28 equals 36 and 75 minus 23 equals 52, are correct."
+  },
+  {
+    "session": "session7",
+    "name": "simulate_instruction",
+    "text": "Let us practise solving and checking. For each question, calculate carefully. For the error question, decide whether the stated answer is correct."
+  },
+  {
+    "session": "session7",
+    "name": "play_instruction",
+    "text": "This time, answer independently. Read each question carefully. There will be no hint before your first attempt, but you can review the explanation after answering."
+  },
+  {
+    "session": "session7",
+    "name": "simulate_1",
+    "text": "What is 61 − 26?"
+  },
+  {
+    "session": "session7",
+    "name": "simulate_1_explanation",
+    "text": "Exchange 1 ten: 61 becomes 5 tens and 11 ones. 11 − 6 = 5 ones; 5 − 2 = 3 tens. 61 − 26 = 35."
+  },
+  {
+    "session": "session7",
+    "name": "simulate_2",
+    "text": "What is 83 − 41?"
+  },
+  {
+    "session": "session7",
+    "name": "simulate_2_explanation",
+    "text": "No regrouping is needed. 3 − 1 = 2 ones; 8 − 4 = 4 tens. 83 − 41 = 42."
+  },
+  {
+    "session": "session7",
+    "name": "simulate_3",
+    "text": "What is 54 − 19?"
+  },
+  {
+    "session": "session7",
+    "name": "simulate_3_explanation",
+    "text": "Exchange 1 ten: 54 becomes 4 tens and 14 ones. 14 − 9 = 5 ones; 4 − 1 = 3 tens. 54 − 19 = 35."
+  },
+  {
+    "session": "session7",
+    "name": "simulate_4",
+    "text": "What is 72 − 38?"
+  },
+  {
+    "session": "session7",
+    "name": "simulate_4_explanation",
+    "text": "Exchange 1 ten: 72 becomes 6 tens and 12 ones. 12 − 8 = 4 ones; 6 − 3 = 3 tens. 72 − 38 = 34."
+  },
+  {
+    "session": "session7",
+    "name": "simulate_5",
+    "text": "Complete 46 − □ = 21."
+  },
+  {
+    "session": "session7",
+    "name": "simulate_5_explanation",
+    "text": "The missing number is 46 − 21 = 25. Check by adding it to 21."
+  },
+  {
+    "session": "session7",
+    "name": "simulate_6",
+    "text": "Is 63 − 28 = 45 correct?"
+  },
+  {
+    "session": "session7",
+    "name": "simulate_6_explanation",
+    "text": "Exchange 1 ten: 63 becomes 5 tens and 13 ones. 13 − 8 = 5 ones; 5 − 2 = 3 tens. 63 − 28 = 35."
+  },
+  {
+    "session": "session7",
+    "name": "play_1",
+    "text": "74 − 6"
+  },
+  {
+    "session": "session7",
+    "name": "play_1_explanation",
+    "text": "Exchange 1 ten: 74 becomes 6 tens and 14 ones. 14 − 6 = 8 ones; 6 − 0 = 6 tens. 74 − 6 = 68."
+  },
+  {
+    "session": "session7",
+    "name": "play_2",
+    "text": "65 − 23"
+  },
+  {
+    "session": "session7",
+    "name": "play_2_explanation",
+    "text": "No regrouping is needed. 5 − 3 = 2 ones; 6 − 2 = 4 tens. 65 − 23 = 42."
+  },
+  {
+    "session": "session7",
+    "name": "play_3",
+    "text": "53 − 27"
+  },
+  {
+    "session": "session7",
+    "name": "play_3_explanation",
+    "text": "Exchange 1 ten: 53 becomes 4 tens and 13 ones. 13 − 7 = 6 ones; 4 − 2 = 2 tens. 53 − 27 = 26."
+  },
+  {
+    "session": "session7",
+    "name": "play_4",
+    "text": "81 − 46"
+  },
+  {
+    "session": "session7",
+    "name": "play_4_explanation",
+    "text": "Exchange 1 ten: 81 becomes 7 tens and 11 ones. 11 − 6 = 5 ones; 7 − 4 = 3 tens. 81 − 46 = 35."
+  },
+  {
+    "session": "session7",
+    "name": "play_5",
+    "text": "92 − 51"
+  },
+  {
+    "session": "session7",
+    "name": "play_5_explanation",
+    "text": "No regrouping is needed. 2 − 1 = 1 ones; 9 − 5 = 4 tens. 92 − 51 = 41."
+  },
+  {
+    "session": "session7",
+    "name": "play_6",
+    "text": "44 − □ = 19"
+  },
+  {
+    "session": "session7",
+    "name": "play_6_explanation",
+    "text": "The missing number is 44 − 19 = 25. Check by adding it to 19."
+  },
+  {
+    "session": "session7",
+    "name": "completion",
+    "text": "Well done, Math Explorer! You completed Practice Zone II. Keep practicing and checking your answers."
+  },
+  {
+    "session": "session8",
+    "name": "learn_1",
+    "text": "Sometimes, subtraction helps us solve problems in everyday life. We may want to know how many objects remain after some are given away, used, borrowed, or sold."
+  },
+  {
+    "session": "session8",
+    "name": "learn_2",
+    "text": "Follow these steps. First, read or listen to the story. Second, find the starting amount. Third, find how many items are taken away. Fourth, decide which operation is needed. Fifth, write the subtraction equation. Sixth, solve the equation. Seventh, answer the question and include the correct unit or object."
+  },
+  {
+    "session": "session8",
+    "name": "learn_3",
+    "text": "Here is an example: Mia has 64 apples. She gives 28 apples to her friends. How many apples does Mia have left?"
+  },
+  {
+    "session": "session8",
+    "name": "learn_4",
+    "text": "The starting amount is 64 apples. The amount given away is 28 apples. Because some apples are given away, we subtract: 64 minus 28."
+  },
+  {
+    "session": "session8",
+    "name": "learn_5",
+    "text": "Regroup 64 as 5 tens and 14 ones. Fourteen minus 8 equals 6, and 5 tens minus 2 tens equals 3 tens. The answer is 36. Mia has 36 apples left."
+  },
+  {
+    "session": "session8",
+    "name": "explore_1",
+    "text": "Look at the picture of a classroom with 45 pencils. The pupils use 12 pencils. Listen to the story again. At first there are 45 pencils. Twelve are used, so the number decreases. We use subtraction: 45 minus 12 equals 33. There are 33 pencils remaining."
+  },
+  {
+    "session": "session8",
+    "name": "simulate_instruction",
+    "text": "I will read each story. Listen for the starting amount and the amount taken away. Then choose subtraction and solve the problem. Remember to include the object or unit in your answer."
+  },
+  {
+    "session": "session8",
+    "name": "play_instruction",
+    "text": "Welcome to the Story Solver Challenge! Listen to each story, look at the picture, and solve the problem independently. You may replay the story before answering."
+  },
+  {
+    "session": "session8",
+    "name": "simulate_1",
+    "text": "There are 53 books on a shelf. Twenty-seven are borrowed. How many remain?"
+  },
+  {
+    "session": "session8",
+    "name": "simulate_1_explanation",
+    "text": "26 books. Count the tens and ones carefully."
+  },
+  {
+    "session": "session8",
+    "name": "simulate_2",
+    "text": "Ben has 35 pesos and spends 8 pesos. How much is left?"
+  },
+  {
+    "session": "session8",
+    "name": "simulate_2_explanation",
+    "text": "Start with 35; take away 8. 35 − 8 = 27. Include the object in your answer: 27 pesos."
+  },
+  {
+    "session": "session8",
+    "name": "simulate_3",
+    "text": "A class has 62 sheets of paper and uses 28. How many remain?"
+  },
+  {
+    "session": "session8",
+    "name": "simulate_3_explanation",
+    "text": "Start with 62; take away 28. 62 − 28 = 34. Include the object in your answer: 34 sheets."
+  },
+  {
+    "session": "session8",
+    "name": "simulate_4",
+    "text": "A basket contains 48 stickers. Fifteen are given away. How many remain?"
+  },
+  {
+    "session": "session8",
+    "name": "simulate_4_explanation",
+    "text": "33 stickers. Count the tens and ones carefully."
+  },
+  {
+    "session": "session8",
+    "name": "simulate_5",
+    "text": "A store has 74 mangoes and sells 36. How many remain?"
+  },
+  {
+    "session": "session8",
+    "name": "simulate_5_explanation",
+    "text": "Start with 74; take away 36. 74 − 36 = 38. Include the object in your answer: 38 mangoes."
+  },
+  {
+    "session": "session8",
+    "name": "play_1",
+    "text": "Ana has 56 stickers and gives 18 to a friend. How many remain?"
+  },
+  {
+    "session": "session8",
+    "name": "play_1_explanation",
+    "text": "Start with 56; take away 18. 56 − 18 = 38. Include the object in your answer: 38 stickers."
+  },
+  {
+    "session": "session8",
+    "name": "play_2",
+    "text": "A library has 82 books and learners borrow 35. How many remain?"
+  },
+  {
+    "session": "session8",
+    "name": "play_2_explanation",
+    "text": "Start with 82; take away 35. 82 − 35 = 47. Include the object in your answer: 47 books."
+  },
+  {
+    "session": "session8",
+    "name": "play_3",
+    "text": "Carlo has 43 pesos and spends 7. How much remains?"
+  },
+  {
+    "session": "session8",
+    "name": "play_3_explanation",
+    "text": "Start with 43; take away 7. 43 − 7 = 36. Include the object in your answer: 36 pesos."
+  },
+  {
+    "session": "session8",
+    "name": "play_4",
+    "text": "A farmer picks 91 mangoes and sells 46. How many remain?"
+  },
+  {
+    "session": "session8",
+    "name": "play_4_explanation",
+    "text": "Start with 91; take away 46. 91 − 46 = 45. Include the object in your answer: 45 mangoes."
+  },
+  {
+    "session": "session8",
+    "name": "play_5",
+    "text": "A teacher has 65 pencils and gives 27 to pupils. How many remain?"
+  },
+  {
+    "session": "session8",
+    "name": "play_5_explanation",
+    "text": "Start with 65; take away 27. 65 − 27 = 38. Include the object in your answer: 38 pencils."
+  },
+  {
+    "session": "session8",
+    "name": "completion",
+    "text": "Well done, Math Explorer! You completed Story Solver. Keep practicing and checking your answers."
+  },
+  {
+    "session": "session1",
+    "name": "shared_0",
+    "text": "Correct!"
+  },
+  {
+    "session": "session1",
+    "name": "shared_1",
+    "text": "Good job!"
+  },
+  {
+    "session": "session1",
+    "name": "shared_2",
+    "text": "Try again."
+  },
+  {
+    "session": "session1",
+    "name": "shared_3",
+    "text": "Choose an answer, then tap Check."
+  },
+  {
+    "session": "session1",
+    "name": "shared_4",
+    "text": "The left digit counts tens. The right digit counts ones. Ten ones make one ten."
+  },
+  {
+    "session": "session1",
+    "name": "shared_5",
+    "text": "Try building the number on your own first. You can review a hint after your first attempt."
+  },
+  {
+    "session": "session1",
+    "name": "shared_6",
+    "text": "Tap a placed block to remove it."
+  },
+  {
+    "session": "session1",
+    "name": "shared_7",
+    "text": "Mission complete!"
+  },
+  {
+    "session": "session1",
+    "name": "shared_8",
+    "text": "Tap Next to return to the map."
+  },
+  {
+    "session": "session1",
+    "name": "shared_9",
+    "text": "One ten has the same value as ten ones. Exchange one ten, then subtract the ones."
+  },
+  {
+    "session": "session1",
+    "name": "shared_10",
+    "text": "Compare the ones digits. Do you have enough ones to subtract?"
+  },
+  {
+    "session": "session1",
+    "name": "shared_11",
+    "text": "Try another session from the map."
+  },
+  {
+    "session": "session1",
+    "name": "shared_12",
+    "text": "Tap a tens rod to break it into 10 ones."
+  },
+  {
+    "session": "session1",
+    "name": "shared_13",
+    "text": "Now you have 3 tens and 12 ones. Take away 7 ones."
+  },
+  {
+    "session": "session1",
+    "name": "shared_14",
+    "text": "Count what remains: 3 tens and 5 ones, which makes 35."
+  },
+  {
+    "session": "session1",
+    "name": "shared_15",
+    "text": "Count the blocks left. How many tens and ones remain?"
+  },
+  {
+    "session": "session1",
+    "name": "shared_16",
+    "text": "3 tens and 5 ones remain. 42 − 7 = 35. Well done!"
+  },
+  {
+    "session": "session1",
+    "name": "shared_17",
+    "text": "Look at the ones. Exchange one ten for ten ones, subtract the ones, then count the tens."
+  },
+  {
+    "session": "session1",
+    "name": "shared_18",
+    "text": "Look at the ones. Exchange one ten if you need more ones, then subtract."
+  },
+  {
+    "session": "session1",
+    "name": "shared_19",
+    "text": "Review the lesson or return to the map."
+  },
+  {
+    "session": "session1",
+    "name": "shared_20",
+    "text": "Now there are five tens and eleven ones. Take away eight ones."
+  },
+  {
+    "session": "session1",
+    "name": "shared_21",
+    "text": "Three ones remain with five tens, so the answer is 53. Count the blocks that remain."
+  },
+  {
+    "session": "session1",
+    "name": "shared_22",
+    "text": "Correct! Five tens and three ones make 53."
+  },
+  {
+    "session": "session1",
+    "name": "shared_23",
+    "text": "61 is ready: 6 tens and 1 one. Tap a rod or drag it to the break box."
+  },
+  {
+    "session": "session1",
+    "name": "shared_24",
+    "text": "Count the remaining blocks. 5 tens and 3 ones make 53."
+  },
+  {
+    "session": "session1",
+    "name": "shared_25",
+    "text": "5 tens and 3 ones remain. 61 − 8 = 53."
+  },
+  {
+    "session": "session1",
+    "name": "shared_26",
+    "text": "Correct! Three tens and five ones make thirty five."
+  },
+  {
+    "session": "session4",
+    "name": "authored_support_0",
+    "text": "Tens go under tens. Ones go under ones."
+  },
+  {
+    "session": "session4",
+    "name": "authored_support_1",
+    "text": "Compare the ones digits first."
+  },
+  {
+    "session": "session4",
+    "name": "authored_support_2",
+    "text": "Exchange one ten when needed."
+  },
+  {
+    "session": "session4",
+    "name": "authored_support_3",
+    "text": "Subtract ones, then subtract tens."
+  },
+  {
+    "session": "session4",
+    "name": "authored_support_4",
+    "text": "Build 43 using tens and ones. The blocks are ready!"
+  },
+  {
+    "session": "session4",
+    "name": "authored_support_5",
+    "text": "Build 18 in a different colour. Blue shows what to take away."
+  },
+  {
+    "session": "session4",
+    "name": "authored_support_6",
+    "text": "Do you have enough ones to subtract eight ones?"
+  },
+  {
+    "session": "session4",
+    "name": "authored_support_7",
+    "text": "Exchange one ten, then remove 8 ones and 1 ten."
+  },
+  {
+    "session": "session4",
+    "name": "authored_support_8",
+    "text": "Count the blocks that remain."
+  },
+  {
+    "session": "session4",
+    "name": "authored_support_9",
+    "text": "Regroup 52 as 4 tens and 12 ones."
+  },
+  {
+    "session": "session4",
+    "name": "authored_support_10",
+    "text": "Exchange 1 ten: 52 becomes 4 tens and 12 ones. 12 − 7 = 5 ones; 4 − 2 = 2 tens. 52 − 27 = 25."
+  },
+  {
+    "session": "session4",
+    "name": "authored_support_11",
+    "text": "Exchange one ten. Add ten ones to the 4 ones."
+  },
+  {
+    "session": "session4",
+    "name": "authored_support_12",
+    "text": "Exchange 1 ten: 64 becomes 5 tens and 14 ones. 14 − 8 = 6 ones; 5 − 2 = 3 tens. 64 − 28 = 36."
+  },
+  {
+    "session": "session4",
+    "name": "authored_support_13",
+    "text": "Subtract the ones first, then subtract the tens."
+  },
+  {
+    "session": "session4",
+    "name": "authored_support_14",
+    "text": "Exchange 1 ten: 64 becomes 5 tens and 14 ones. 14 − 8 = 6 ones; 5 − 2 = 3 tens. 64 − 28 = 36."
+  },
+  {
+    "session": "session4",
+    "name": "authored_support_15",
+    "text": "One ten was exchanged from the 4 tens."
+  },
+  {
+    "session": "session4",
+    "name": "authored_support_16",
+    "text": "Exchange 1 ten: 43 becomes 3 tens and 13 ones. 13 − 8 = 5 ones; 3 − 1 = 2 tens. 43 − 18 = 25."
+  },
+  {
+    "session": "session4",
+    "name": "authored_support_17",
+    "text": "After regrouping, remove 8 ones and 1 ten."
+  },
+  {
+    "session": "session4",
+    "name": "authored_support_18",
+    "text": "Exchange 1 ten: 43 becomes 3 tens and 13 ones. 13 − 8 = 5 ones; 3 − 1 = 2 tens. 43 − 18 = 25."
+  },
+  {
+    "session": "session4",
+    "name": "authored_support_19",
+    "text": "Compare the ones. Do you need to exchange one ten?"
+  },
+  {
+    "session": "session4",
+    "name": "authored_support_20",
+    "text": "Exchange one ten. Then 12 − 7 = 5 and 3 − 1 = 2."
+  },
+  {
+    "session": "session4",
+    "name": "authored_support_21",
+    "text": "Compare the ones. Do you need to exchange one ten?"
+  },
+  {
+    "session": "session4",
+    "name": "authored_support_22",
+    "text": "Exchange one ten. Then 13 − 6 = 7 and 4 − 2 = 2."
+  },
+  {
+    "session": "session4",
+    "name": "authored_support_23",
+    "text": "Compare the ones. Do you need to exchange one ten?"
+  },
+  {
+    "session": "session4",
+    "name": "authored_support_24",
+    "text": "Exchange one ten. Then 11 − 4 = 7 and 5 − 3 = 2."
+  },
+  {
+    "session": "session4",
+    "name": "authored_support_25",
+    "text": "Compare the ones. Do you need to exchange one ten?"
+  },
+  {
+    "session": "session4",
+    "name": "authored_support_26",
+    "text": "Exchange one ten. Then 12 − 5 = 7 and 6 − 4 = 2."
+  },
+  {
+    "session": "session4",
+    "name": "authored_support_27",
+    "text": "Compare the ones. Do you need to exchange one ten?"
+  },
+  {
+    "session": "session4",
+    "name": "authored_support_28",
+    "text": "Exchange one ten. Then 14 − 7 = 7 and 7 − 3 = 4."
+  },
+  {
+    "session": "session4",
+    "name": "authored_support_29",
+    "text": "Look at 43 and the blue 18 first. Tap Next."
+  },
+  {
+    "session": "session4",
+    "name": "authored_support_30",
+    "text": "Subtract the eight ones first."
+  },
+  {
+    "session": "session4",
+    "name": "authored_support_31",
+    "text": "One ten has already been taken away. Count what remains."
+  },
+  {
+    "session": "session4",
+    "name": "authored_support_32",
+    "text": "Exchange one ten first. Three ones are not enough."
+  },
+  {
+    "session": "session4",
+    "name": "authored_support_33",
+    "text": "Take away exactly eight ones, then one ten."
+  },
+  {
+    "session": "session4",
+    "name": "authored_support_34",
+    "text": "Remove eight ones and one ten, then count the blocks."
+  },
+  {
+    "session": "session4",
+    "name": "authored_support_35",
+    "text": "Correct! Two tens and five ones make 25."
+  },
+  {
+    "session": "session1",
+    "name": "build_63",
+    "text": "Drag 6 tens rods into Tens and 3 ones cubes into Ones. Build 63."
+  },
+  {
+    "session": "session1",
+    "name": "play_build_63",
+    "text": "Build 63 using tens and ones."
+  },
+  {
+    "session": "session1",
+    "name": "hint_63",
+    "text": "63 needs 6 tens and 3 ones."
+  },
+  {
+    "session": "session1",
+    "name": "correct_63",
+    "text": "63 is 6 tens and 3 ones."
+  },
+  {
+    "session": "session1",
+    "name": "retry_63",
+    "text": "Build 63, then tap Check."
+  },
+  {
+    "session": "session1",
+    "name": "build_25",
+    "text": "Drag 2 tens rods into Tens and 5 ones cubes into Ones. Build 25."
+  },
+  {
+    "session": "session1",
+    "name": "play_build_25",
+    "text": "Build 25 using tens and ones."
+  },
+  {
+    "session": "session1",
+    "name": "hint_25",
+    "text": "25 needs 2 tens and 5 ones."
+  },
+  {
+    "session": "session1",
+    "name": "correct_25",
+    "text": "25 is 2 tens and 5 ones."
+  },
+  {
+    "session": "session1",
+    "name": "retry_25",
+    "text": "Build 25, then tap Check."
+  },
+  {
+    "session": "session1",
+    "name": "build_81",
+    "text": "Drag 8 tens rods into Tens and 1 ones cubes into Ones. Build 81."
+  },
+  {
+    "session": "session1",
+    "name": "play_build_81",
+    "text": "Build 81 using tens and ones."
+  },
+  {
+    "session": "session1",
+    "name": "hint_81",
+    "text": "81 needs 8 tens and 1 ones."
+  },
+  {
+    "session": "session1",
+    "name": "correct_81",
+    "text": "81 is 8 tens and 1 ones."
+  },
+  {
+    "session": "session1",
+    "name": "retry_81",
+    "text": "Build 81, then tap Check."
+  },
+  {
+    "session": "session1",
+    "name": "build_34",
+    "text": "Drag 3 tens rods into Tens and 4 ones cubes into Ones. Build 34."
+  },
+  {
+    "session": "session1",
+    "name": "play_build_34",
+    "text": "Build 34 using tens and ones."
+  },
+  {
+    "session": "session1",
+    "name": "hint_34",
+    "text": "34 needs 3 tens and 4 ones."
+  },
+  {
+    "session": "session1",
+    "name": "correct_34",
+    "text": "34 is 3 tens and 4 ones."
+  },
+  {
+    "session": "session1",
+    "name": "retry_34",
+    "text": "Build 34, then tap Check."
+  },
+  {
+    "session": "session1",
+    "name": "build_58",
+    "text": "Drag 5 tens rods into Tens and 8 ones cubes into Ones. Build 58."
+  },
+  {
+    "session": "session1",
+    "name": "play_build_58",
+    "text": "Build 58 using tens and ones."
+  },
+  {
+    "session": "session1",
+    "name": "hint_58",
+    "text": "58 needs 5 tens and 8 ones."
+  },
+  {
+    "session": "session1",
+    "name": "correct_58",
+    "text": "58 is 5 tens and 8 ones."
+  },
+  {
+    "session": "session1",
+    "name": "retry_58",
+    "text": "Build 58, then tap Check."
+  },
+  {
+    "session": "session1",
+    "name": "build_74",
+    "text": "Drag 7 tens rods into Tens and 4 ones cubes into Ones. Build 74."
+  },
+  {
+    "session": "session1",
+    "name": "play_build_74",
+    "text": "Build 74 using tens and ones."
+  },
+  {
+    "session": "session1",
+    "name": "hint_74",
+    "text": "74 needs 7 tens and 4 ones."
+  },
+  {
+    "session": "session1",
+    "name": "correct_74",
+    "text": "74 is 7 tens and 4 ones."
+  },
+  {
+    "session": "session1",
+    "name": "retry_74",
+    "text": "Build 74, then tap Check."
+  },
+  {
+    "session": "session1",
+    "name": "build_69",
+    "text": "Drag 6 tens rods into Tens and 9 ones cubes into Ones. Build 69."
+  },
+  {
+    "session": "session1",
+    "name": "play_build_69",
+    "text": "Build 69 using tens and ones."
+  },
+  {
+    "session": "session1",
+    "name": "hint_69",
+    "text": "69 needs 6 tens and 9 ones."
+  },
+  {
+    "session": "session1",
+    "name": "correct_69",
+    "text": "69 is 6 tens and 9 ones."
+  },
+  {
+    "session": "session1",
+    "name": "retry_69",
+    "text": "Build 69, then tap Check."
+  },
+  {
+    "session": "session1",
+    "name": "build_82",
+    "text": "Drag 8 tens rods into Tens and 2 ones cubes into Ones. Build 82."
+  },
+  {
+    "session": "session1",
+    "name": "play_build_82",
+    "text": "Build 82 using tens and ones."
+  },
+  {
+    "session": "session1",
+    "name": "hint_82",
+    "text": "82 needs 8 tens and 2 ones."
+  },
+  {
+    "session": "session1",
+    "name": "correct_82",
+    "text": "82 is 8 tens and 2 ones."
+  },
+  {
+    "session": "session1",
+    "name": "retry_82",
+    "text": "Build 82, then tap Check."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_0",
+    "text": "Your blocks show 0."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_1",
+    "text": "Your blocks show 1."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_2",
+    "text": "Your blocks show 2."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_3",
+    "text": "Your blocks show 3."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_4",
+    "text": "Your blocks show 4."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_5",
+    "text": "Your blocks show 5."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_6",
+    "text": "Your blocks show 6."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_7",
+    "text": "Your blocks show 7."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_8",
+    "text": "Your blocks show 8."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_9",
+    "text": "Your blocks show 9."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_10",
+    "text": "Your blocks show 10."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_11",
+    "text": "Your blocks show 11."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_12",
+    "text": "Your blocks show 12."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_13",
+    "text": "Your blocks show 13."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_14",
+    "text": "Your blocks show 14."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_15",
+    "text": "Your blocks show 15."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_16",
+    "text": "Your blocks show 16."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_17",
+    "text": "Your blocks show 17."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_18",
+    "text": "Your blocks show 18."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_19",
+    "text": "Your blocks show 19."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_20",
+    "text": "Your blocks show 20."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_21",
+    "text": "Your blocks show 21."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_22",
+    "text": "Your blocks show 22."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_23",
+    "text": "Your blocks show 23."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_24",
+    "text": "Your blocks show 24."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_25",
+    "text": "Your blocks show 25."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_26",
+    "text": "Your blocks show 26."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_27",
+    "text": "Your blocks show 27."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_28",
+    "text": "Your blocks show 28."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_29",
+    "text": "Your blocks show 29."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_30",
+    "text": "Your blocks show 30."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_31",
+    "text": "Your blocks show 31."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_32",
+    "text": "Your blocks show 32."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_33",
+    "text": "Your blocks show 33."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_34",
+    "text": "Your blocks show 34."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_35",
+    "text": "Your blocks show 35."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_36",
+    "text": "Your blocks show 36."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_37",
+    "text": "Your blocks show 37."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_38",
+    "text": "Your blocks show 38."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_39",
+    "text": "Your blocks show 39."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_40",
+    "text": "Your blocks show 40."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_41",
+    "text": "Your blocks show 41."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_42",
+    "text": "Your blocks show 42."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_43",
+    "text": "Your blocks show 43."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_44",
+    "text": "Your blocks show 44."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_45",
+    "text": "Your blocks show 45."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_46",
+    "text": "Your blocks show 46."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_47",
+    "text": "Your blocks show 47."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_48",
+    "text": "Your blocks show 48."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_49",
+    "text": "Your blocks show 49."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_50",
+    "text": "Your blocks show 50."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_51",
+    "text": "Your blocks show 51."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_52",
+    "text": "Your blocks show 52."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_53",
+    "text": "Your blocks show 53."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_54",
+    "text": "Your blocks show 54."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_55",
+    "text": "Your blocks show 55."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_56",
+    "text": "Your blocks show 56."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_57",
+    "text": "Your blocks show 57."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_58",
+    "text": "Your blocks show 58."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_59",
+    "text": "Your blocks show 59."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_60",
+    "text": "Your blocks show 60."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_61",
+    "text": "Your blocks show 61."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_62",
+    "text": "Your blocks show 62."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_63",
+    "text": "Your blocks show 63."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_64",
+    "text": "Your blocks show 64."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_65",
+    "text": "Your blocks show 65."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_66",
+    "text": "Your blocks show 66."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_67",
+    "text": "Your blocks show 67."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_68",
+    "text": "Your blocks show 68."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_69",
+    "text": "Your blocks show 69."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_70",
+    "text": "Your blocks show 70."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_71",
+    "text": "Your blocks show 71."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_72",
+    "text": "Your blocks show 72."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_73",
+    "text": "Your blocks show 73."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_74",
+    "text": "Your blocks show 74."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_75",
+    "text": "Your blocks show 75."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_76",
+    "text": "Your blocks show 76."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_77",
+    "text": "Your blocks show 77."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_78",
+    "text": "Your blocks show 78."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_79",
+    "text": "Your blocks show 79."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_80",
+    "text": "Your blocks show 80."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_81",
+    "text": "Your blocks show 81."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_82",
+    "text": "Your blocks show 82."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_83",
+    "text": "Your blocks show 83."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_84",
+    "text": "Your blocks show 84."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_85",
+    "text": "Your blocks show 85."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_86",
+    "text": "Your blocks show 86."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_87",
+    "text": "Your blocks show 87."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_88",
+    "text": "Your blocks show 88."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_89",
+    "text": "Your blocks show 89."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_90",
+    "text": "Your blocks show 90."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_91",
+    "text": "Your blocks show 91."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_92",
+    "text": "Your blocks show 92."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_93",
+    "text": "Your blocks show 93."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_94",
+    "text": "Your blocks show 94."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_95",
+    "text": "Your blocks show 95."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_96",
+    "text": "Your blocks show 96."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_97",
+    "text": "Your blocks show 97."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_98",
+    "text": "Your blocks show 98."
+  },
+  {
+    "session": "session1",
+    "name": "blocks_99",
+    "text": "Your blocks show 99."
+  },
+  {
+    "session": "session2",
+    "name": "remove_0",
+    "text": "Now take away 7 ones. Tap the blue cubes: 0 of 7 removed."
+  },
+  {
+    "session": "session3",
+    "name": "remove_0",
+    "text": "Take away 8 ones. Tap the blue cubes: 0 / 8 removed."
+  },
+  {
+    "session": "session2",
+    "name": "remove_1",
+    "text": "Now take away 7 ones. Tap the blue cubes: 1 of 7 removed."
+  },
+  {
+    "session": "session3",
+    "name": "remove_1",
+    "text": "Take away 8 ones. Tap the blue cubes: 1 / 8 removed."
+  },
+  {
+    "session": "session2",
+    "name": "remove_2",
+    "text": "Now take away 7 ones. Tap the blue cubes: 2 of 7 removed."
+  },
+  {
+    "session": "session3",
+    "name": "remove_2",
+    "text": "Take away 8 ones. Tap the blue cubes: 2 / 8 removed."
+  },
+  {
+    "session": "session2",
+    "name": "remove_3",
+    "text": "Now take away 7 ones. Tap the blue cubes: 3 of 7 removed."
+  },
+  {
+    "session": "session3",
+    "name": "remove_3",
+    "text": "Take away 8 ones. Tap the blue cubes: 3 / 8 removed."
+  },
+  {
+    "session": "session2",
+    "name": "remove_4",
+    "text": "Now take away 7 ones. Tap the blue cubes: 4 of 7 removed."
+  },
+  {
+    "session": "session3",
+    "name": "remove_4",
+    "text": "Take away 8 ones. Tap the blue cubes: 4 / 8 removed."
+  },
+  {
+    "session": "session2",
+    "name": "remove_5",
+    "text": "Now take away 7 ones. Tap the blue cubes: 5 of 7 removed."
+  },
+  {
+    "session": "session3",
+    "name": "remove_5",
+    "text": "Take away 8 ones. Tap the blue cubes: 5 / 8 removed."
+  },
+  {
+    "session": "session2",
+    "name": "remove_6",
+    "text": "Now take away 7 ones. Tap the blue cubes: 6 of 7 removed."
+  },
+  {
+    "session": "session3",
+    "name": "remove_6",
+    "text": "Take away 8 ones. Tap the blue cubes: 6 / 8 removed."
+  },
+  {
+    "session": "session2",
+    "name": "remove_7",
+    "text": "Now take away 7 ones. Tap the blue cubes: 7 of 7 removed."
+  },
+  {
+    "session": "session3",
+    "name": "remove_7",
+    "text": "Take away 8 ones. Tap the blue cubes: 7 / 8 removed."
+  },
+  {
+    "session": "session2",
+    "name": "remove_8",
+    "text": "Now take away 7 ones. Tap the blue cubes: 8 of 7 removed."
+  },
+  {
+    "session": "session3",
+    "name": "remove_8",
+    "text": "Take away 8 ones. Tap the blue cubes: 8 / 8 removed."
+  },
+  {
+    "session": "session1",
+    "name": "total_0",
+    "text": "0 / 30 stars."
+  },
+  {
+    "session": "session2",
+    "name": "total_0",
+    "text": "You completed Regrouping with 0 out of 30 stars."
+  },
+  {
+    "session": "session3",
+    "name": "total_0",
+    "text": "You completed Build and Regroup One with 0 out of 30 stars."
+  },
+  {
+    "session": "session1",
+    "name": "total_1",
+    "text": "1 / 30 stars."
+  },
+  {
+    "session": "session2",
+    "name": "total_1",
+    "text": "You completed Regrouping with 1 out of 30 stars."
+  },
+  {
+    "session": "session3",
+    "name": "total_1",
+    "text": "You completed Build and Regroup One with 1 out of 30 stars."
+  },
+  {
+    "session": "session1",
+    "name": "total_2",
+    "text": "2 / 30 stars."
+  },
+  {
+    "session": "session2",
+    "name": "total_2",
+    "text": "You completed Regrouping with 2 out of 30 stars."
+  },
+  {
+    "session": "session3",
+    "name": "total_2",
+    "text": "You completed Build and Regroup One with 2 out of 30 stars."
+  },
+  {
+    "session": "session1",
+    "name": "total_3",
+    "text": "3 / 30 stars."
+  },
+  {
+    "session": "session2",
+    "name": "total_3",
+    "text": "You completed Regrouping with 3 out of 30 stars."
+  },
+  {
+    "session": "session3",
+    "name": "total_3",
+    "text": "You completed Build and Regroup One with 3 out of 30 stars."
+  },
+  {
+    "session": "session1",
+    "name": "total_4",
+    "text": "4 / 30 stars."
+  },
+  {
+    "session": "session2",
+    "name": "total_4",
+    "text": "You completed Regrouping with 4 out of 30 stars."
+  },
+  {
+    "session": "session3",
+    "name": "total_4",
+    "text": "You completed Build and Regroup One with 4 out of 30 stars."
+  },
+  {
+    "session": "session1",
+    "name": "total_5",
+    "text": "5 / 30 stars."
+  },
+  {
+    "session": "session2",
+    "name": "total_5",
+    "text": "You completed Regrouping with 5 out of 30 stars."
+  },
+  {
+    "session": "session3",
+    "name": "total_5",
+    "text": "You completed Build and Regroup One with 5 out of 30 stars."
+  },
+  {
+    "session": "session1",
+    "name": "total_6",
+    "text": "6 / 30 stars."
+  },
+  {
+    "session": "session2",
+    "name": "total_6",
+    "text": "You completed Regrouping with 6 out of 30 stars."
+  },
+  {
+    "session": "session3",
+    "name": "total_6",
+    "text": "You completed Build and Regroup One with 6 out of 30 stars."
+  },
+  {
+    "session": "session1",
+    "name": "total_7",
+    "text": "7 / 30 stars."
+  },
+  {
+    "session": "session2",
+    "name": "total_7",
+    "text": "You completed Regrouping with 7 out of 30 stars."
+  },
+  {
+    "session": "session3",
+    "name": "total_7",
+    "text": "You completed Build and Regroup One with 7 out of 30 stars."
+  },
+  {
+    "session": "session1",
+    "name": "total_8",
+    "text": "8 / 30 stars."
+  },
+  {
+    "session": "session2",
+    "name": "total_8",
+    "text": "You completed Regrouping with 8 out of 30 stars."
+  },
+  {
+    "session": "session3",
+    "name": "total_8",
+    "text": "You completed Build and Regroup One with 8 out of 30 stars."
+  },
+  {
+    "session": "session1",
+    "name": "total_9",
+    "text": "9 / 30 stars."
+  },
+  {
+    "session": "session2",
+    "name": "total_9",
+    "text": "You completed Regrouping with 9 out of 30 stars."
+  },
+  {
+    "session": "session3",
+    "name": "total_9",
+    "text": "You completed Build and Regroup One with 9 out of 30 stars."
+  },
+  {
+    "session": "session1",
+    "name": "total_10",
+    "text": "10 / 30 stars."
+  },
+  {
+    "session": "session2",
+    "name": "total_10",
+    "text": "You completed Regrouping with 10 out of 30 stars."
+  },
+  {
+    "session": "session3",
+    "name": "total_10",
+    "text": "You completed Build and Regroup One with 10 out of 30 stars."
+  },
+  {
+    "session": "session1",
+    "name": "total_11",
+    "text": "11 / 30 stars."
+  },
+  {
+    "session": "session2",
+    "name": "total_11",
+    "text": "You completed Regrouping with 11 out of 30 stars."
+  },
+  {
+    "session": "session3",
+    "name": "total_11",
+    "text": "You completed Build and Regroup One with 11 out of 30 stars."
+  },
+  {
+    "session": "session1",
+    "name": "total_12",
+    "text": "12 / 30 stars."
+  },
+  {
+    "session": "session2",
+    "name": "total_12",
+    "text": "You completed Regrouping with 12 out of 30 stars."
+  },
+  {
+    "session": "session3",
+    "name": "total_12",
+    "text": "You completed Build and Regroup One with 12 out of 30 stars."
+  },
+  {
+    "session": "session1",
+    "name": "total_13",
+    "text": "13 / 30 stars."
+  },
+  {
+    "session": "session2",
+    "name": "total_13",
+    "text": "You completed Regrouping with 13 out of 30 stars."
+  },
+  {
+    "session": "session3",
+    "name": "total_13",
+    "text": "You completed Build and Regroup One with 13 out of 30 stars."
+  },
+  {
+    "session": "session1",
+    "name": "total_14",
+    "text": "14 / 30 stars."
+  },
+  {
+    "session": "session2",
+    "name": "total_14",
+    "text": "You completed Regrouping with 14 out of 30 stars."
+  },
+  {
+    "session": "session3",
+    "name": "total_14",
+    "text": "You completed Build and Regroup One with 14 out of 30 stars."
+  },
+  {
+    "session": "session1",
+    "name": "total_15",
+    "text": "15 / 30 stars."
+  },
+  {
+    "session": "session2",
+    "name": "total_15",
+    "text": "You completed Regrouping with 15 out of 30 stars."
+  },
+  {
+    "session": "session3",
+    "name": "total_15",
+    "text": "You completed Build and Regroup One with 15 out of 30 stars."
+  },
+  {
+    "session": "session1",
+    "name": "total_16",
+    "text": "16 / 30 stars."
+  },
+  {
+    "session": "session2",
+    "name": "total_16",
+    "text": "You completed Regrouping with 16 out of 30 stars."
+  },
+  {
+    "session": "session3",
+    "name": "total_16",
+    "text": "You completed Build and Regroup One with 16 out of 30 stars."
+  },
+  {
+    "session": "session1",
+    "name": "total_17",
+    "text": "17 / 30 stars."
+  },
+  {
+    "session": "session2",
+    "name": "total_17",
+    "text": "You completed Regrouping with 17 out of 30 stars."
+  },
+  {
+    "session": "session3",
+    "name": "total_17",
+    "text": "You completed Build and Regroup One with 17 out of 30 stars."
+  },
+  {
+    "session": "session1",
+    "name": "total_18",
+    "text": "18 / 30 stars."
+  },
+  {
+    "session": "session2",
+    "name": "total_18",
+    "text": "You completed Regrouping with 18 out of 30 stars."
+  },
+  {
+    "session": "session3",
+    "name": "total_18",
+    "text": "You completed Build and Regroup One with 18 out of 30 stars."
+  },
+  {
+    "session": "session1",
+    "name": "total_19",
+    "text": "19 / 30 stars."
+  },
+  {
+    "session": "session2",
+    "name": "total_19",
+    "text": "You completed Regrouping with 19 out of 30 stars."
+  },
+  {
+    "session": "session3",
+    "name": "total_19",
+    "text": "You completed Build and Regroup One with 19 out of 30 stars."
+  },
+  {
+    "session": "session1",
+    "name": "total_20",
+    "text": "20 / 30 stars."
+  },
+  {
+    "session": "session2",
+    "name": "total_20",
+    "text": "You completed Regrouping with 20 out of 30 stars."
+  },
+  {
+    "session": "session3",
+    "name": "total_20",
+    "text": "You completed Build and Regroup One with 20 out of 30 stars."
+  },
+  {
+    "session": "session1",
+    "name": "total_21",
+    "text": "21 / 30 stars."
+  },
+  {
+    "session": "session2",
+    "name": "total_21",
+    "text": "You completed Regrouping with 21 out of 30 stars."
+  },
+  {
+    "session": "session3",
+    "name": "total_21",
+    "text": "You completed Build and Regroup One with 21 out of 30 stars."
+  },
+  {
+    "session": "session1",
+    "name": "total_22",
+    "text": "22 / 30 stars."
+  },
+  {
+    "session": "session2",
+    "name": "total_22",
+    "text": "You completed Regrouping with 22 out of 30 stars."
+  },
+  {
+    "session": "session3",
+    "name": "total_22",
+    "text": "You completed Build and Regroup One with 22 out of 30 stars."
+  },
+  {
+    "session": "session1",
+    "name": "total_23",
+    "text": "23 / 30 stars."
+  },
+  {
+    "session": "session2",
+    "name": "total_23",
+    "text": "You completed Regrouping with 23 out of 30 stars."
+  },
+  {
+    "session": "session3",
+    "name": "total_23",
+    "text": "You completed Build and Regroup One with 23 out of 30 stars."
+  },
+  {
+    "session": "session1",
+    "name": "total_24",
+    "text": "24 / 30 stars."
+  },
+  {
+    "session": "session2",
+    "name": "total_24",
+    "text": "You completed Regrouping with 24 out of 30 stars."
+  },
+  {
+    "session": "session3",
+    "name": "total_24",
+    "text": "You completed Build and Regroup One with 24 out of 30 stars."
+  },
+  {
+    "session": "session1",
+    "name": "total_25",
+    "text": "25 / 30 stars."
+  },
+  {
+    "session": "session2",
+    "name": "total_25",
+    "text": "You completed Regrouping with 25 out of 30 stars."
+  },
+  {
+    "session": "session3",
+    "name": "total_25",
+    "text": "You completed Build and Regroup One with 25 out of 30 stars."
+  },
+  {
+    "session": "session1",
+    "name": "total_26",
+    "text": "26 / 30 stars."
+  },
+  {
+    "session": "session2",
+    "name": "total_26",
+    "text": "You completed Regrouping with 26 out of 30 stars."
+  },
+  {
+    "session": "session3",
+    "name": "total_26",
+    "text": "You completed Build and Regroup One with 26 out of 30 stars."
+  },
+  {
+    "session": "session1",
+    "name": "total_27",
+    "text": "27 / 30 stars."
+  },
+  {
+    "session": "session2",
+    "name": "total_27",
+    "text": "You completed Regrouping with 27 out of 30 stars."
+  },
+  {
+    "session": "session3",
+    "name": "total_27",
+    "text": "You completed Build and Regroup One with 27 out of 30 stars."
+  },
+  {
+    "session": "session1",
+    "name": "total_28",
+    "text": "28 / 30 stars."
+  },
+  {
+    "session": "session2",
+    "name": "total_28",
+    "text": "You completed Regrouping with 28 out of 30 stars."
+  },
+  {
+    "session": "session3",
+    "name": "total_28",
+    "text": "You completed Build and Regroup One with 28 out of 30 stars."
+  },
+  {
+    "session": "session1",
+    "name": "total_29",
+    "text": "29 / 30 stars."
+  },
+  {
+    "session": "session2",
+    "name": "total_29",
+    "text": "You completed Regrouping with 29 out of 30 stars."
+  },
+  {
+    "session": "session3",
+    "name": "total_29",
+    "text": "You completed Build and Regroup One with 29 out of 30 stars."
+  },
+  {
+    "session": "session1",
+    "name": "total_30",
+    "text": "30 / 30 stars."
+  },
+  {
+    "session": "session2",
+    "name": "total_30",
+    "text": "You completed Regrouping with 30 out of 30 stars."
+  },
+  {
+    "session": "session3",
+    "name": "total_30",
+    "text": "You completed Build and Regroup One with 30 out of 30 stars."
+  },
+  {
+    "session": "session1",
+    "name": "simulate_total_0",
+    "text": "Simulate: 0 / 15."
+  },
+  {
+    "session": "session1",
+    "name": "play_total_0",
+    "text": "Play: 0 / 15."
+  },
+  {
+    "session": "session2",
+    "name": "simulate_total_0",
+    "text": "Simulate: 0 out of 15."
+  },
+  {
+    "session": "session2",
+    "name": "play_total_0",
+    "text": "Play: 0 out of 15."
+  },
+  {
+    "session": "session1",
+    "name": "simulate_total_1",
+    "text": "Simulate: 1 / 15."
+  },
+  {
+    "session": "session1",
+    "name": "play_total_1",
+    "text": "Play: 1 / 15."
+  },
+  {
+    "session": "session2",
+    "name": "simulate_total_1",
+    "text": "Simulate: 1 out of 15."
+  },
+  {
+    "session": "session2",
+    "name": "play_total_1",
+    "text": "Play: 1 out of 15."
+  },
+  {
+    "session": "session1",
+    "name": "simulate_total_2",
+    "text": "Simulate: 2 / 15."
+  },
+  {
+    "session": "session1",
+    "name": "play_total_2",
+    "text": "Play: 2 / 15."
+  },
+  {
+    "session": "session2",
+    "name": "simulate_total_2",
+    "text": "Simulate: 2 out of 15."
+  },
+  {
+    "session": "session2",
+    "name": "play_total_2",
+    "text": "Play: 2 out of 15."
+  },
+  {
+    "session": "session1",
+    "name": "simulate_total_3",
+    "text": "Simulate: 3 / 15."
+  },
+  {
+    "session": "session1",
+    "name": "play_total_3",
+    "text": "Play: 3 / 15."
+  },
+  {
+    "session": "session2",
+    "name": "simulate_total_3",
+    "text": "Simulate: 3 out of 15."
+  },
+  {
+    "session": "session2",
+    "name": "play_total_3",
+    "text": "Play: 3 out of 15."
+  },
+  {
+    "session": "session1",
+    "name": "simulate_total_4",
+    "text": "Simulate: 4 / 15."
+  },
+  {
+    "session": "session1",
+    "name": "play_total_4",
+    "text": "Play: 4 / 15."
+  },
+  {
+    "session": "session2",
+    "name": "simulate_total_4",
+    "text": "Simulate: 4 out of 15."
+  },
+  {
+    "session": "session2",
+    "name": "play_total_4",
+    "text": "Play: 4 out of 15."
+  },
+  {
+    "session": "session1",
+    "name": "simulate_total_5",
+    "text": "Simulate: 5 / 15."
+  },
+  {
+    "session": "session1",
+    "name": "play_total_5",
+    "text": "Play: 5 / 15."
+  },
+  {
+    "session": "session2",
+    "name": "simulate_total_5",
+    "text": "Simulate: 5 out of 15."
+  },
+  {
+    "session": "session2",
+    "name": "play_total_5",
+    "text": "Play: 5 out of 15."
+  },
+  {
+    "session": "session1",
+    "name": "simulate_total_6",
+    "text": "Simulate: 6 / 15."
+  },
+  {
+    "session": "session1",
+    "name": "play_total_6",
+    "text": "Play: 6 / 15."
+  },
+  {
+    "session": "session2",
+    "name": "simulate_total_6",
+    "text": "Simulate: 6 out of 15."
+  },
+  {
+    "session": "session2",
+    "name": "play_total_6",
+    "text": "Play: 6 out of 15."
+  },
+  {
+    "session": "session1",
+    "name": "simulate_total_7",
+    "text": "Simulate: 7 / 15."
+  },
+  {
+    "session": "session1",
+    "name": "play_total_7",
+    "text": "Play: 7 / 15."
+  },
+  {
+    "session": "session2",
+    "name": "simulate_total_7",
+    "text": "Simulate: 7 out of 15."
+  },
+  {
+    "session": "session2",
+    "name": "play_total_7",
+    "text": "Play: 7 out of 15."
+  },
+  {
+    "session": "session1",
+    "name": "simulate_total_8",
+    "text": "Simulate: 8 / 15."
+  },
+  {
+    "session": "session1",
+    "name": "play_total_8",
+    "text": "Play: 8 / 15."
+  },
+  {
+    "session": "session2",
+    "name": "simulate_total_8",
+    "text": "Simulate: 8 out of 15."
+  },
+  {
+    "session": "session2",
+    "name": "play_total_8",
+    "text": "Play: 8 out of 15."
+  },
+  {
+    "session": "session1",
+    "name": "simulate_total_9",
+    "text": "Simulate: 9 / 15."
+  },
+  {
+    "session": "session1",
+    "name": "play_total_9",
+    "text": "Play: 9 / 15."
+  },
+  {
+    "session": "session2",
+    "name": "simulate_total_9",
+    "text": "Simulate: 9 out of 15."
+  },
+  {
+    "session": "session2",
+    "name": "play_total_9",
+    "text": "Play: 9 out of 15."
+  },
+  {
+    "session": "session1",
+    "name": "simulate_total_10",
+    "text": "Simulate: 10 / 15."
+  },
+  {
+    "session": "session1",
+    "name": "play_total_10",
+    "text": "Play: 10 / 15."
+  },
+  {
+    "session": "session2",
+    "name": "simulate_total_10",
+    "text": "Simulate: 10 out of 15."
+  },
+  {
+    "session": "session2",
+    "name": "play_total_10",
+    "text": "Play: 10 out of 15."
+  },
+  {
+    "session": "session1",
+    "name": "simulate_total_11",
+    "text": "Simulate: 11 / 15."
+  },
+  {
+    "session": "session1",
+    "name": "play_total_11",
+    "text": "Play: 11 / 15."
+  },
+  {
+    "session": "session2",
+    "name": "simulate_total_11",
+    "text": "Simulate: 11 out of 15."
+  },
+  {
+    "session": "session2",
+    "name": "play_total_11",
+    "text": "Play: 11 out of 15."
+  },
+  {
+    "session": "session1",
+    "name": "simulate_total_12",
+    "text": "Simulate: 12 / 15."
+  },
+  {
+    "session": "session1",
+    "name": "play_total_12",
+    "text": "Play: 12 / 15."
+  },
+  {
+    "session": "session2",
+    "name": "simulate_total_12",
+    "text": "Simulate: 12 out of 15."
+  },
+  {
+    "session": "session2",
+    "name": "play_total_12",
+    "text": "Play: 12 out of 15."
+  },
+  {
+    "session": "session1",
+    "name": "simulate_total_13",
+    "text": "Simulate: 13 / 15."
+  },
+  {
+    "session": "session1",
+    "name": "play_total_13",
+    "text": "Play: 13 / 15."
+  },
+  {
+    "session": "session2",
+    "name": "simulate_total_13",
+    "text": "Simulate: 13 out of 15."
+  },
+  {
+    "session": "session2",
+    "name": "play_total_13",
+    "text": "Play: 13 out of 15."
+  },
+  {
+    "session": "session1",
+    "name": "simulate_total_14",
+    "text": "Simulate: 14 / 15."
+  },
+  {
+    "session": "session1",
+    "name": "play_total_14",
+    "text": "Play: 14 / 15."
+  },
+  {
+    "session": "session2",
+    "name": "simulate_total_14",
+    "text": "Simulate: 14 out of 15."
+  },
+  {
+    "session": "session2",
+    "name": "play_total_14",
+    "text": "Play: 14 out of 15."
+  },
+  {
+    "session": "session1",
+    "name": "simulate_total_15",
+    "text": "Simulate: 15 / 15."
+  },
+  {
+    "session": "session1",
+    "name": "play_total_15",
+    "text": "Play: 15 / 15."
+  },
+  {
+    "session": "session2",
+    "name": "simulate_total_15",
+    "text": "Simulate: 15 out of 15."
+  },
+  {
+    "session": "session2",
+    "name": "play_total_15",
+    "text": "Play: 15 out of 15."
+  },
+  {
+    "session": "session2",
+    "name": "well_done",
+    "text": "Well done, Math Explorer!"
+  },
+  {
+    "session": "session3",
+    "name": "well_done",
+    "text": "Well done!"
+  },
+  {
+    "session": "session6",
+    "name": "explore_easy_selection",
+    "text": "You chose Easy: 57 minus 4. Tap Start Challenge when you are ready."
+  },
+  {
+    "session": "session6",
+    "name": "explore_easy_intro",
+    "text": "Let us try the Easy challenge: 57 minus 4. You have five tens and seven ones. Take away four ones, then count what remains."
+  },
+  {
+    "session": "session6",
+    "name": "explore_easy_hint",
+    "text": "Keep the five tens. Take away four of the seven ones. Count the ones left."
+  },
+  {
+    "session": "session6",
+    "name": "explore_easy_retry",
+    "text": "Good try! Look at the seven ones again. Take away four ones, then check your tens and ones."
+  },
+  {
+    "session": "session6",
+    "name": "explore_easy_correct",
+    "text": "Great job! Five tens and three ones make 53. So, 57 minus 4 equals 53."
+  },
+  {
+    "session": "session6",
+    "name": "explore_medium_selection",
+    "text": "You chose Medium: 68 minus 32. Tap Start Challenge when you are ready."
+  },
+  {
+    "session": "session6",
+    "name": "explore_medium_intro",
+    "text": "Let us try the Medium challenge: 68 minus 32. Line up the tens and ones. Take away two ones first, then take away three tens."
+  },
+  {
+    "session": "session6",
+    "name": "explore_medium_hint",
+    "text": "Eight ones are enough to take away two ones. No regrouping is needed. Then subtract three tens from six tens."
+  },
+  {
+    "session": "session6",
+    "name": "explore_medium_retry",
+    "text": "Good try! Check each place. Subtract two ones from eight ones, then subtract three tens from six tens."
+  },
+  {
+    "session": "session6",
+    "name": "explore_medium_correct",
+    "text": "Well done! Three tens and six ones make 36. So, 68 minus 32 equals 36."
+  },
+  {
+    "session": "session6",
+    "name": "explore_challenge_selection",
+    "text": "You chose Challenge: 42 minus 19. Tap Start Challenge when you are ready."
+  },
+  {
+    "session": "session6",
+    "name": "explore_challenge_intro",
+    "text": "Let us try the Challenge: 42 minus 19. Two ones are not enough to take away nine ones. Exchange one ten for ten ones first."
+  },
+  {
+    "session": "session6",
+    "name": "explore_challenge_hint",
+    "text": "Exchange one ten. Now you have three tens and twelve ones. Take away nine ones, then take away one ten."
+  },
+  {
+    "session": "session6",
+    "name": "explore_challenge_retry",
+    "text": "Keep trying! Check the exchange first. Subtract nine ones from twelve ones, then subtract one ten from three tens."
+  },
+  {
+    "session": "session6",
+    "name": "explore_challenge_correct",
+    "text": "Wonderful work! Two tens and three ones make 23. So, 42 minus 19 equals 23."
+  },
+  {
+    "session": "session6",
+    "name": "explore_exchanged",
+    "text": "You exchanged one ten for ten ones. Now 42 has three tens and twelve ones. Take away nine ones."
+  },
+  {
+    "session": "session6",
+    "name": "explore_medium_tens",
+    "text": "You have taken away two ones. Now take away three tens."
+  },
+  {
+    "session": "session6",
+    "name": "explore_challenge_tens",
+    "text": "You have taken away nine ones. Now take away one ten."
+  },
+  {
+    "session": "session6",
+    "name": "explore_count",
+    "text": "Count the tens and ones left. Enter your answer, or tap Check Answer to check your blocks."
+  },
+  {
+    "session": "session6",
+    "name": "explore_answer_needed",
+    "text": "Enter one digit for tens and one digit for ones, or finish taking away the blocks first."
+  },
+  {
+    "session": "session6",
+    "name": "explore_ones_first",
+    "text": "Subtract the ones first. Then subtract the tens."
+  },
+  {
+    "session": "session6",
+    "name": "explore_exchange_first",
+    "text": "Exchange one ten first. Two ones are not enough to take away nine ones."
+  },
+  {
+    "session": "session6",
+    "name": "explore_enough_ones",
+    "text": "You have taken away enough ones. Now check the tens."
+  },
+  {
+    "session": "session6",
+    "name": "explore_keep_tens",
+    "text": "Keep the remaining tens. Count your answer."
+  },
+  {
+    "session": "session6",
+    "name": "explore_try_first",
+    "text": "Try an answer first. Then you can listen to the explanation."
+  },
+  {
+    "session": "session7",
+    "name": "practice2_missing_simulate",
+    "text": "Complete 46 minus the missing number equals 21. What number goes in the box?"
+  },
+  {
+    "session": "session7",
+    "name": "practice2_missing_play",
+    "text": "44 minus the missing number equals 19. What number goes in the box?"
+  },
+  {
+    "session": "session7",
+    "name": "practice2_select_first",
+    "text": "Choose one solution, then tap Check My Choice."
+  },
+  {
+    "session": "session7",
+    "name": "practice2_explore_correct",
+    "text": "Good thinking! The first solution contains an error. Tap Show Correction to review the steps."
+  },
+  {
+    "session": "session7",
+    "name": "practice2_explore_retry",
+    "text": "That solution is correct. Look at the other cards, or tap Show Correction to review the error."
+  },
+  {
+    "session": "session7",
+    "name": "practice2_play_locked",
+    "text": "Try the problem on your own first. You can review an explanation after answering."
+  },
+  {
+    "session": "session7",
+    "name": "practice2_input_needed",
+    "text": "Enter two digits before you check your answer."
+  },
+  {
+    "session": "session8",
+    "name": "guided_worked_1",
+    "text": "Exchange one ten: 53 becomes 4 tens and 13 ones. Thirteen minus 7 is 6. Four tens minus 2 tens is 2 tens. There are 26 books remaining."
+  },
+  {
+    "session": "session8",
+    "name": "challenge_worked_1",
+    "text": "Exchange one ten: 56 becomes 4 tens and 16 ones. Sixteen minus 8 is 8. Four tens minus 1 ten is 3 tens. Ana has 38 stickers remaining."
+  },
+  {
+    "session": "session8",
+    "name": "guided_worked_2",
+    "text": "Exchange one ten: 35 becomes 2 tens and 15 ones. Fifteen minus 8 is 7. Two tens remain, so Ben has 27 pesos left."
+  },
+  {
+    "session": "session8",
+    "name": "challenge_worked_2",
+    "text": "Exchange one ten: 82 becomes 7 tens and 12 ones. Twelve minus 5 is 7. Seven tens minus 3 tens is 4 tens. There are 47 books remaining in the library."
+  },
+  {
+    "session": "session8",
+    "name": "guided_worked_3",
+    "text": "Exchange one ten: 62 becomes 5 tens and 12 ones. Twelve minus 8 is 4. Five tens minus 2 tens is 3 tens. There are 34 sheets remaining."
+  },
+  {
+    "session": "session8",
+    "name": "challenge_worked_3",
+    "text": "Exchange one ten: 43 becomes 3 tens and 13 ones. Thirteen minus 7 is 6. Three tens remain, so Carlo has 36 pesos left."
+  },
+  {
+    "session": "session8",
+    "name": "guided_worked_4",
+    "text": "Subtract the ones: 8 minus 5 is 3. Subtract the tens: 4 minus 1 is 3. There are 33 stickers remaining."
+  },
+  {
+    "session": "session8",
+    "name": "challenge_worked_4",
+    "text": "Exchange one ten: 91 becomes 8 tens and 11 ones. Eleven minus 6 is 5. Eight tens minus 4 tens is 4 tens. The farmer has 45 mangoes remaining."
+  },
+  {
+    "session": "session8",
+    "name": "guided_worked_5",
+    "text": "Exchange one ten: 74 becomes 6 tens and 14 ones. Fourteen minus 6 is 8. Six tens minus 3 tens is 3 tens. There are 38 mangoes remaining."
+  },
+  {
+    "session": "session8",
+    "name": "challenge_worked_5",
+    "text": "Exchange one ten: 65 becomes 5 tens and 15 ones. Fifteen minus 7 is 8. Five tens minus 2 tens is 3 tens. The teacher has 38 pencils remaining."
+  }
+]

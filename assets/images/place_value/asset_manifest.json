@@ -1,0 +1,15 @@
+{
+  "session": "place_value",
+  "assets": [
+    {"file": "backgrounds/place_value_background.png", "category": "backgrounds", "size": "941x1672"},
+    {"file": "buttons/back_button.png", "category": "buttons", "size": "172x175"},
+    {"file": "buttons/hint_button.png", "category": "buttons", "size": "586x209"},
+    {"file": "buttons/next_button.png", "category": "buttons", "size": "485x187"},
+    {"file": "buttons/replay_button.png", "category": "buttons", "size": "475x178"},
+    {"file": "status/star_score_badge.png", "category": "status", "size": "262x171"},
+    {"file": "ui_panels/challenge_panel.png", "category": "ui_panels", "size": "600x629"},
+    {"file": "ui_panels/explore_panel.png", "category": "ui_panels", "size": "524x568"},
+    {"file": "ui_panels/learn_panel.png", "category": "ui_panels", "size": "423x430"},
+    {"file": "ui_panels/simulate_panel.png", "category": "ui_panels", "size": "598x612"}
+  ]
+}
