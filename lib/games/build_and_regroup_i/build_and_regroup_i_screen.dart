@@ -156,6 +156,23 @@ class _BuildAndRegroupIScreenState extends State<BuildAndRegroupIScreen> {
   @override
   void initState() {
     super.initState();
+    final d = GameProgress.drafts['build_and_regroup_i'];
+    if (d != null && !GameProgress.canReview('build_and_regroup_i')) {
+      try {
+        stage = BuildRegroupStage.values[d['stage'] as int];
+        stageAccess.highest = d['highest'] as int;
+        attempts.addAll((d['attempts'] as List).map(AnswerAttempt.fromJson));
+        learnPage = d['learnPage'] as int;
+        guidedPage = d['guidedPage'] as int;
+        playPage = d['playPage'] as int;
+        exchangedRod = d['exchangedRod'] as int;
+        exchanged = d['exchanged'] as bool;
+        counted = d['counted'] as bool;
+        removedCubes.addAll((d['removedCubes'] as List).cast<int>());
+        solved.addAll((d['solved'] as List).cast<String>());
+        answers.addAll(Map<String, String>.from(d['answers'] as Map));
+      } catch (_) {}
+    }
     WidgetsBinding.instance.addPostFrameCallback((_) {
       if (mounted) voice.speak(narration);
     });
@@ -163,6 +180,20 @@ class _BuildAndRegroupIScreenState extends State<BuildAndRegroupIScreen> {
 
   @override
   void dispose() {
+    GameProgress.saveDraft('build_and_regroup_i', {
+      'stage': stage.index,
+      'highest': stageAccess.highest,
+      'attempts': attempts.map((a) => a.toJson()).toList(),
+      'learnPage': learnPage,
+      'guidedPage': guidedPage,
+      'playPage': playPage,
+      'exchangedRod': exchangedRod,
+      'exchanged': exchanged,
+      'counted': counted,
+      'removedCubes': removedCubes.toList(),
+      'solved': solved.toList(),
+      'answers': Map.of(answers),
+    });
     voice.dispose();
     super.dispose();
   }
@@ -815,6 +846,7 @@ class _BuildAndRegroupIScreenState extends State<BuildAndRegroupIScreen> {
       82,
       78,
       DragTarget<int>(
+        hitTestBehavior: HitTestBehavior.opaque,
         key: const ValueKey('exchange-target'),
         onWillAcceptWithDetails: (details) =>
             !exchanged && details.data >= 0 && details.data < 6,
@@ -853,6 +885,8 @@ class _BuildAndRegroupIScreenState extends State<BuildAndRegroupIScreen> {
             key: ValueKey('ten:$i'),
             onTap: exchanged ? null : () => exchange(i),
             child: Draggable<int>(
+              // Test the finger position, independent of where the block was grabbed.
+              dragAnchorStrategy: pointerDragAnchorStrategy,
               data: i,
               maxSimultaneousDrags: exchanged ? 0 : 1,
               feedback: const SizedBox(

@@ -30,6 +30,7 @@ class BaseTenBlocks extends StatelessWidget {
     VoidCallback? onTap,
     VoidCallback? onAdd,
   ) => DragTarget<int>(
+    hitTestBehavior: HitTestBehavior.opaque,
     onWillAcceptWithDetails: (details) =>
         onAdd != null && details.data == (rod ? 10 : 1),
     onAcceptWithDetails: (_) => onAdd?.call(),

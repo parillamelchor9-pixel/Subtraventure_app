@@ -159,9 +159,9 @@ class LocalSynthesisTests(unittest.TestCase):
                 self.assertEqual(call.kwargs['speed'], .88)
             spoken = encode.call_args_list[0].args[0]
             question = encode.call_args_list[1].args[0]
-            self.assertEqual(len(spoken), int(24000 * .06) + 100 + int(24000 * .12) + 200 + int(24000 * .30))
-            self.assertGreater(len(question), len(spoken))
-            self.assertTrue(np.all(question[-int(24000 * .45):] == 0))
+            self.assertEqual(len(spoken), int(24000 * .06) + 100 + int(24000 * .12) + 200 + int(24000 * .10))
+            self.assertEqual(len(question), len(spoken))
+            self.assertTrue(np.all(question[-int(24000 * .10):] == 0))
 
     def test_empty_model_output_does_not_create_mp3(self):
         factory = MagicMock()

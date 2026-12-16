@@ -131,10 +131,10 @@ class TeacherAudioService extends ChangeNotifier with WidgetsBindingObserver {
       _clips = files;
       _position = 0;
       // Validate all clips before creating a native player or reading partial instructions.
-      for (final path in files) {
-        await _bundle.load('assets/$path');
-        if (_disposed || request != _request) return;
-      }
+      await Future.wait(
+        files.toSet().map((path) => _bundle.load('assets/$path')),
+      );
+      if (_disposed || request != _request) return;
       await _audio.setReleaseMode(ReleaseMode.stop);
       await _audio.setVolume(volume.clamp(0, 1));
       await _start(request);
@@ -152,7 +152,6 @@ class TeacherAudioService extends ChangeNotifier with WidgetsBindingObserver {
       return;
     }
     final path = _clips[_position];
-    await _bundle.load('assets/$path');
     if (_disposed || request != _request) return;
     await _audio.play(AssetSource(path));
     if (_disposed || request != _request) return;
@@ -194,7 +193,11 @@ class TeacherAudioService extends ChangeNotifier with WidgetsBindingObserver {
 
   @override
   void didChangeAppLifecycleState(AppLifecycleState state) {
-    if (state != AppLifecycleState.resumed) unawaited(stop());
+    if (state == AppLifecycleState.resumed) {
+      if (paused) unawaited(resume());
+    } else if (speaking) {
+      unawaited(pause());
+    }
   }
 
   @override

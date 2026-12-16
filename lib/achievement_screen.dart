@@ -70,7 +70,7 @@ class _AchievementScreenState extends State<AchievementScreen>
 
   Widget _buildAchievements(BuildContext context) {
     final completed = _badges
-        .where((badge) => GameProgress.results.containsKey(badge.lessonId))
+        .where((badge) => GameProgress.achievementUnlocked(badge.lessonId))
         .length;
     return Scaffold(
       backgroundColor: const Color(0xff40c4ed),
@@ -176,7 +176,7 @@ class _AchievementScreenState extends State<AchievementScreen>
                           return _badge(
                             badge,
                             index,
-                            GameProgress.results.containsKey(badge.lessonId),
+                            GameProgress.achievementUnlocked(badge.lessonId),
                           );
                         },
                       ),
@@ -265,7 +265,7 @@ class _AchievementScreenState extends State<AchievementScreen>
     final lesson = lessons.firstWhere((item) => item.id == badge.lessonId);
     final title = lesson.title;
     final suffix = unlocked ? 'unlocked' : badge.lockSuffix;
-    final score = GameProgress.results[badge.lessonId]?.totalStars;
+    final score = GameProgress.achievementStars(badge.lessonId);
     final VoidCallback? retry = unlocked && !_opening
         ? () => _retake(badge.lessonId)
         : null;

@@ -142,6 +142,8 @@ class _ExploreActivityState extends State<ExploreActivity> {
   Widget _supply(bool rod) => Column(
     children: [
       Draggable<int>(
+        // Test the finger position, independent of where the block was grabbed.
+        dragAnchorStrategy: pointerDragAnchorStrategy,
         data: rod ? 10 : 1,
         feedback: Material(
           color: Colors.transparent,

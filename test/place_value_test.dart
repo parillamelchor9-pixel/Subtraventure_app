@@ -77,11 +77,16 @@ void main() {
         findsOneWidget,
       );
       for (final target in [34, 58, 74, 69, 82]) {
-        for (var i = 0; i < target ~/ 10; i++) {
-          await dragPlaceValueBlock(tester, ten: true);
-        }
-        for (var i = 0; i < target % 10; i++) {
-          await dragPlaceValueBlock(tester, ten: false);
+        if ([58, 74, 69].contains(target)) {
+          final answer = {58: '5 tens', 74: '74', 69: '60'}[target]!;
+          await press(find.byKey(ValueKey('answer:$answer')));
+        } else {
+          for (var i = 0; i < target ~/ 10; i++) {
+            await dragPlaceValueBlock(tester, ten: true);
+          }
+          for (var i = 0; i < target % 10; i++) {
+            await dragPlaceValueBlock(tester, ten: false);
+          }
         }
         await press(find.byTooltip('Check'));
         expect(

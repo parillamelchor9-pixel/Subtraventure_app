@@ -51,3 +51,7 @@ Upstream references:
 Before changing scripts, save a copy of assets/audio/narration_index.json. After exporting the new authored dialogue, use --refresh-from-index with that saved index. Only clips whose script mapping changed are regenerated; already refreshed clips resume from their matching source text and MP3 hash in tools/teacher_audio_receipts.json. --guide-only selects teacher dialogue, question prompts, and corrective explanations. Default runs still skip existing MP3s.
 
 Run tools/audit_guide_narration.py with the guide DOCX path after exporting the authored text. The audit treats the document as reference data, reports wording and answer-key differences, and records two documented paper typos without teaching an incorrect answer. See docs/NARRATION_GUIDE_REVIEW.md for PowerShell commands and verification limits.
+
+## Narration pause timing
+
+Teacher clips preserve their spoken speed and pitch. Silent leading/trailing padding longer than 200 ms is reduced to 100 ms; silent internal gaps longer than 750 ms retain 350 ms of breathing room. The generator applies this before MP3 encoding. This keeps sequential instructions moving while the teacher animation follows the playback state. Existing bundled narration has been processed with the same thresholds. Music and sound effects are untouched.

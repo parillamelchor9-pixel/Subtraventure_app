@@ -523,6 +523,8 @@ class PracticeBlockModel extends StatelessWidget {
         key: ValueKey('practice-${rod ? 'ten' : 'one'}-$index'),
         onTap: () => rod ? onTen?.call(index) : onOne?.call(index),
         child: Draggable<int>(
+          // Test the finger position, independent of where the block was grabbed.
+          dragAnchorStrategy: pointerDragAnchorStrategy,
           data: rod ? index : 100 + index,
           maxSimultaneousDrags: active ? 1 : 0,
           feedback: Material(color: Colors.transparent, child: piece),

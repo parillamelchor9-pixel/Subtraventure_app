@@ -105,11 +105,42 @@ def expressive_text(text):
     return text
 
 
+def shorten_silent_pauses(samples, numpy):
+    """Keep breathing room without stretching gaps or changing spoken samples."""
+    samples = numpy.asarray(samples, dtype=numpy.float32).reshape(-1)
+    step = SAMPLE_RATE // 50
+    quiet = [numpy.sqrt(numpy.mean(samples[i:i + step] ** 2)) < .0032
+             for i in range(0, len(samples), step)]
+    cuts = []
+    start = None
+    for i, silent in enumerate(quiet + [False]):
+        if silent and start is None:
+            start = i
+        if not silent and start is not None:
+            a, b = start * step, min(i * step, len(samples))
+            start = None
+            edge = a == 0 or b == len(samples)
+            if b - a <= SAMPLE_RATE * (.20 if edge else .75):
+                continue
+            keep = int(SAMPLE_RATE * (.10 if edge else .35))
+            cuts.append((a if a == 0 else a + (keep if b == len(samples) else keep // 2),
+                         b if b == len(samples) else b - (keep if a == 0 else keep // 2)))
+    if not cuts:
+        return samples
+    chunks, position = [], 0
+    for a, b in cuts:
+        chunks.append(samples[position:a])
+        position = b
+    chunks.append(samples[position:])
+    return numpy.concatenate(chunks)
+
+
 def encode_mp3(samples, numpy, lameenc):
     """Encode native 24 kHz mono samples locally, without an FFmpeg process."""
     samples = numpy.asarray(samples, dtype=numpy.float32).reshape(-1)
     if not samples.size or not numpy.isfinite(samples).all():
         raise RuntimeError('Kokoro returned empty or invalid audio.')
+    samples = shorten_silent_pauses(samples, numpy)
     pcm = (numpy.clip(samples, -1, 1) * 32767).astype('<i2').tobytes()
     encoder = lameenc.Encoder()
     encoder.set_bit_rate(128)
@@ -165,7 +196,7 @@ class LocalTeacherSynthesizer:
             raise RuntimeError(f'Kokoro returned no speech for {job["path"]}.')
         # Explicit silence survives the app's sequential MP3 playback.
         # Questions get a little more thinking space; no spoken pause labels.
-        tail_seconds = .45 if text.endswith('?') else .30
+        tail_seconds = .10
         padded = self.numpy.concatenate([
             self.numpy.zeros(int(SAMPLE_RATE * .06), dtype=self.numpy.float32),
             *chunks,

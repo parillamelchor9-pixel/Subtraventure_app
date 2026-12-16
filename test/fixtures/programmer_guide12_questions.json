@@ -1,0 +1,445 @@
+{
+  "source": "SubtraVenture_Programmer_Guide12.docx",
+  "document_corrections": [
+    {
+      "session": 5,
+      "prompt": "Does 48 − 6 require regrouping?",
+      "paper": "Yes; answer 42",
+      "corrected": "No; answer 42",
+      "reason": "8 ones are enough to subtract 6 ones."
+    },
+    {
+      "session": 6,
+      "prompt": "What is 42 − 19?",
+      "paper": "23  ss",
+      "corrected": "23",
+      "reason": "Stray letters after the numeric answer."
+    }
+  ],
+  "sessions": [
+    {
+      "session": 1,
+      "questions": {
+        "simulate": [
+          {
+            "prompt": "In 47, how many tens are there?",
+            "answer": "4 tens"
+          },
+          {
+            "prompt": "In 47, how many ones are there?",
+            "answer": "7 ones"
+          },
+          {
+            "prompt": "What is the value of 6 in 63?",
+            "answer": "60"
+          },
+          {
+            "prompt": "What is the value of 3 in 63?",
+            "answer": "3"
+          },
+          {
+            "prompt": "What number is made by 5 tens and 2 ones?",
+            "answer": "52"
+          }
+        ],
+        "play": [
+          {
+            "prompt": "Represent 34 using tens and ones.",
+            "answer": "3 tens and 4 ones"
+          },
+          {
+            "prompt": "How many tens are in 58?",
+            "answer": "5 tens"
+          },
+          {
+            "prompt": "What number is made by 7 tens and 4 ones?",
+            "answer": "74"
+          },
+          {
+            "prompt": "What is the value of 6 in 69?",
+            "answer": "60"
+          },
+          {
+            "prompt": "Which representation shows 82 correctly?",
+            "answer": "8 tens and 2 ones"
+          }
+        ]
+      }
+    },
+    {
+      "session": 2,
+      "questions": {
+        "simulate": [
+          {
+            "prompt": "How many ones are in one ten?",
+            "answer": "10"
+          },
+          {
+            "prompt": "In 42, how many tens and ones are there before regrouping?",
+            "answer": "4 tens and 2 ones"
+          },
+          {
+            "prompt": "After exchanging one ten, how many tens remain?",
+            "answer": "3 tens"
+          },
+          {
+            "prompt": "After exchanging one ten, how many ones do we have?",
+            "answer": "12 ones"
+          },
+          {
+            "prompt": "What is 42 − 7?",
+            "answer": "35"
+          }
+        ],
+        "play": [
+          {
+            "prompt": "Does 35 − 4 need regrouping?",
+            "answer": "No regrouping"
+          },
+          {
+            "prompt": "Does 42 − 7 need regrouping?",
+            "answer": "Regroup"
+          },
+          {
+            "prompt": "Does 56 − 3 need regrouping?",
+            "answer": "No regrouping"
+          },
+          {
+            "prompt": "Does 61 − 8 need regrouping?",
+            "answer": "Regroup"
+          },
+          {
+            "prompt": "Does 74 − 2 need regrouping?",
+            "answer": "No regrouping"
+          }
+        ]
+      }
+    },
+    {
+      "session": 3,
+      "questions": {
+        "simulate": [
+          {
+            "prompt": "What is 42 − 7?",
+            "answer": "35"
+          },
+          {
+            "prompt": "What do we exchange when 2 ones are not enough to subtract 7?",
+            "answer": "One ten"
+          },
+          {
+            "prompt": "After regrouping 53, how many ones do we have?",
+            "answer": "13"
+          },
+          {
+            "prompt": "What is 53 − 6?",
+            "answer": "47"
+          },
+          {
+            "prompt": "What is 61 − 8?",
+            "answer": "53"
+          }
+        ],
+        "play": [
+          {
+            "prompt": "32 − 5",
+            "answer": "27"
+          },
+          {
+            "prompt": "41 − 6",
+            "answer": "35"
+          },
+          {
+            "prompt": "54 − 8",
+            "answer": "46"
+          },
+          {
+            "prompt": "63 − 7",
+            "answer": "56"
+          },
+          {
+            "prompt": "72 − 9",
+            "answer": "63"
+          }
+        ]
+      }
+    },
+    {
+      "session": 4,
+      "questions": {
+        "simulate": [
+          {
+            "prompt": "What is 52 − 27?",
+            "answer": "25"
+          },
+          {
+            "prompt": "In 64 − 28, how many ones do we have after regrouping?",
+            "answer": "14"
+          },
+          {
+            "prompt": "What is 64 − 28?",
+            "answer": "36"
+          },
+          {
+            "prompt": "In 43 − 18, how many tens remain immediately after exchanging one ten?",
+            "answer": "3 tens"
+          },
+          {
+            "prompt": "What is 43 − 18?",
+            "answer": "25"
+          }
+        ],
+        "play": [
+          {
+            "prompt": "42 − 17",
+            "answer": "25"
+          },
+          {
+            "prompt": "53 − 26",
+            "answer": "27"
+          },
+          {
+            "prompt": "61 − 34",
+            "answer": "27"
+          },
+          {
+            "prompt": "72 − 45",
+            "answer": "27"
+          },
+          {
+            "prompt": "84 − 37",
+            "answer": "47"
+          }
+        ]
+      }
+    },
+    {
+      "session": 5,
+      "questions": {
+        "simulate": [
+          {
+            "prompt": "Does 48 − 6 require regrouping?",
+            "answer": "No; answer 42"
+          },
+          {
+            "prompt": "Does 67 − 25 require regrouping?",
+            "answer": "No; answer 42"
+          },
+          {
+            "prompt": "What is 53 − 28?",
+            "answer": "25"
+          },
+          {
+            "prompt": "What is 76 − 42?",
+            "answer": "34"
+          },
+          {
+            "prompt": "What is 82 − 37?",
+            "answer": "45"
+          },
+          {
+            "prompt": "What is 35 − 9?",
+            "answer": "26"
+          }
+        ],
+        "play": [
+          {
+            "prompt": "48 − 6",
+            "answer": "42"
+          },
+          {
+            "prompt": "67 − 25",
+            "answer": "42"
+          },
+          {
+            "prompt": "53 − 28",
+            "answer": "25"
+          },
+          {
+            "prompt": "76 − 42",
+            "answer": "34"
+          },
+          {
+            "prompt": "82 − 37",
+            "answer": "45"
+          },
+          {
+            "prompt": "35 − 9",
+            "answer": "26"
+          },
+          {
+            "prompt": "91 − 46",
+            "answer": "45"
+          },
+          {
+            "prompt": "64 − 31",
+            "answer": "33"
+          }
+        ]
+      }
+    },
+    {
+      "session": 6,
+      "questions": {
+        "simulate": [
+          {
+            "prompt": "What is 57 − 4?",
+            "answer": "53"
+          },
+          {
+            "prompt": "What is 68 − 32?",
+            "answer": "36"
+          },
+          {
+            "prompt": "What is 42 − 19?",
+            "answer": "23"
+          },
+          {
+            "prompt": "What is 75 − 27?",
+            "answer": "48"
+          },
+          {
+            "prompt": "What is 86 − 43?",
+            "answer": "43"
+          },
+          {
+            "prompt": "What is 63 − 8?",
+            "answer": "55"
+          }
+        ],
+        "play": [
+          {
+            "prompt": "57 − 4",
+            "answer": "53"
+          },
+          {
+            "prompt": "68 − 32",
+            "answer": "36"
+          },
+          {
+            "prompt": "42 − 19",
+            "answer": "23"
+          },
+          {
+            "prompt": "75 − 27",
+            "answer": "48"
+          },
+          {
+            "prompt": "86 − 43",
+            "answer": "43"
+          },
+          {
+            "prompt": "63 − 8",
+            "answer": "55"
+          }
+        ]
+      }
+    },
+    {
+      "session": 7,
+      "questions": {
+        "simulate": [
+          {
+            "prompt": "What is 61 − 26?",
+            "answer": "35"
+          },
+          {
+            "prompt": "What is 83 − 41?",
+            "answer": "42"
+          },
+          {
+            "prompt": "What is 54 − 19?",
+            "answer": "35"
+          },
+          {
+            "prompt": "What is 72 − 38?",
+            "answer": "34"
+          },
+          {
+            "prompt": "Complete 46 − □ = 21.",
+            "answer": "25"
+          },
+          {
+            "prompt": "Is 63 − 28 = 45 correct?",
+            "answer": "No; the correct answer is 35"
+          }
+        ],
+        "play": [
+          {
+            "prompt": "74 − 6",
+            "answer": "68"
+          },
+          {
+            "prompt": "65 − 23",
+            "answer": "42"
+          },
+          {
+            "prompt": "53 − 27",
+            "answer": "26"
+          },
+          {
+            "prompt": "81 − 46",
+            "answer": "35"
+          },
+          {
+            "prompt": "92 − 51",
+            "answer": "41"
+          },
+          {
+            "prompt": "44 − □ = 19",
+            "answer": "25"
+          }
+        ]
+      }
+    },
+    {
+      "session": 8,
+      "questions": {
+        "simulate": [
+          {
+            "prompt": "There are 53 books on a shelf. Twenty-seven are borrowed. How many remain?",
+            "answer": "26 books"
+          },
+          {
+            "prompt": "Ben has 35 pesos and spends 8 pesos. How much is left?",
+            "answer": "27 pesos"
+          },
+          {
+            "prompt": "A class has 62 sheets of paper and uses 28. How many remain?",
+            "answer": "34 sheets"
+          },
+          {
+            "prompt": "A basket contains 48 stickers. Fifteen are given away. How many remain?",
+            "answer": "33 stickers"
+          },
+          {
+            "prompt": "A store has 74 mangoes and sells 36. How many remain?",
+            "answer": "38 mangoes"
+          }
+        ],
+        "play": [
+          {
+            "prompt": "Ana has 56 stickers and gives 18 to a friend. How many remain?",
+            "answer": "38 stickers"
+          },
+          {
+            "prompt": "A library has 82 books and learners borrow 35. How many remain?",
+            "answer": "47 books"
+          },
+          {
+            "prompt": "Carlo has 43 pesos and spends 7. How much remains?",
+            "answer": "36 pesos"
+          },
+          {
+            "prompt": "A farmer picks 91 mangoes and sells 46. How many remain?",
+            "answer": "45 mangoes"
+          },
+          {
+            "prompt": "A teacher has 65 pencils and gives 27 to pupils. How many remain?",
+            "answer": "38 pencils"
+          }
+        ]
+      }
+    }
+  ]
+}

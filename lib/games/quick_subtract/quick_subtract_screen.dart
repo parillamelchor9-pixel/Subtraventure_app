@@ -86,6 +86,26 @@ class _QuickSubtractScreenState extends State<QuickSubtractScreen> {
   @override
   void initState() {
     super.initState();
+    final d = GameProgress.drafts['quick_subtract'];
+    if (d != null && !GameProgress.canReview('quick_subtract')) {
+      try {
+        stage = QuickStage.values[d['stage'] as int];
+        stageAccess.highest = d['highest'] as int;
+        attempts.addAll((d['attempts'] as List).map(AnswerAttempt.fromJson));
+        page = d['page'] as int;
+        index = d['index'] as int;
+        methods.addAll(
+          (d['methods'] as Map).map(
+            (k, v) => MapEntry(int.parse(k as String), v as bool),
+          ),
+        );
+        strategies.addAll(
+          (d['strategies'] as Map).map(
+            (k, v) => MapEntry(int.parse(k as String), v as bool),
+          ),
+        );
+      } catch (_) {}
+    }
     WidgetsBinding.instance.addPostFrameCallback((_) {
       if (mounted) _speak();
     });
@@ -105,6 +125,15 @@ class _QuickSubtractScreenState extends State<QuickSubtractScreen> {
   void _speak() => _say(narration);
   @override
   void dispose() {
+    GameProgress.saveDraft('quick_subtract', {
+      'stage': stage.index,
+      'highest': stageAccess.highest,
+      'attempts': attempts.map((a) => a.toJson()).toList(),
+      'page': page,
+      'index': index,
+      'methods': methods.map((k, v) => MapEntry(k.toString(), v)),
+      'strategies': strategies.map((k, v) => MapEntry(k.toString(), v)),
+    });
     voice.dispose();
     super.dispose();
   }

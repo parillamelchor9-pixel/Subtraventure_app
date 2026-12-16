@@ -169,13 +169,34 @@ class GameResult {
 
 /// Completed lessons restore map unlocks, badges, scores, and response history.
 class GameProgress {
+  // Temporary UI review only; never written to saved lesson results.
+  static bool reviewAllSessions = false;
+  static void setSessionReview(bool enabled) {
+    if (reviewAllSessions == enabled) return;
+    reviewAllSessions = enabled;
+    changes.value++;
+  }
+
+  static bool achievementUnlocked(String lessonId) =>
+      reviewAllSessions || results.containsKey(lessonId);
+  static int? achievementStars(String lessonId) =>
+      reviewAllSessions ? 30 : results[lessonId]?.totalStars;
+
+  static final drafts = <String, Map<String, dynamic>>{};
+  static void saveDraft(String id, Map<String, dynamic> value) {
+    drafts[id] = value;
+    _saveProgress();
+  }
+
   static final results = <String, GameResult>{};
   static final changes = ValueNotifier<int>(0);
   static final activeRetakes = <String>{};
   static bool canReview(String lessonId) =>
+      reviewAllSessions ||
       results.containsKey(lessonId) && !activeRetakes.contains(lessonId);
 
   static void startRetake(String lessonId) {
+    drafts.remove(lessonId);
     if (!results.containsKey(lessonId) || !activeRetakes.add(lessonId)) return;
     _saveProgress();
   }
@@ -187,6 +208,8 @@ class GameProgress {
   /// Called before the first screen, so the map never renders stale locks.
   static Future<void> initialize({SharedPreferencesAsync? preferences}) async {
     await _saveQueue;
+    reviewAllSessions = false;
+    drafts.clear();
     results.clear();
     activeRetakes.clear();
     try {
@@ -194,6 +217,13 @@ class GameProgress {
       final stored = await _preferences!.getString(storageKey);
       if (stored == null) return;
       final decoded = jsonDecode(stored);
+      if (decoded is Map && decoded['drafts'] is Map) {
+        for (final e in (decoded['drafts'] as Map).entries) {
+          if (e.key is String && e.value is Map) {
+            drafts[e.key as String] = Map<String, dynamic>.from(e.value as Map);
+          }
+        }
+      }
       if (decoded case {
         'version': 1,
         'results': final Map<String, dynamic> saved,
@@ -235,6 +265,7 @@ class GameProgress {
     if (preferences == null) return;
     final snapshot = jsonEncode({
       'version': 1,
+      'drafts': drafts,
       'results': results.map((id, value) => MapEntry(id, value.toJson())),
       'activeRetakes': activeRetakes.toList(),
     });

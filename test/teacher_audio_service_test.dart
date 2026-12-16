@@ -166,7 +166,7 @@ void main() {
   );
 
   test(
-    'zero volume and mute suppress playback; backgrounding stops it',
+    'zero volume and mute suppress playback; backgrounding pauses and resumes it',
     () async {
       for (final volume in [0.0, .58]) {
         final player = FakeTeacherPlayer();
@@ -191,7 +191,12 @@ void main() {
       service.didChangeAppLifecycleState(AppLifecycleState.paused);
       await Future<void>.delayed(Duration.zero);
       expect(service.speaking, isFalse);
-      expect(player.calls.last, 'stop');
+      expect(player.calls.last, 'pause');
+      expect(service.paused, isTrue);
+      service.didChangeAppLifecycleState(AppLifecycleState.resumed);
+      await Future<void>.delayed(Duration.zero);
+      expect(service.speaking, isTrue);
+      expect(player.calls.last, 'resume');
       service.dispose();
       await Future<void>.delayed(Duration.zero);
     },

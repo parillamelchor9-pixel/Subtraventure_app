@@ -469,6 +469,8 @@ class _BuildAndRegroupIIScreenState extends State<BuildAndRegroupIIScreen> {
       key: ValueKey('ten:$i'),
       onTap: () => c.tapTen(i),
       child: Draggable<int>(
+        // Test the finger position, independent of where the block was grabbed.
+        dragAnchorStrategy: pointerDragAnchorStrategy,
         data: i,
         maxSimultaneousDrags: c.exploreStep >= 3 && c.exchangedRod == null
             ? 1
@@ -667,6 +669,7 @@ class _BuildAndRegroupIIScreenState extends State<BuildAndRegroupIIScreen> {
         const SizedBox(height: 10),
         if (c.exploreStep >= 3 && c.exchangedRod == null)
           DragTarget<int>(
+            hitTestBehavior: HitTestBehavior.opaque,
             key: const ValueKey('exchange-target'),
             onWillAcceptWithDetails: (details) =>
                 details.data >= 0 && details.data < 4 && c.exchangedRod == null,

@@ -215,11 +215,16 @@ Future<void> runPlaceValue(WidgetTester tester, LessonDefinition lesson) async {
   const targets = [34, 58, 74, 69, 82];
   for (var q = 0; q < targets.length; q++) {
     if (q == 0) await tap(tester, find.byTooltip('Check'));
-    for (var i = 0; i < targets[q] ~/ 10; i++) {
-      await dragPlaceValueBlock(tester, ten: true);
-    }
-    for (var i = 0; i < targets[q] % 10; i++) {
-      await dragPlaceValueBlock(tester, ten: false);
+    if ([1, 2, 3].contains(q)) {
+      final answer = {1: '5 tens', 2: '74', 3: '60'}[q]!;
+      await tap(tester, find.byKey(ValueKey('answer:$answer')));
+    } else {
+      for (var i = 0; i < targets[q] ~/ 10; i++) {
+        await dragPlaceValueBlock(tester, ten: true);
+      }
+      for (var i = 0; i < targets[q] % 10; i++) {
+        await dragPlaceValueBlock(tester, ten: false);
+      }
     }
     await tap(tester, find.byTooltip('Check'));
     expect(

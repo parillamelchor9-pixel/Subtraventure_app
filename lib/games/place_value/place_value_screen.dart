@@ -64,6 +64,13 @@ class _PlaceValueScreenState extends State<PlaceValueScreen> {
   static const buildTargets = [63, 25, 81];
   static const playTargets = [34, 58, 74, 69, 82];
 
+  bool get usesAnswerChoices =>
+      stage == PlaceValueStage.simulate ||
+      stage == PlaceValueStage.play &&
+          !placeValueLesson.play[playPage].answer.contains('tens and');
+  bool get answerChecked =>
+      stage == PlaceValueStage.simulate ? guidedChecked : playChecked;
+
   int get target => stage == PlaceValueStage.play
       ? playTargets[playPage]
       : buildTargets[buildPage];
@@ -75,7 +82,10 @@ class _PlaceValueScreenState extends State<PlaceValueScreen> {
     PlaceValueStage.learn => 'ui_panels/learn_panel.png',
     PlaceValueStage.explore => 'ui_panels/explore_panel.png',
     PlaceValueStage.simulate => 'ui_panels/simulate_panel.png',
-    PlaceValueStage.play => 'ui_panels/challenge_panel.png',
+    PlaceValueStage.play =>
+      usesAnswerChoices
+          ? 'ui_panels/simulate_panel.png'
+          : 'ui_panels/challenge_panel.png',
   };
 
   String get prompt {
@@ -95,6 +105,28 @@ class _PlaceValueScreenState extends State<PlaceValueScreen> {
   @override
   void initState() {
     super.initState();
+    final d = GameProgress.drafts['place_value'];
+    if (d != null && !GameProgress.canReview('place_value')) {
+      try {
+        stage = PlaceValueStage.values[d['stage'] as int];
+        stageAccess.highest = d['highest'] as int;
+        attempts.addAll((d['attempts'] as List).map(AnswerAttempt.fromJson));
+        learnPage = d['learnPage'] as int;
+        buildPage = d['buildPage'] as int;
+        guidedPage = d['guidedPage'] as int;
+        playPage = d['playPage'] as int;
+        exploreTens = d['exploreTens'] as int;
+        exploreOnes = d['exploreOnes'] as int;
+        playTens = d['playTens'] as int;
+        playOnes = d['playOnes'] as int;
+        buildChecked = d['buildChecked'] as bool;
+        guidedChecked = d['guidedChecked'] as bool;
+        playChecked = d['playChecked'] as bool;
+        if (guidedChecked) {
+          choice = placeValueLesson.simulate[guidedPage].answer;
+        }
+      } catch (_) {}
+    }
     WidgetsBinding.instance.addPostFrameCallback((_) {
       if (mounted) _replay();
     });
@@ -102,6 +134,22 @@ class _PlaceValueScreenState extends State<PlaceValueScreen> {
 
   @override
   void dispose() {
+    GameProgress.saveDraft('place_value', {
+      'stage': stage.index,
+      'highest': stageAccess.highest,
+      'attempts': attempts.map((a) => a.toJson()).toList(),
+      'learnPage': learnPage,
+      'buildPage': buildPage,
+      'guidedPage': guidedPage,
+      'playPage': playPage,
+      'exploreTens': exploreTens,
+      'exploreOnes': exploreOnes,
+      'playTens': playTens,
+      'playOnes': playOnes,
+      'buildChecked': buildChecked,
+      'guidedChecked': guidedChecked,
+      'playChecked': playChecked,
+    });
     voice.dispose();
     super.dispose();
   }
@@ -136,6 +184,7 @@ class _PlaceValueScreenState extends State<PlaceValueScreen> {
 
   void _switch(PlaceValueStage next) {
     setState(() {
+      choice = null;
       stage = next;
       showResult = false;
       message = '';
@@ -173,6 +222,7 @@ class _PlaceValueScreenState extends State<PlaceValueScreen> {
 
   void _reset() {
     setState(() {
+      choice = null;
       message = '';
       showResult = false;
       if (stage == PlaceValueStage.explore) {
@@ -216,12 +266,14 @@ class _PlaceValueScreenState extends State<PlaceValueScreen> {
 
   void _check() {
     if (showResult) return;
-    if (stage == PlaceValueStage.simulate) {
-      if (guidedChecked) {
+    if (usesAnswerChoices) {
+      if (answerChecked) {
         _next();
         return;
       }
-      final q = placeValueLesson.simulate[guidedPage];
+      final q = stage == PlaceValueStage.simulate
+          ? placeValueLesson.simulate[guidedPage]
+          : placeValueLesson.play[playPage];
       if (choice == null) {
         setState(() => message = 'Choose an answer, then tap Check.');
         _replay();
@@ -231,8 +283,8 @@ class _PlaceValueScreenState extends State<PlaceValueScreen> {
       final mistakes = currentMistakes + (right ? 0 : 1);
       attempts.add(
         AnswerAttempt(
-          'simulate',
-          guidedPage,
+          stage.name,
+          stage == PlaceValueStage.simulate ? guidedPage : playPage,
           choice!,
           right,
           mistakes: mistakes,
@@ -240,7 +292,12 @@ class _PlaceValueScreenState extends State<PlaceValueScreen> {
         ),
       );
       setState(() {
-        guidedChecked = right;
+        if (stage == PlaceValueStage.simulate) {
+          guidedChecked = right;
+        } else {
+          playChecked = right;
+          playAttempts++;
+        }
         showResult = right;
         message = '${right ? 'Correct!' : 'Try again.'} ${q.explanation}';
       });
@@ -316,6 +373,7 @@ class _PlaceValueScreenState extends State<PlaceValueScreen> {
           if (!playChecked) return;
           if (playPage < playTargets.length - 1) {
             playPage++;
+            choice = null;
             playTens = playOnes = playAttempts = 0;
             playChecked = false;
           } else {
@@ -429,10 +487,9 @@ class _PlaceValueScreenState extends State<PlaceValueScreen> {
                         ),
                         if (stage == PlaceValueStage.learn) ..._learnBoard(),
                         if (stage == PlaceValueStage.explore ||
-                            stage == PlaceValueStage.play)
+                            stage == PlaceValueStage.play && !usesAnswerChoices)
                           ..._buildBoard(),
-                        if (stage == PlaceValueStage.simulate)
-                          ..._simulateBoard(),
+                        if (usesAnswerChoices) ..._simulateBoard(),
                         ..._footer(),
                         if (showResult &&
                             (stage == PlaceValueStage.simulate ||
@@ -761,6 +818,7 @@ class _PlaceValueScreenState extends State<PlaceValueScreen> {
         width: w,
         height: h,
         child: DragTarget<int>(
+          hitTestBehavior: HitTestBehavior.opaque,
           key: ValueKey(ten ? 'tens-column' : 'ones-column'),
           onWillAcceptWithDetails: (details) =>
               _canMoveBlocks &&
@@ -833,6 +891,8 @@ class _PlaceValueScreenState extends State<PlaceValueScreen> {
   Widget _placedBlock(bool ten, int index) => Semantics(
     label: 'Drag ${ten ? 'ten' : 'one'} ${index + 1} back to the tray',
     child: Draggable<int>(
+      // Test the finger position, independent of where the block was grabbed.
+      dragAnchorStrategy: pointerDragAnchorStrategy,
       key: ValueKey('placed-${ten ? 'ten' : 'one'}:$index'),
       data: ten ? -10 : -1,
       maxSimultaneousDrags: _canMoveBlocks ? 1 : 0,
@@ -854,6 +914,7 @@ class _PlaceValueScreenState extends State<PlaceValueScreen> {
         width: w,
         height: h,
         child: DragTarget<int>(
+          hitTestBehavior: HitTestBehavior.opaque,
           key: ValueKey('return-${ten ? 'ten' : 'one'}-tray'),
           onWillAcceptWithDetails: (details) =>
               _canMoveBlocks &&
@@ -879,6 +940,8 @@ class _PlaceValueScreenState extends State<PlaceValueScreen> {
                   (index) => Semantics(
                     label: 'Drag ${ten ? 'a ten' : 'a one'} to its column',
                     child: Draggable<int>(
+                      // Test the finger position, independent of where the block was grabbed.
+                      dragAnchorStrategy: pointerDragAnchorStrategy,
                       key: ValueKey('source-${ten ? 'ten' : 'one'}:$index'),
                       data: ten ? 10 : 1,
                       maxSimultaneousDrags: _canMoveBlocks ? 1 : 0,
@@ -904,15 +967,20 @@ class _PlaceValueScreenState extends State<PlaceValueScreen> {
       );
 
   List<Widget> _simulateBoard() {
-    final q = placeValueLesson.simulate[guidedPage];
-    final number = [47, 47, 63, 63, 52][guidedPage];
+    final playing = stage == PlaceValueStage.play;
+    final q = playing
+        ? placeValueLesson.play[playPage]
+        : placeValueLesson.simulate[guidedPage];
+    final number = playing
+        ? playTargets[playPage]
+        : [47, 47, 63, 63, 52][guidedPage];
     return [
       _textBox(
         260,
         585,
         420,
         58,
-        'GUIDED QUESTION ${guidedPage + 1} / 5',
+        '${playing ? 'CHALLENGE' : 'GUIDED QUESTION'} ${(playing ? playPage : guidedPage) + 1} / 5',
         size: 30,
       ),
       _staticBlocks(105, 768, 340, 280, number ~/ 10, true),
@@ -928,7 +996,7 @@ class _PlaceValueScreenState extends State<PlaceValueScreen> {
             label: q.options[i],
             child: GestureDetector(
               key: ValueKey('answer:${q.options[i]}'),
-              onTap: guidedChecked
+              onTap: answerChecked
                   ? null
                   : () => setState(() {
                       choice = q.options[i];

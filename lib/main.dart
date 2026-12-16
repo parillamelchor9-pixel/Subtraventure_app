@@ -72,6 +72,7 @@ class _MainScreenState extends State<MainScreen>
   @override
   void initState() {
     super.initState();
+    GameProgress.setSessionReview(false);
     WidgetsBinding.instance.addObserver(this);
     final state = WidgetsBinding.instance.lifecycleState;
     _foreground = state == null || state == AppLifecycleState.resumed;
@@ -141,23 +142,7 @@ class _MainScreenState extends State<MainScreen>
   }
 
   bool settings = false;
-  bool _reviewAllSessions = false;
-
-  void _toggleSessionReview() {
-    setState(() => _reviewAllSessions = !_reviewAllSessions);
-    ScaffoldMessenger.of(context)
-      ..hideCurrentSnackBar()
-      ..showSnackBar(
-        SnackBar(
-          content: Text(
-            _reviewAllSessions
-                ? 'All sessions unlocked for UI review'
-                : 'Normal session locks restored',
-          ),
-          duration: const Duration(seconds: 2),
-        ),
-      );
-  }
+  final bool _reviewAllSessions = false;
 
   List<double> draft = [0.65, 0.65, 0.58];
   void close() {
@@ -312,28 +297,6 @@ class _MainScreenState extends State<MainScreen>
                             ),
                           ),
                         ),
-                    if (!settings)
-                      Positioned(
-                        right: 8,
-                        bottom: MediaQuery.paddingOf(context).bottom + 8,
-                        child: IconButton(
-                          key: const ValueKey('toggle-session-review'),
-                          tooltip: _reviewAllSessions
-                              ? 'Restore session locks'
-                              : 'Unlock all sessions for UI review',
-                          onPressed: _toggleSessionReview,
-                          style: IconButton.styleFrom(
-                            foregroundColor: const Color(0x99542100),
-                            minimumSize: const Size(48, 48),
-                          ),
-                          icon: Icon(
-                            _reviewAllSessions
-                                ? Icons.lock_open_rounded
-                                : Icons.lock_outline_rounded,
-                            size: 18,
-                          ),
-                        ),
-                      ),
                   ],
                 ),
               ),

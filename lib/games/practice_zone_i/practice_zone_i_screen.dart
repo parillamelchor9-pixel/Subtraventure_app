@@ -619,6 +619,7 @@ class _PracticeZoneIScreenState extends State<PracticeZoneIScreen> {
                 ),
                 const SizedBox(height: 4),
                 DragTarget<int>(
+                  hitTestBehavior: HitTestBehavior.opaque,
                   key: const ValueKey('practice-drop-zone'),
                   onWillAcceptWithDetails: (d) =>
                       !w.solved &&
