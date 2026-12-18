@@ -23,7 +23,7 @@ Flutter/Dart with `shared_preferences`, `audioplayers`, `flutter_svg`, and `vect
 | --- | --- |
 | `lib/` | Screens, profiles, settings, audio, and game modules |
 | `assets/` | Images, animations, audio, and font notices |
-| `android/`, `ios/`, `web/` | Platform scaffolds |
+| `android/` | Android application and Gradle build configuration |
 | `test/` | Unit, widget, interaction, and layout tests |
 | `tools/` | Asset checks and optional audio/optimization utilities |
 | `.github/` | CI and contribution templates |
@@ -32,7 +32,7 @@ The repository is organized so evaluators can find the implementation in `lib/`,
 
 ## Prerequisites and setup
 
-Validated locally with **Flutter 3.47.4 stable / Dart 3.13.3**; the Dart constraint is `^3.13.3`. Install Git and a device/emulator or Chrome. Android needs the Android SDK and a compatible Java 17 toolchain. iOS needs macOS, Xcode, and CocoaPods. Validate each platform before distribution.
+Validated locally with **Flutter 3.47.4 stable / Dart 3.13.3**; the Dart constraint is `^3.13.3`. This project targets Android APK distribution. Install Git, Flutter, the Android SDK, Android SDK platform/build tools, and a compatible Java 17 toolchain.
 
 ```sh
 git clone https://github.com/parillamelchor9-pixel/Subtraventure_app.git
@@ -40,12 +40,12 @@ cd Subtraventure_app
 flutter doctor
 flutter pub get
 flutter devices
-flutter run
+flutter run -d <android-device-id>
 ```
 
 For a clean evaluation checkout, run `flutter pub get` before any test or build command. The project does not require a backend, account, API key, or database server.
 
-Use `flutter run -d chrome` for web development. On Windows, use your full `flutter.bat` path if Flutter is not on PATH. Keep the lockfile; no dependency upgrades are required for setup.
+On Windows, use your full `flutter.bat` path if Flutter is not on PATH. Keep the lockfile; no dependency upgrades are required for setup.
 
 ## Environment and database
 
@@ -67,9 +67,31 @@ $tests = @(Get-ChildItem test -Recurse -Filter '*_test.dart' | Where-Object { $_
 flutter test --concurrency=2 @tests
 ```
 
-## Builds and assets
+## Build and install the Android APK
 
-`flutter build apk --release --split-per-abi` produces APKs under `build/app/outputs/flutter-apk/`. Current Android configuration uses `com.example.subraventure_app` and debug signing for release builds. Configure an appropriate application ID and private release signing before store distribution; keep keystores and `key.properties` out of Git.
+From the project root:
+
+```powershell
+flutter pub get
+flutter analyze
+flutter build apk --debug
+```
+
+The debug APK is created at `build/app/outputs/flutter-apk/app-debug.apk`. Install it on a connected Android device with:
+
+```powershell
+flutter install
+```
+
+For a smaller release package per CPU architecture, use:
+
+```powershell
+flutter build apk --release --split-per-abi
+```
+
+The release APKs are created under `build/app/outputs/flutter-apk/`, such as `app-arm64-v8a-release.apk`. To create one universal release APK instead, run `flutter build apk --release`.
+
+The current Android configuration uses application ID `com.example.subraventure_app` and debug signing for local evaluation builds. Before publishing to Google Play, configure a unique application ID and private release signing; keep keystores and `key.properties` out of Git.
 
 Keep runtime assets consistent with `pubspec.yaml`. Runtime binaries are committed, so cloning is larger than for a code-only repository. Original asset archives, previews, caches, and build outputs remain local and are ignored. Run `python tools/verify_release_assets.py <path-to-apk>` to check a built APK. Audio generation and optimization can rewrite assets/manifests: read their documentation before running them.
 
@@ -110,7 +132,7 @@ The generator preserves question intonation, gently emphasizes math vocabulary, 
 ## Evaluation checklist
 
 - Complete Flutter/Dart source: `lib/`
-- Application assets and platform files: `assets/`, `android/`, `ios/`, and `web/`
+- Application assets and Android build files: `assets/` and `android/`
 - Setup and run instructions: provided above
 - Automated validation: `test/` and `.github/workflows/`
 - Accessible repository: [github.com/parillamelchor9-pixel/Subtraventure_app](https://github.com/parillamelchor9-pixel/Subtraventure_app)
