@@ -1,5 +1,9 @@
 # SubtraVenture
 
+GitHub repository: https://github.com/parillamelchor9-pixel/Subtraventure_app
+
+SubtraVenture is a complete Flutter project for evaluation. This repository contains the application source, platform projects, runtime assets, tests, documentation, and CI configuration needed to clone, inspect, test, and run the app.
+
 A Flutter learning app for children practising place value and subtraction with regrouping through an animated teacher, bundled narration, base-ten blocks, guided questions, and independent practice.
 
 ## Features
@@ -24,6 +28,8 @@ Flutter/Dart with `shared_preferences`, `audioplayers`, `flutter_svg`, and `vect
 | `tools/` | Asset checks and optional audio/optimization utilities |
 | `.github/` | CI and contribution templates |
 
+The repository is organized so evaluators can find the implementation in `lib/`, runtime assets in `assets/`, automated checks in `test/`, and maintenance utilities in `tools/`. Generated build output, dependency caches, local environments, credentials, and private learner data are excluded by `.gitignore`.
+
 ## Prerequisites and setup
 
 Validated locally with **Flutter 3.47.4 stable / Dart 3.13.3**; the Dart constraint is `^3.13.3`. Install Git and a device/emulator or Chrome. Android needs the Android SDK and a compatible Java 17 toolchain. iOS needs macOS, Xcode, and CocoaPods. Validate each platform before distribution.
@@ -37,6 +43,8 @@ flutter devices
 flutter run
 ```
 
+For a clean evaluation checkout, run `flutter pub get` before any test or build command. The project does not require a backend, account, API key, or database server.
+
 Use `flutter run -d chrome` for web development. On Windows, use your full `flutter.bat` path if Flutter is not on PATH. Keep the lockfile; no dependency upgrades are required for setup.
 
 ## Environment and database
@@ -49,6 +57,8 @@ No environment variables, API credentials, backend, or database service are requ
 flutter analyze
 flutter test --concurrency=2
 ```
+
+The repository includes unit, widget, interaction, answer-key alignment, responsive layout, drag-and-drop, progress restoration, and narration playback checks.
 
 The reference comparison in `test/guide_narration_test.dart` requires `docs/programmer_guide_narration.json`, absent from this checkout. Supply the reviewed reference to run it; do not manufacture it from the implementation. CI explicitly reports its absence and runs the other tests, including the comparison automatically when the fixture exists. To run available tests in PowerShell:
 
@@ -96,3 +106,11 @@ Installation and the first synthesis require internet access to download free pa
 `--dry-run` works even before installing the audio requirements: it refreshes the index and reports pending/skipped clips without loading or downloading a model. To generate only Session 4, add `--session session4`. To adjust pacing, use `--speed 0.92`. Existing audio is always skipped by default, including files made by the earlier generator. To deliberately replace it with the new voice, use `--overwrite` (optionally combined with `--session session4`). Listen to samples before regenerating the entire catalog. Rebuild/restart Flutter after generation to bundle the new assets.
 
 The generator preserves question intonation, gently emphasizes math vocabulary, and adds small sentence pauses without changing the lesson text or math. See [the audio guide](tools/TEACHER_AUDIO.md) for implementation and testing details.
+
+## Evaluation checklist
+
+- Complete Flutter/Dart source: `lib/`
+- Application assets and platform files: `assets/`, `android/`, `ios/`, and `web/`
+- Setup and run instructions: provided above
+- Automated validation: `test/` and `.github/workflows/`
+- Accessible repository: [github.com/parillamelchor9-pixel/Subtraventure_app](https://github.com/parillamelchor9-pixel/Subtraventure_app)
